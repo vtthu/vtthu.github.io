@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 958: Khấp Huyết Trận Đồ](chapters/958/): 4 trang, hoàn thành; [PDF A4](chapters/958/chuong-958.pdf)
+
 - [Chương 957: Lân Hống Thủ Vệ](chapters/957/): 4 trang, hoàn thành; [PDF A4](chapters/957/chuong-957.pdf)
 
 - [Chương 956: Vào Huyết Trì](chapters/956/): 4 trang, hoàn thành; [PDF A4](chapters/956/chuong-956.pdf)

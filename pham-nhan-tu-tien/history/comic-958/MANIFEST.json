@@ -1,0 +1,42 @@
+{
+  "chapter": 958,
+  "title": "Khấp Huyết Trận Đồ",
+  "images": [
+    "/tmp/comic-batch-948-960/a4-958/trang-01.png",
+    "/tmp/comic-batch-948-960/a4-958/trang-02.png",
+    "/tmp/comic-batch-948-960/a4-958/trang-03.png",
+    "/tmp/comic-batch-948-960/a4-958/trang-04.png"
+  ],
+  "models": [
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "lan-hong-thu-ve-hau-dien-957.png",
+    "lu-cuong-luong-phiet-tinh-lan-but-922.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, lan-hong-thu-ve-hau-dien-957.png, lu-cuong-luong-phiet-tinh-lan-but-922.png.",
+  "summary": "Cơ quan sau cửa Lân Hống dẫn Hàn Lập đến một quả cầu đen và bản Khấp Huyết Trận Đồ.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-948-960/958p1.png",
+    "/tmp/comic-generated-948-960/958p2.png",
+    "/tmp/comic-generated-948-960/958p3.png",
+    "/tmp/comic-generated-948-960/958p4.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ]
+  }
+}
