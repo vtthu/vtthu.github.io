@@ -2646,3 +2646,9 @@ Nguồn: file CHUONG 948.txt do người dùng đính kèm. Mỗi PNG một tran
 ## Chương 949 — Đột Nhiên Xuất Hiện: hoàn thành 4 trang
 Nguồn: file CHUONG 949.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/949/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, lu-cuong-luong-phiet-tinh-lan-but-922.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, truong-lao-huyen-chi-quai-thu-thanh-dong-948.png.
+
+
+## Chương 950 — Giải Trừ Mối Hoạ Về Sau: hoàn thành 4 trang
+Nguồn: file CHUONG 950.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/950/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu han-lap-huyen-dau-si-mat-seo-861.png, khoi-loi-do-lu-tinh-khi-950.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, quan-su-ao-xam-hac-kiep-trung-860.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.
+- Bổ sung bảng tham chiếu: khoi-loi-do-lu-tinh-khi-950.png.
