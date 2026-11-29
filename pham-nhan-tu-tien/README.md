@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 951: Các Hoài Quỷ Thai](chapters/951/): 4 trang, hoàn thành; [PDF A4](chapters/951/chuong-951.pdf)
+
 - [Chương 950: Giải Trừ Mối Hoạ Về Sau](chapters/950/): 4 trang, hoàn thành; [PDF A4](chapters/950/chuong-950.pdf)
 
 - [Chương 949: Đột Nhiên Xuất Hiện](chapters/949/): 4 trang, hoàn thành; [PDF A4](chapters/949/chuong-949.pdf)
