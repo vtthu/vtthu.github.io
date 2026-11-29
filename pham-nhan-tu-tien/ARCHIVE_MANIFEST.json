@@ -6456,23 +6456,49 @@
           1492
         ]
       }
+    },
+    {
+      "chapter": 949,
+      "pages": 4,
+      "directory": "chapters/949",
+      "edition": "user-uploaded-text-adaptation",
+      "original_model_reference": true,
+      "pdf": "chapters/949/chuong-949.pdf",
+      "png_sizes": {
+        "trang-01.png": [
+          1055,
+          1492
+        ],
+        "trang-02.png": [
+          1055,
+          1492
+        ],
+        "trang-03.png": [
+          1055,
+          1492
+        ],
+        "trang-04.png": [
+          1055,
+          1492
+        ]
+      }
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 536280,
-      "sha256": "ab2c5ceb32f0a858e1692e9c3e70a5be9b91ee395d90558a7bc5c1ab3af64be1"
+      "bytes": 537001,
+      "sha256": "d1053444c692eebf233f077bdb7bec16077db513cba75ebdb560e887f947c2c6"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 482496,
-      "sha256": "b63e615e524c853c0d2d725c68c62f738c87e48cdfb4278096f32a2ec2ad4d22"
+      "bytes": 483217,
+      "sha256": "51529f665ca2a9dbaa7a8eb279451dde75509f0708909c8fcead2ee853623e1b"
     },
     {
       "path": "README.md",
-      "bytes": 30615,
-      "sha256": "dec8d5e7639bc62b56e899ffcb3a05f095875800ba1a2992e352f8532d90ee26"
+      "bytes": 30739,
+      "sha256": "f6df0914b5f464d193a863f2195bd1863384ef2833b566dee46c04ffec975b04"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -15510,6 +15536,41 @@
       "sha256": "4a6a09d6506556a624f739f032fdd3d9f09d1a450afc8094bdeca1088c5010a5"
     },
     {
+      "path": "chapters/949/README.md",
+      "bytes": 578,
+      "sha256": "6ee345f24c9e66d75d92b3694ffab8c3717b897b536d9183a4cce56323f3a1ec"
+    },
+    {
+      "path": "chapters/949/SOURCE.txt",
+      "bytes": 14992,
+      "sha256": "245710a61fc4e621ba5a4959442596f894a2714bd232dc3681ba9a9de20e02e2"
+    },
+    {
+      "path": "chapters/949/chuong-949.pdf",
+      "bytes": 18562230,
+      "sha256": "9a597cbc1feb08f6b9ae9e684ba6b7a50c5a889e5cde424560b4e9aa1cb9dc13"
+    },
+    {
+      "path": "chapters/949/trang-01.png",
+      "bytes": 3946381,
+      "sha256": "14051cf394b2427ceead3ef44a28b5e06e4113903ae55e96e76a0321aa96228d"
+    },
+    {
+      "path": "chapters/949/trang-02.png",
+      "bytes": 3817541,
+      "sha256": "e32b4394ad0df4c4ac388c022929caacae26993f3af8663429067a807b15a02c"
+    },
+    {
+      "path": "chapters/949/trang-03.png",
+      "bytes": 3448561,
+      "sha256": "6153be8d98de796a3cd24624ed8c4d8ca09cc885832af08c685bf54104a56547"
+    },
+    {
+      "path": "chapters/949/trang-04.png",
+      "bytes": 3639083,
+      "sha256": "cbbc6db7f15d4b67863c458cb1fe7ed2135047f9b8e9c8c46d72bda93392cdbb"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -19868,6 +19929,26 @@
       "path": "history/comic-948/README.md",
       "bytes": 528,
       "sha256": "f7fbc8cf65fbb5e8c2622ccff502bc4bfa50427878cf412be9d476dba52a731b"
+    },
+    {
+      "path": "history/comic-949/CHARACTER_MEMORY.md",
+      "bytes": 537001,
+      "sha256": "d1053444c692eebf233f077bdb7bec16077db513cba75ebdb560e887f947c2c6"
+    },
+    {
+      "path": "history/comic-949/MANIFEST.json",
+      "bytes": 1716,
+      "sha256": "d01243737863e0885ae83d124319cf4c14909c84a340844da51d4c8f3b7f1b06"
+    },
+    {
+      "path": "history/comic-949/PROJECT_MEMORY.md",
+      "bytes": 483217,
+      "sha256": "51529f665ca2a9dbaa7a8eb279451dde75509f0708909c8fcead2ee853623e1b"
+    },
+    {
+      "path": "history/comic-949/README.md",
+      "bytes": 512,
+      "sha256": "25e7cdce4d60e8553dca2b4b119843781abd02db1c6ea421eec67e0497f1c7d3"
     },
     {
       "path": "history/comic-summary-465-470/CHARACTER_MEMORY.md",

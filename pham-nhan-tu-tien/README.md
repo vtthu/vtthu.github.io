@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 949: Đột Nhiên Xuất Hiện](chapters/949/): 4 trang, hoàn thành; [PDF A4](chapters/949/chuong-949.pdf)
+
 - [Chương 948: Bộc Phát Xung Đột](chapters/948/): 4 trang, hoàn thành; [PDF A4](chapters/948/chuong-948.pdf)
 
 - [Chương 944: Thần Niệm Chém Phù Linh](chapters/944/): 4 trang, hoàn thành; [PDF A4](chapters/944/chuong-944.pdf)

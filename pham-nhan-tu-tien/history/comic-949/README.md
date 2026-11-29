@@ -1,0 +1,9 @@
+# Chương 949: Đột Nhiên Xuất Hiện
+
+4 trang PNG riêng, tỉ lệ A4 dọc; chuyển thể từ văn bản người dùng đính kèm, có thoại, suy nghĩ và lời dẫn. Dùng model tham chiếu trong bộ nhớ dự án.
+
+[PDF A4](chuong-949.pdf) · [Văn bản nguồn](SOURCE.txt)
+
+Hàn Lập lấy được chìa khóa đỏ, giữ nó sau khi Ách Quái xuất hiện. Thần Dương tiết lộ việc hai anh em từng bị buộc phải đối đầu.
+
+Ảnh ở pages/, model ở models/.
