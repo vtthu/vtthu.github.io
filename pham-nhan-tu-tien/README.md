@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 959: Đột Ngột Phát Sinh Biến Cố](chapters/959/): 5 trang, hoàn thành; [PDF A4](chapters/959/chuong-959.pdf)
+
 - [Chương 958: Khấp Huyết Trận Đồ](chapters/958/): 4 trang, hoàn thành; [PDF A4](chapters/958/chuong-958.pdf)
 
 - [Chương 957: Lân Hống Thủ Vệ](chapters/957/): 4 trang, hoàn thành; [PDF A4](chapters/957/chuong-957.pdf)

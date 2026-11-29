@@ -1,0 +1,55 @@
+{
+  "chapter": 959,
+  "title": "Đột Ngột Phát Sinh Biến Cố",
+  "images": [
+    "/tmp/comic-batch-948-960/a4-959/trang-01.png",
+    "/tmp/comic-batch-948-960/a4-959/trang-02.png",
+    "/tmp/comic-batch-948-960/a4-959/trang-03.png",
+    "/tmp/comic-batch-948-960/a4-959/trang-04.png",
+    "/tmp/comic-batch-948-960/a4-959/trang-05.png"
+  ],
+  "models": [
+    "chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-doan-thong-lan-mang-920.png",
+    "lan-hong-thu-ve-hau-dien-957.png",
+    "phuong-thien-ach-quai-nam-tu-mui-ung-914.png",
+    "sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png",
+    "thach-xuyen-khong-lo-dien-948.png",
+    "than-duong-852.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png",
+    "truong-lao-huyen-chi-quai-thu-thanh-dong-948.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, lan-hong-thu-ve-hau-dien-957.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, truong-lao-huyen-chi-quai-thu-thanh-dong-948.png.",
+  "summary": "Huyết Trì cạn, để lộ một cổng ánh sáng. Ách Quái dùng cấm chế ẩn trong Huyết Vân để giữ bốn thành chủ, và Hàn Lập cũng bị cấm chế phát tác.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-948-960/959p1.png",
+    "/tmp/comic-generated-948-960/959p2.png",
+    "/tmp/comic-generated-948-960/959p3.png",
+    "/tmp/comic-generated-948-960/959p4.png",
+    "/tmp/comic-generated-948-960/959p5.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ],
+    "trang-05.png": [
+      1055,
+      1492
+    ]
+  }
+}

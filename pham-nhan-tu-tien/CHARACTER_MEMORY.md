@@ -2694,3 +2694,8 @@ Nguồn: file CHUONG 957.txt do người dùng đính kèm. Mỗi PNG một tran
 ## Chương 958 — Khấp Huyết Trận Đồ: hoàn thành 4 trang
 Nguồn: file CHUONG 958.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/958/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, lan-hong-thu-ve-hau-dien-957.png, lu-cuong-luong-phiet-tinh-lan-but-922.png.
+
+
+## Chương 959 — Đột Ngột Phát Sinh Biến Cố: hoàn thành 5 trang
+Nguồn: file CHUONG 959.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/959/ gồm 5 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, lan-hong-thu-ve-hau-dien-957.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, truong-lao-huyen-chi-quai-thu-thanh-dong-948.png.
