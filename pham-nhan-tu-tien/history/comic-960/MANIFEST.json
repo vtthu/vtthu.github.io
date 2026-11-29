@@ -1,0 +1,54 @@
+{
+  "chapter": 960,
+  "title": "Nội Đấu",
+  "images": [
+    "/tmp/comic-batch-948-960/a4-960/trang-01.png",
+    "/tmp/comic-batch-948-960/a4-960/trang-02.png",
+    "/tmp/comic-batch-948-960/a4-960/trang-03.png",
+    "/tmp/comic-batch-948-960/a4-960/trang-04.png",
+    "/tmp/comic-batch-948-960/a4-960/trang-05.png"
+  ],
+  "models": [
+    "chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-doan-thong-lan-mang-920.png",
+    "lan-hong-thu-ve-hau-dien-957.png",
+    "phuong-thien-ach-quai-nam-tu-mui-ung-914.png",
+    "sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png",
+    "thach-xuyen-khong-lo-dien-948.png",
+    "than-duong-852.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, lan-hong-thu-ve-hau-dien-957.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.",
+  "summary": "Hàn Lập chém đứt cấm chế trong đan điền. Ở tiền điện, bốn thành chủ phản công nhưng bị khóa lại, và huyết quang tinh lọc cuối cùng nhập vào Ách Quái.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-948-960/960p1.png",
+    "/tmp/comic-generated-948-960/960p2.png",
+    "/tmp/comic-generated-948-960/960p3.png",
+    "/tmp/comic-generated-948-960/960p4.png",
+    "/tmp/comic-generated-948-960/960p5.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ],
+    "trang-05.png": [
+      1055,
+      1492
+    ]
+  }
+}
