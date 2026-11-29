@@ -2678,3 +2678,8 @@ Nguồn: file CHUONG 954.txt do người dùng đính kèm. Mỗi PNG một tran
 ## Chương 955 — Nơi Giấu Hài Cốt: hoàn thành 4 trang
 Nguồn: file CHUONG 955.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/955/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.
+
+
+## Chương 956 — Vào Huyết Trì: hoàn thành 4 trang
+Nguồn: file CHUONG 956.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/956/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.

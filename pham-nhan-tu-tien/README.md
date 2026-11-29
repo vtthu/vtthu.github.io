@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 956: Vào Huyết Trì](chapters/956/): 4 trang, hoàn thành; [PDF A4](chapters/956/chuong-956.pdf)
+
 - [Chương 955: Nơi Giấu Hài Cốt](chapters/955/): 4 trang, hoàn thành; [PDF A4](chapters/955/chuong-955.pdf)
 
 - [Chương 954: Hố Sâu Ngũ Giác](chapters/954/): 4 trang, hoàn thành; [PDF A4](chapters/954/chuong-954.pdf)
