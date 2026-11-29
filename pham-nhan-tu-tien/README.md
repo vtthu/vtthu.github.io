@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 954: Hố Sâu Ngũ Giác](chapters/954/): 4 trang, hoàn thành; [PDF A4](chapters/954/chuong-954.pdf)
+
 - [Chương 953: Huyết Môn](chapters/953/): 4 trang, hoàn thành; [PDF A4](chapters/953/chuong-953.pdf)
 
 - [Chương 952: Thần Vật Của Huyền Tu](chapters/952/): 4 trang, hoàn thành; [PDF A4](chapters/952/chuong-952.pdf)

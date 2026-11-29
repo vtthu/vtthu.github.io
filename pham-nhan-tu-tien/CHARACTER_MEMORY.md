@@ -2668,3 +2668,8 @@ Nguồn: file CHUONG 952.txt do người dùng đính kèm. Mỗi PNG một tran
 Nguồn: file CHUONG 953.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/953/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, cu-vien-khoi-loi-chia-khoa-huyet-ngoc-941.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.
 - Bổ sung bảng tham chiếu: huyet-mon-huyet-tri-954.png.
+
+
+## Chương 954 — Hố Sâu Ngũ Giác: hoàn thành 4 trang
+Nguồn: file CHUONG 954.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/954/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu cu-vien-khoi-loi-chia-khoa-huyet-ngoc-941.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.
