@@ -6560,23 +6560,49 @@
           1492
         ]
       }
+    },
+    {
+      "chapter": 953,
+      "pages": 4,
+      "directory": "chapters/953",
+      "edition": "user-uploaded-text-adaptation",
+      "original_model_reference": true,
+      "pdf": "chapters/953/chuong-953.pdf",
+      "png_sizes": {
+        "trang-01.png": [
+          1055,
+          1492
+        ],
+        "trang-02.png": [
+          1055,
+          1492
+        ],
+        "trang-03.png": [
+          1055,
+          1492
+        ],
+        "trang-04.png": [
+          1055,
+          1492
+        ]
+      }
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 538953,
-      "sha256": "4be898eb93321fb3a3494a769bf13a264627a2c9ca5b69649949bc01d4edf69d"
+      "bytes": 539704,
+      "sha256": "a8804b49c99e32f3dd14ffa9464b828cdd4cdf9abe5842f07f4e0c8081a7c415"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 485169,
-      "sha256": "ee9bd07dcc2192fa47159d1060f822cb47424cf8da0f382a853c0e8409ffc58f"
+      "bytes": 485920,
+      "sha256": "bff7238466c790eaf08ae98a80b37d51f3892e43f91c077694a4ffd5cc467703"
     },
     {
       "path": "README.md",
-      "bytes": 31113,
-      "sha256": "c0003d17340ae056da5562c32be4773d89ea6d754c458bca1f55b5ce441cad51"
+      "bytes": 31222,
+      "sha256": "033534610951b76835665787b9ffc97c4d4acc39ee27f7da38672bbe5f76549c"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -15754,6 +15780,41 @@
       "sha256": "fce812658baf9893c46a5813c20edb499e87864a90ddb375b16f703c3de051b9"
     },
     {
+      "path": "chapters/953/README.md",
+      "bytes": 557,
+      "sha256": "370dd1feae4e0e1230f7fc160cbd8fb7f47685df3ee72802c51f11764db65ded"
+    },
+    {
+      "path": "chapters/953/SOURCE.txt",
+      "bytes": 16144,
+      "sha256": "a0e735a90a7007688f0e3b337d3ca607d885674dc946b4236318c4c399fa1a6f"
+    },
+    {
+      "path": "chapters/953/chuong-953.pdf",
+      "bytes": 18653786,
+      "sha256": "2a727b8c13021e1b59dfbe16df4120f37a504b0783934546585fc7eaeccf9510"
+    },
+    {
+      "path": "chapters/953/trang-01.png",
+      "bytes": 3668330,
+      "sha256": "b4c8b5cb89b1409de0918c3979f1de8fbd1757b6ef4fb76b0ab6987676bd3e27"
+    },
+    {
+      "path": "chapters/953/trang-02.png",
+      "bytes": 3656591,
+      "sha256": "7cc740e120fe584e612547e511dc169d4d4b651e6da15399b1d9e29060f651b5"
+    },
+    {
+      "path": "chapters/953/trang-03.png",
+      "bytes": 3831868,
+      "sha256": "3102e3c0762e133380906ad2c3e45e568ce9e9a41152b179792a80cbeaa70fa9"
+    },
+    {
+      "path": "chapters/953/trang-04.png",
+      "bytes": 3764304,
+      "sha256": "2c6ba9f8a6df875b1276ac7e37b1347da467abdbba8e6393859e753aaeb6b858"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -20194,6 +20255,26 @@
       "sha256": "1bbeece25f4a97515c12d5baf8cbe1855312710f2edf41b2e03e4147d9185fc6"
     },
     {
+      "path": "history/comic-953/CHARACTER_MEMORY.md",
+      "bytes": 539704,
+      "sha256": "a8804b49c99e32f3dd14ffa9464b828cdd4cdf9abe5842f07f4e0c8081a7c415"
+    },
+    {
+      "path": "history/comic-953/MANIFEST.json",
+      "bytes": 1724,
+      "sha256": "7bd4d9e9ac4d6135f5d27e3be7a63a44d74048f03692d899bfdadfa9585b2dff"
+    },
+    {
+      "path": "history/comic-953/PROJECT_MEMORY.md",
+      "bytes": 485920,
+      "sha256": "bff7238466c790eaf08ae98a80b37d51f3892e43f91c077694a4ffd5cc467703"
+    },
+    {
+      "path": "history/comic-953/README.md",
+      "bytes": 491,
+      "sha256": "8f4f3d41b9ebb86691ac1fcbf6a1958e44208abebd823deab9c86ca9fd565eb2"
+    },
+    {
       "path": "history/comic-summary-465-470/CHARACTER_MEMORY.md",
       "bytes": 45781,
       "sha256": "79205f469e487ab72667d25ae1746c9e1bd990aed72046842aa6e81c970e951f"
@@ -20662,6 +20743,11 @@
       "path": "models/huyet-han-v1.png",
       "bytes": 2446397,
       "sha256": "33a12ccdb8262adf1a7dba127ca1a91b2d02b251bdec0a464e8c0acb627954f9"
+    },
+    {
+      "path": "models/huyet-mon-huyet-tri-954.png",
+      "bytes": 3002456,
+      "sha256": "d824dc6477e454a9d4bc2286d98b9b0764146f7709cc7861b59007782edf7fc5"
     },
     {
       "path": "models/khac-don-bach-cot-tu-kim-tien-556.png",

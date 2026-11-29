@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 953: Huyết Môn](chapters/953/): 4 trang, hoàn thành; [PDF A4](chapters/953/chuong-953.pdf)
+
 - [Chương 952: Thần Vật Của Huyền Tu](chapters/952/): 4 trang, hoàn thành; [PDF A4](chapters/952/chuong-952.pdf)
 
 - [Chương 951: Các Hoài Quỷ Thai](chapters/951/): 4 trang, hoàn thành; [PDF A4](chapters/951/chuong-951.pdf)
