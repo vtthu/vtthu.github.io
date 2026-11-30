@@ -6776,23 +6776,53 @@
           1492
         ]
       }
+    },
+    {
+      "chapter": 961,
+      "pages": 5,
+      "directory": "chapters/961",
+      "edition": "user-uploaded-text-adaptation",
+      "original_model_reference": true,
+      "pdf": "chapters/961/chuong-961.pdf",
+      "png_sizes": {
+        "trang-01.png": [
+          1055,
+          1492
+        ],
+        "trang-02.png": [
+          1055,
+          1492
+        ],
+        "trang-03.png": [
+          1055,
+          1492
+        ],
+        "trang-04.png": [
+          1055,
+          1492
+        ],
+        "trang-05.png": [
+          1055,
+          1492
+        ]
+      }
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 544692,
-      "sha256": "968e18c82eb6da785c24f1599a83d282cbabf9d3b55f208f6274596a1b80c567"
+      "bytes": 545455,
+      "sha256": "fa510a5757d47ea5abae783d870f845f9348839b35445d6eb214f596061847f6"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 490908,
-      "sha256": "5b3808976666794cc5401dbf5bbb4c1c53125add904a50b420840a51b2bd21e9"
+      "bytes": 491671,
+      "sha256": "f201f42aea030c45b2cdcecf226ab8704149348ae8d24781513beb62f466d128"
     },
     {
       "path": "README.md",
-      "bytes": 32057,
-      "sha256": "336bbbf45da4c5fe6bf49d7fb3959f5f3f70866fca31a340d766d815bdf76d47"
+      "bytes": 32177,
+      "sha256": "4279d56b154a80d06a20aaf2cbc6a1d42f8f0ec9dce68c6683adcb6be98ac2ec"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -16260,6 +16290,46 @@
       "sha256": "85535f14a4823d225fc041787bb513e2060c3c42933008dc94e56127b065882c"
     },
     {
+      "path": "chapters/961/README.md",
+      "bytes": 612,
+      "sha256": "7e7c0d9a4c7e39c89a516dbcd80818d8ed3df492b67d4761de7714aff7778e37"
+    },
+    {
+      "path": "chapters/961/SOURCE.txt",
+      "bytes": 15932,
+      "sha256": "c39b69a3aac9298af3da2486a7461fca93c8a31820d124a2a60d4a3f4c95bb95"
+    },
+    {
+      "path": "chapters/961/chuong-961.pdf",
+      "bytes": 23692528,
+      "sha256": "d80fcf92f32dad5e789ad5cad2bbef26e58e53b627c1780d0d052e44f9ce9830"
+    },
+    {
+      "path": "chapters/961/trang-01.png",
+      "bytes": 3690824,
+      "sha256": "8aa8fe60dd29707b071086b213f706ed288857c84fb9afba6f2ded2194f1987b"
+    },
+    {
+      "path": "chapters/961/trang-02.png",
+      "bytes": 4098472,
+      "sha256": "0ad4309b4bab347e8213fd26d170e8a6a8635403c6b9d3174c576311e0e4abe1"
+    },
+    {
+      "path": "chapters/961/trang-03.png",
+      "bytes": 3763695,
+      "sha256": "f50cff5534020dd502625cd71e4bf5f6d39377b08e6c788e37e1864764f2912c"
+    },
+    {
+      "path": "chapters/961/trang-04.png",
+      "bytes": 3675754,
+      "sha256": "7db6ef66a5c66cba9fa33e6870ef7cfc058207d93a45820030126c867f9c1edb"
+    },
+    {
+      "path": "chapters/961/trang-05.png",
+      "bytes": 3723494,
+      "sha256": "9d169fb3b4df9a339b2bbb13586a41ebeae20c9f8f932905e9b4e2c9c55aaf37"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -20858,6 +20928,26 @@
       "path": "history/comic-960/README.md",
       "bytes": 521,
       "sha256": "853cce2d6f5f2a80fcfc50e3b499999eedd6915995c3ed66f9a4bb4686f8d2e1"
+    },
+    {
+      "path": "history/comic-961/CHARACTER_MEMORY.md",
+      "bytes": 545455,
+      "sha256": "fa510a5757d47ea5abae783d870f845f9348839b35445d6eb214f596061847f6"
+    },
+    {
+      "path": "history/comic-961/MANIFEST.json",
+      "bytes": 1966,
+      "sha256": "c1460887ccddcb92260222be23de1a318522e3301f9ae88826eaf9978d78b906"
+    },
+    {
+      "path": "history/comic-961/PROJECT_MEMORY.md",
+      "bytes": 491671,
+      "sha256": "f201f42aea030c45b2cdcecf226ab8704149348ae8d24781513beb62f466d128"
+    },
+    {
+      "path": "history/comic-961/README.md",
+      "bytes": 520,
+      "sha256": "14cde9a390a56f1058ee8a69e830b5d46fb04c4d498e406a976f14117b44cfb6"
     },
     {
       "path": "history/comic-summary-465-470/CHARACTER_MEMORY.md",
