@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 964: Vào trận tiếp kiến](chapters/964/): 4 trang, hoàn thành; [PDF A4](chapters/964/chuong-964.pdf)
+
 - [Chương 963: Không đơn giản](chapters/963/): 5 trang, hoàn thành; [PDF A4](chapters/963/chuong-963.pdf)
 
 - [Chương 962: Vận sức chờ phát động](chapters/962/): 5 trang, hoàn thành; [PDF A4](chapters/962/chuong-962.pdf)
