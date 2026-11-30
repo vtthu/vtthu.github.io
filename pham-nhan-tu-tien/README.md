@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 962: Vận sức chờ phát động](chapters/962/): 5 trang, hoàn thành; [PDF A4](chapters/962/chuong-962.pdf)
+
 - [Chương 961: Đối đầu sinh tử](chapters/961/): 5 trang, hoàn thành; [PDF A4](chapters/961/chuong-961.pdf)
 
 - [Chương 960: Nội Đấu](chapters/960/): 5 trang, hoàn thành; [PDF A4](chapters/960/chuong-960.pdf)
