@@ -1,0 +1,57 @@
+{
+  "chapter": 968,
+  "title": "Đừng quấy rầy ta :D",
+  "images": [
+    "/tmp/comic-batch-961-971/a4-968/trang-01.png",
+    "/tmp/comic-batch-961-971/a4-968/trang-02.png",
+    "/tmp/comic-batch-961-971/a4-968/trang-03.png",
+    "/tmp/comic-batch-961-971/a4-968/trang-04.png",
+    "/tmp/comic-batch-961-971/a4-968/trang-05.png"
+  ],
+  "models": [
+    "bach-lang-ngan-bao-khoi-loi-968.png",
+    "chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-doan-thong-lan-mang-920.png",
+    "khoi-thanh-tieu-tu-vu-van-hac-dai-966.png",
+    "kim-duc-kieu-cu-cam-bac-967.png",
+    "phuong-thien-ach-quai-nam-tu-mui-ung-914.png",
+    "sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png",
+    "thach-xuyen-khong-lo-dien-948.png",
+    "than-duong-852.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png",
+    "trac-qua-lan-thu-doan-tham-hiem-918.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.\n- Bổ sung bảng tham chiếu: bach-lang-ngan-bao-khoi-loi-968.png.",
+  "summary": "Ách Quái và Lục Hoa thoát ra, mang theo Thạch Xuyên Không. Sa Tâm đuổi theo, để Trác Qua giữ đại điện.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-961-971/968p1.png",
+    "/tmp/comic-generated-961-971/968p2-fixed.png",
+    "/tmp/comic-generated-961-971/968p3-fixed.png",
+    "/tmp/comic-generated-961-971/968p4-fixed.png",
+    "/tmp/comic-generated-961-971/968p5.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ],
+    "trang-05.png": [
+      1055,
+      1492
+    ]
+  }
+}

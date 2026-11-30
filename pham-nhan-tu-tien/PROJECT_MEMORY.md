@@ -2518,3 +2518,9 @@ Nguồn: file CHUONG 966.txt do người dùng đính kèm. Mỗi PNG một tran
 Nguồn: file CHUONG 967.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/967/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.
 - Bổ sung bảng tham chiếu: kim-duc-kieu-cu-cam-bac-967.png.
+
+
+## Chương 968 — Đừng quấy rầy ta :D: hoàn thành 5 trang
+Nguồn: file CHUONG 968.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/968/ gồm 5 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.
+- Bổ sung bảng tham chiếu: bach-lang-ngan-bao-khoi-loi-968.png.
