@@ -1,0 +1,53 @@
+{
+  "chapter": 963,
+  "title": "Không đơn giản",
+  "images": [
+    "/tmp/comic-batch-961-971/a4-963/trang-01.png",
+    "/tmp/comic-batch-961-971/a4-963/trang-02.png",
+    "/tmp/comic-batch-961-971/a4-963/trang-03.png",
+    "/tmp/comic-batch-961-971/a4-963/trang-04.png",
+    "/tmp/comic-batch-961-971/a4-963/trang-05.png"
+  ],
+  "models": [
+    "chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png",
+    "cu-vien-khoi-loi-chia-khoa-huyet-ngoc-941.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-doan-thong-lan-mang-920.png",
+    "phuong-thien-ach-quai-nam-tu-mui-ung-914.png",
+    "sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png",
+    "thach-xuyen-khong-lo-dien-948.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, cu-vien-khoi-loi-chia-khoa-huyet-ngoc-941.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, phuong-thien-ach-quai-nam-tu-mui-ung-914.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, thach-xuyen-khong-lo-dien-948.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png.",
+  "summary": "Thạch Xuyên Không giữ chân Thiệu Ưng để Hàn Lập ra tay. Bạo Không Giới phù phát nổ, làm sập nửa tế đàn.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-961-971/963p1.png",
+    "/tmp/comic-generated-961-971/963p2.png",
+    "/tmp/comic-generated-961-971/963p3.png",
+    "/tmp/comic-generated-961-971/963p4-fixed.png",
+    "/tmp/comic-generated-961-971/963p5.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ],
+    "trang-05.png": [
+      1055,
+      1492
+    ]
+  }
+}
