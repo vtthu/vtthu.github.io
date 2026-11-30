@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 966: Dẫn lôi](chapters/966/): 5 trang, hoàn thành; [PDF A4](chapters/966/chuong-966.pdf)
+
 - [Chương 965: Chiếm đoạt chủ quyền](chapters/965/): 5 trang, hoàn thành; [PDF A4](chapters/965/chuong-965.pdf)
 
 - [Chương 964: Vào trận tiếp kiến](chapters/964/): 4 trang, hoàn thành; [PDF A4](chapters/964/chuong-964.pdf)

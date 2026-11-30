@@ -6922,23 +6922,53 @@
           1492
         ]
       }
+    },
+    {
+      "chapter": 966,
+      "pages": 5,
+      "directory": "chapters/966",
+      "edition": "user-uploaded-text-adaptation",
+      "original_model_reference": true,
+      "pdf": "chapters/966/chuong-966.pdf",
+      "png_sizes": {
+        "trang-01.png": [
+          1055,
+          1492
+        ],
+        "trang-02.png": [
+          1055,
+          1492
+        ],
+        "trang-03.png": [
+          1055,
+          1492
+        ],
+        "trang-04.png": [
+          1055,
+          1492
+        ],
+        "trang-05.png": [
+          1055,
+          1492
+        ]
+      }
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 548495,
-      "sha256": "f0fb95cdb421232c9bcefcaf3e367e0ca1857c852e91770a48844774ad65d379"
+      "bytes": 549380,
+      "sha256": "992172042174a56967b582682abe2007adc37fa58a33c29f5a83093985a34397"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 494711,
-      "sha256": "38a44c0d802f1cbb1f152f1faeb7f66bb8cc0f528a8e51dbf6b3b839e8364fe6"
+      "bytes": 495596,
+      "sha256": "7eebb29b3dbdc8f93db1b011355cd40a1db95b4d78317f250750397bd62b5a05"
     },
     {
       "path": "README.md",
-      "bytes": 32669,
-      "sha256": "281b8f48f2a06981b3643f2d20e9d62289d664a63dcdb992982ccd576ad02067"
+      "bytes": 32776,
+      "sha256": "fb67563535dd7659b44a3ab216f47f6967148c591cd1b087a0462b13e269b3d2"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -16601,6 +16631,46 @@
       "sha256": "552d0c2e9c04fc960bb5a86007535c721d17480c232d500212d2c013ef18a0fa"
     },
     {
+      "path": "chapters/966/README.md",
+      "bytes": 544,
+      "sha256": "8fe8bda522dbb39a199f97e3c28a557e945b6d0aa3f87ae38670c62866fa38df"
+    },
+    {
+      "path": "chapters/966/SOURCE.txt",
+      "bytes": 15678,
+      "sha256": "7695751e2a2427e5e809171186e1646eea6782100e1c27ca16c70d33a3a5eb97"
+    },
+    {
+      "path": "chapters/966/chuong-966.pdf",
+      "bytes": 23278246,
+      "sha256": "634a0df6f769d117781f9ef7ed90263c3b7403305d660639281924bb8634ce4e"
+    },
+    {
+      "path": "chapters/966/trang-01.png",
+      "bytes": 3683151,
+      "sha256": "90118fddcce238aa80eddf221b98a4ad48d77197b339dc998d04fe4a6e9c34d1"
+    },
+    {
+      "path": "chapters/966/trang-02.png",
+      "bytes": 3867973,
+      "sha256": "63a1ccc7bcf8cbdf8f4c3723ea1da6dc3cd38677170803666cfb565c67fb9219"
+    },
+    {
+      "path": "chapters/966/trang-03.png",
+      "bytes": 3957652,
+      "sha256": "d5d0af54ff2f75eb30d25e073fe6df85e8b4c19a21822df109329a468e8fac9b"
+    },
+    {
+      "path": "chapters/966/trang-04.png",
+      "bytes": 3510338,
+      "sha256": "e64d41eaf3ced81452be0b44d60a533797724e21d241e8abb78cab497520977b"
+    },
+    {
+      "path": "chapters/966/trang-05.png",
+      "bytes": 3602199,
+      "sha256": "cfc04264be5b86bae10d81abd1f3f42764d0437d6c8ad86166e57b1a5652b09e"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -21301,6 +21371,26 @@
       "sha256": "7ce2da01c10dfc75cf0b23d034a80126b66295fe36817bf1b1dcb6219c868658"
     },
     {
+      "path": "history/comic-966/CHARACTER_MEMORY.md",
+      "bytes": 549380,
+      "sha256": "992172042174a56967b582682abe2007adc37fa58a33c29f5a83093985a34397"
+    },
+    {
+      "path": "history/comic-966/MANIFEST.json",
+      "bytes": 2074,
+      "sha256": "6bb6d6dd63810b31b1470280ac4ceecf39428acc6c1457a5f213d44d17fc468f"
+    },
+    {
+      "path": "history/comic-966/PROJECT_MEMORY.md",
+      "bytes": 495596,
+      "sha256": "7eebb29b3dbdc8f93db1b011355cd40a1db95b4d78317f250750397bd62b5a05"
+    },
+    {
+      "path": "history/comic-966/README.md",
+      "bytes": 452,
+      "sha256": "add649088c701955b516b92b112288fd2874e321b76ba89215e2b2ae1197a75e"
+    },
+    {
       "path": "history/comic-summary-465-470/CHARACTER_MEMORY.md",
       "bytes": 45781,
       "sha256": "79205f469e487ab72667d25ae1746c9e1bd990aed72046842aa6e81c970e951f"
@@ -21339,6 +21429,11 @@
       "path": "models/599-model-notes.md",
       "bytes": 593,
       "sha256": "28479ed4e09a7176c5077c12b7057e933c53b1984b37a7621215a5f1e46507df"
+    },
+    {
+      "path": "models/am-duong-dan-loi-kinh-966.png",
+      "bytes": 2249816,
+      "sha256": "5d87e223f01e324e3db4e2786fdee4e530969c7182febfc7635f4d32863a8b0f"
     },
     {
       "path": "models/am-quat-khoi-loi-hoa-lo-hac-an-730.png",
@@ -21804,6 +21899,11 @@
       "path": "models/khoi-thanh-doan-thong-lan-mang-920.png",
       "bytes": 2466854,
       "sha256": "3cc63ee68f70511ad635b51bbe90e6634dedde6b9a48a9f4062abda3450e5c6d"
+    },
+    {
+      "path": "models/khoi-thanh-tieu-tu-vu-van-hac-dai-966.png",
+      "bytes": 2511690,
+      "sha256": "9d55ed934e3c54ec7b27c9c4eba7d985b133ebae74a4c0ad4699f9e043e574d3"
     },
     {
       "path": "models/kiem-ke-tui-dai-nhan-nai-lenh-bai-thien-dien.png",
