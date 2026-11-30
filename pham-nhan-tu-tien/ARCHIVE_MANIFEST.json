@@ -6952,23 +6952,49 @@
           1492
         ]
       }
+    },
+    {
+      "chapter": 967,
+      "pages": 4,
+      "directory": "chapters/967",
+      "edition": "user-uploaded-text-adaptation",
+      "original_model_reference": true,
+      "pdf": "chapters/967/chuong-967.pdf",
+      "png_sizes": {
+        "trang-01.png": [
+          1055,
+          1492
+        ],
+        "trang-02.png": [
+          1055,
+          1492
+        ],
+        "trang-03.png": [
+          1055,
+          1492
+        ],
+        "trang-04.png": [
+          1055,
+          1492
+        ]
+      }
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 549380,
-      "sha256": "992172042174a56967b582682abe2007adc37fa58a33c29f5a83093985a34397"
+      "bytes": 550127,
+      "sha256": "26322f5a34c701e51e275c5ce364fc24f00a80b26b8b75ae8d24bf124b14e66e"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 495596,
-      "sha256": "7eebb29b3dbdc8f93db1b011355cd40a1db95b4d78317f250750397bd62b5a05"
+      "bytes": 496343,
+      "sha256": "2ef571a6632962b5870de638a30e02994746d322209c994ae9c4bbaa1236aca3"
     },
     {
       "path": "README.md",
-      "bytes": 32776,
-      "sha256": "fb67563535dd7659b44a3ab216f47f6967148c591cd1b087a0462b13e269b3d2"
+      "bytes": 32881,
+      "sha256": "4bcacf9d8eeb2efa9d4f7d01272e0a19162144459998363c4f279afc9eaf76d5"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -16671,6 +16697,41 @@
       "sha256": "cfc04264be5b86bae10d81abd1f3f42764d0437d6c8ad86166e57b1a5652b09e"
     },
     {
+      "path": "chapters/967/README.md",
+      "bytes": 508,
+      "sha256": "16fc346fafde017108054c6fdea176d060aa16f1059366fd7cee970e8a733bd1"
+    },
+    {
+      "path": "chapters/967/SOURCE.txt",
+      "bytes": 15085,
+      "sha256": "090d6239b026775704d009e648786f1c9f643882a6db0b5578cc076cac7ec715"
+    },
+    {
+      "path": "chapters/967/chuong-967.pdf",
+      "bytes": 19560550,
+      "sha256": "ff21fa70510cf0d830c5e889dbf8dc8d73211b8995fd8568cf321ef833e0a05e"
+    },
+    {
+      "path": "chapters/967/trang-01.png",
+      "bytes": 3626669,
+      "sha256": "24824ee0a59950caad4aecf19abad0d905277dc70b54db007498e0751fb0b7c4"
+    },
+    {
+      "path": "chapters/967/trang-02.png",
+      "bytes": 4098609,
+      "sha256": "2f15ee29f53587f20f4d1a21b3a65ea0ca6797603d5b9b710f0e9beaebbf2af7"
+    },
+    {
+      "path": "chapters/967/trang-03.png",
+      "bytes": 3972121,
+      "sha256": "7009a2fa431c5143b9689e908adfb1a0ff0e33bf1e444a1f6e7046da73a80d2a"
+    },
+    {
+      "path": "chapters/967/trang-04.png",
+      "bytes": 3950541,
+      "sha256": "011ea732d8b858e2d687f852b099de19516751d1b32e923063aad4a6733f18ab"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -21391,6 +21452,26 @@
       "sha256": "add649088c701955b516b92b112288fd2874e321b76ba89215e2b2ae1197a75e"
     },
     {
+      "path": "history/comic-967/CHARACTER_MEMORY.md",
+      "bytes": 550127,
+      "sha256": "26322f5a34c701e51e275c5ce364fc24f00a80b26b8b75ae8d24bf124b14e66e"
+    },
+    {
+      "path": "history/comic-967/MANIFEST.json",
+      "bytes": 1665,
+      "sha256": "644bc326a0def93ef1131006bea77ec36f247675626e94f41c6d5b1761584c49"
+    },
+    {
+      "path": "history/comic-967/PROJECT_MEMORY.md",
+      "bytes": 496343,
+      "sha256": "2ef571a6632962b5870de638a30e02994746d322209c994ae9c4bbaa1236aca3"
+    },
+    {
+      "path": "history/comic-967/README.md",
+      "bytes": 442,
+      "sha256": "b9a9d0f1c7fe148248a763573c5eb42834df42ae66c5c38e3a7339c91cb6d076"
+    },
+    {
       "path": "history/comic-summary-465-470/CHARACTER_MEMORY.md",
       "bytes": 45781,
       "sha256": "79205f469e487ab72667d25ae1746c9e1bd990aed72046842aa6e81c970e951f"
@@ -21929,6 +22010,11 @@
       "path": "models/kim-dong-truong-thanh-ty-huu-truy-binh-799.png",
       "bytes": 2723297,
       "sha256": "8807d0c4a82f12a3dbaf07aecb561e56d5d56e230aa21978e36859cd05f5f5df"
+    },
+    {
+      "path": "models/kim-duc-kieu-cu-cam-bac-967.png",
+      "bytes": 2906634,
+      "sha256": "b35f11b0fdb195cb5cc2779e4cf5ecbcda665616345f4dc956fa6b840a7e69ce"
     },
     {
       "path": "models/kim-hai-vo-sinh-hoi-tien-dao-cu.png",
