@@ -1,0 +1,9 @@
+# Chương 971: Thủ đoạn lôi đình
+
+4 trang PNG riêng, tỉ lệ A4 dọc; chuyển thể từ văn bản người dùng đính kèm, có thoại, suy nghĩ và lời dẫn. Dùng model tham chiếu trong bộ nhớ dự án.
+
+[PDF A4](chuong-971.pdf) · [Văn bản nguồn](SOURCE.txt)
+
+Hàn Lập đánh lui Trác Qua, giữ Hắc Đại để hỏi cách điều khiển khôi lỗi. Thu Kim Dực Kiêu xong, hắn phát hiện quang môn đã biến mất.
+
+Ảnh ở pages/, model ở models/.
