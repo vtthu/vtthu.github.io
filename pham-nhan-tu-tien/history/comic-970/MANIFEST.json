@@ -1,0 +1,51 @@
+{
+  "chapter": 970,
+  "title": "Chiếm giữ",
+  "images": [
+    "/tmp/comic-batch-961-971/a4-970/trang-01.png",
+    "/tmp/comic-batch-961-971/a4-970/trang-02.png",
+    "/tmp/comic-batch-961-971/a4-970/trang-03.png",
+    "/tmp/comic-batch-961-971/a4-970/trang-04.png",
+    "/tmp/comic-batch-961-971/a4-970/trang-05.png"
+  ],
+  "models": [
+    "bach-lang-ngan-bao-khoi-loi-968.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-tieu-tu-vu-van-hac-dai-966.png",
+    "kim-duc-kieu-cu-cam-bac-967.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png",
+    "trac-qua-lan-thu-doan-tham-hiem-918.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.",
+  "summary": "Trác Qua điều khiển Kim Dực Kiêu để phá Khấp Huyết trận. Khi kết giới sụp, một bóng người phủ bạch quang lao ra.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-961-971/970p1.png",
+    "/tmp/comic-generated-961-971/970p2.png",
+    "/tmp/comic-generated-961-971/970p3.png",
+    "/tmp/comic-generated-961-971/970p4.png",
+    "/tmp/comic-generated-961-971/970p5.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ],
+    "trang-05.png": [
+      1055,
+      1492
+    ]
+  }
+}

@@ -2752,3 +2752,8 @@ Nguồn: file CHUONG 968.txt do người dùng đính kèm. Mỗi PNG một tran
 ## Chương 969 — Dị dạng trong trận: hoàn thành 4 trang
 Nguồn: file CHUONG 969.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/969/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.
+
+
+## Chương 970 — Chiếm giữ: hoàn thành 5 trang
+Nguồn: file CHUONG 970.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/970/ gồm 5 PNG, PDF A4, SOURCE.txt và README.
+- Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.
