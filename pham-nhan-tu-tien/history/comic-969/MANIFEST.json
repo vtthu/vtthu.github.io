@@ -1,0 +1,47 @@
+{
+  "chapter": 969,
+  "title": "Dị dạng trong trận",
+  "images": [
+    "/tmp/comic-batch-961-971/a4-969/trang-01.png",
+    "/tmp/comic-batch-961-971/a4-969/trang-02.png",
+    "/tmp/comic-batch-961-971/a4-969/trang-03.png",
+    "/tmp/comic-batch-961-971/a4-969/trang-04.png"
+  ],
+  "models": [
+    "bach-lang-ngan-bao-khoi-loi-968.png",
+    "han-lap-huyen-dau-si-mat-seo-861.png",
+    "huyet-mon-huyet-tri-954.png",
+    "khoi-thanh-doan-thong-lan-mang-920.png",
+    "khoi-thanh-tieu-tu-vu-van-hac-dai-966.png",
+    "sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png",
+    "than-duong-852.png",
+    "ton-do-luc-hoa-tan-nguyen-phu-kien-914.png",
+    "trac-qua-lan-thu-doan-tham-hiem-918.png"
+  ],
+  "notes": "- Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-doan-thong-lan-mang-920.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, sa-tam-hien-vien-hanh-dich-lap-nhai-phuong-thien-914.png, than-duong-852.png, ton-do-luc-hoa-tan-nguyen-phu-kien-914.png, trac-qua-lan-thu-doan-tham-hiem-918.png.",
+  "summary": "Bạch Lang khôi lỗi hạ Đoạn Thông và Tôn Đồ. Trác Qua phát hiện hai đồng minh bị giam thần hồn, rồi thử phá kết giới.",
+  "raw_generated_images": [
+    "/tmp/comic-generated-961-971/969p1.png",
+    "/tmp/comic-generated-961-971/969p2.png",
+    "/tmp/comic-generated-961-971/969p3-fixed.png",
+    "/tmp/comic-generated-961-971/969p4.png"
+  ],
+  "png_sizes": {
+    "trang-01.png": [
+      1055,
+      1492
+    ],
+    "trang-02.png": [
+      1055,
+      1492
+    ],
+    "trang-03.png": [
+      1055,
+      1492
+    ],
+    "trang-04.png": [
+      1055,
+      1492
+    ]
+  }
+}
