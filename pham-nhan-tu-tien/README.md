@@ -1,6 +1,10 @@
 # Phàm Nhân Tu Tiên — Kho truyện và bộ nhớ dự án
 
-## Đợt mới nhất: chương 822–833
+## Đợt mới nhất: chương 975–982
+
+[Đọc lần lượt tám chương](production/975-982/README.md): **35 trang PNG, 8 PDF A4**, hoàn thành theo thứ tự tăng dần và đẩy từng chương.
+
+## Đợt chương 822–833
 
 [Đọc lần lượt 12 chương](production/822-833/README.md): **59 trang PNG, 12 PDF A4**, đã đẩy từng chương.
 
@@ -88,6 +92,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 982: Cho ngươi mượn dùng một lát](chapters/982/): 5 trang, hoàn thành; [PDF A4](chapters/982/chuong-982.pdf)
 
 - [Chương 981: Tới lượt ngươi](chapters/981/): 4 trang, hoàn thành; [PDF A4](chapters/981/chuong-981.pdf)
 

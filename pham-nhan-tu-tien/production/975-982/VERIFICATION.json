@@ -1,0 +1,90 @@
+{
+  "chapters": [
+    {
+      "chapter": 975,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "e45b845a8d5b89120813c3f69b76c18019b4a3da56abec0915a0658213bfc543",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 976,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "f961c3393591f99d9f5fd0f52b07e67fb97eb4f46a74ddb69bb0247ab171e7a2",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 977,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6d19965cbca5ba51580c69cf1ea05c1090fcb5c776137367e331545ce772864c",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 978,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "e4dc1bc4b26eeb7185bb18bb353b0741171ce580302c4b07a57486871c0984a3",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 979,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "91b491892460e522f2bbce13cc7f570e02bc9f07204b2de4f60c86d58c539ca7",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 980,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "a712a805e85bb312f280efea5bde43d7af649a8deb2a77b2e0b80b3ef88194e9",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 981,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6e566a87b0f0e118db2321c5059f7f4a9ba4ca976703d341d56dd220c424d4c1",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 982,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "fc1e916f72947632c59b2cef53f6135c264a66edca4ffabfd49ed30c06b01431",
+      "source_preserved": true,
+      "png_decodes": true,
+      "zip_valid": true
+    }
+  ],
+  "total_png": 35,
+  "total_pdf": 8,
+  "new_model_sheets": 5,
+  "existing_model_files_unchanged": true,
+  "existing_archive_files_preserved": true,
+  "original_website_unchanged": true
+}
