@@ -3,7 +3,7 @@
 Làm theo thứ tự tăng dần; mỗi chương hoàn tất được commit và đẩy main riêng.
 
 - [Chương 975](../../chapters/975/README.md) · [PDF](../../chapters/975/chuong-975.pdf)
-- Chương 976: đang chờ dựng ảnh.
+- [Chương 976](../../chapters/976/README.md) · [PDF](../../chapters/976/chuong-976.pdf)
 - Chương 977: đang chờ dựng ảnh.
 - Chương 978: đang chờ dựng ảnh.
 - Chương 979: đang chờ dựng ảnh.

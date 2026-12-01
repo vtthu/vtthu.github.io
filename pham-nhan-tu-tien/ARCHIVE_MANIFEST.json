@@ -7096,6 +7096,12 @@
       "pages": 5,
       "directory": "chapters/975",
       "edition": "user-provided-text-adaptation"
+    },
+    {
+      "chapter": 976,
+      "pages": 4,
+      "directory": "chapters/976",
+      "edition": "user-provided-text-adaptation"
     }
   ],
   "files": [
@@ -17000,6 +17006,91 @@
       "sha256": "5690756bf67f09e38a4f634430c93ece41930558af92a33037f48a5e7e995d15"
     },
     {
+      "path": "chapters/975/MANIFEST.json",
+      "bytes": 1296,
+      "sha256": "f71178571bd6b704363738b45138f8cae7893c4e7604594fa604f1c9c92ba89a"
+    },
+    {
+      "path": "chapters/975/README.md",
+      "bytes": 867,
+      "sha256": "bf528e1a0616179a619254edff8edf9a0da468e0a96ad8b4e9dbc6b686ebbea0"
+    },
+    {
+      "path": "chapters/975/SOURCE.txt",
+      "bytes": 16340,
+      "sha256": "e45b845a8d5b89120813c3f69b76c18019b4a3da56abec0915a0658213bfc543"
+    },
+    {
+      "path": "chapters/975/chuong-975.pdf",
+      "bytes": 23784289,
+      "sha256": "46454cdb2470e79cbf3988ae4f99c3fb5733a728b696c53b07391e13772ee2e0"
+    },
+    {
+      "path": "chapters/975/trang-01.png",
+      "bytes": 3029431,
+      "sha256": "a8562aad4cde218e1771181b9bd9a53fc4c00b4290b33fa24c97c7f919c88cbc"
+    },
+    {
+      "path": "chapters/975/trang-02.png",
+      "bytes": 2942760,
+      "sha256": "e84dfafca2c3d7504065375494b6cc35ca0ca75c885296bf04bf10bdd1831827"
+    },
+    {
+      "path": "chapters/975/trang-03.png",
+      "bytes": 2848193,
+      "sha256": "793d81a3f19eaa03445d9750fa2957ef18828c09288dd5afa24878628e08170b"
+    },
+    {
+      "path": "chapters/975/trang-04.png",
+      "bytes": 2866832,
+      "sha256": "e23ddcd4af122407d6dfd082e43a9e7c1314dd00b22d4d8ef60272f8edcc030c"
+    },
+    {
+      "path": "chapters/975/trang-05.png",
+      "bytes": 2929128,
+      "sha256": "9d96fdce61390636f9a35bb8555c6ecf201657b40eaa5e5bef6ee0bcc2727ff5"
+    },
+    {
+      "path": "chapters/976/MANIFEST.json",
+      "bytes": 1090,
+      "sha256": "afe56d1f57698687ad39ec7d85d8bc67079737129ff88d4a2c2029e8bf83d0bc"
+    },
+    {
+      "path": "chapters/976/README.md",
+      "bytes": 842,
+      "sha256": "e510bfe31741076385476eee1532bfe7faf909724d211b62e15510098d16e5ac"
+    },
+    {
+      "path": "chapters/976/SOURCE.txt",
+      "bytes": 14304,
+      "sha256": "f961c3393591f99d9f5fd0f52b07e67fb97eb4f46a74ddb69bb0247ab171e7a2"
+    },
+    {
+      "path": "chapters/976/chuong-976.pdf",
+      "bytes": 19775399,
+      "sha256": "96ff32bb058f85e2eda8fd91000fef275b596efd4d4ce1e2bde31747836b22af"
+    },
+    {
+      "path": "chapters/976/trang-01.png",
+      "bytes": 3225528,
+      "sha256": "77f74a3480346e4af5eb3065f2a4457183fd5d444f49188e2f62dc3702d2afc3"
+    },
+    {
+      "path": "chapters/976/trang-02.png",
+      "bytes": 3200714,
+      "sha256": "48ee1305719b1e8909d6cf6184a753ed9e3c2556a5482a28a1999ccbf8893574"
+    },
+    {
+      "path": "chapters/976/trang-03.png",
+      "bytes": 3204723,
+      "sha256": "116cf57bcbfcd0500b663a94efa2b1b769785ee91e1e967f48262c761f1fe2d4"
+    },
+    {
+      "path": "chapters/976/trang-04.png",
+      "bytes": 3012739,
+      "sha256": "d37f50a5f3d53428e2324de57c82a32aa80b1d67b7b1c9a4d9e3ce431c3f8d87"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -22835,6 +22926,11 @@
       "sha256": "3a0e5cb839d77ad1a72a4121811dde6d59d9bc9e92dc0623c959c18f5a1677ed"
     },
     {
+      "path": "models/thanh-hai-khoi-tam-cot-lien-khoi-loi-975.png",
+      "bytes": 2765339,
+      "sha256": "c0212acfb17c11c7d31308623cd4620a61933901bf35bbc891cec032255f7a8e"
+    },
+    {
       "path": "models/thanh-truc-tien-hoa-huyet-dao-tu-di-770.png",
       "bytes": 2538458,
       "sha256": "589afd74af975757aa9871f7daad31c81ff0c167ac3670b7b1ee75567eac0a18"
@@ -23013,6 +23109,11 @@
       "path": "models/tu-tuong-bach-an-hac-nghien-hac-thuong-593.png",
       "bytes": 2492969,
       "sha256": "0d7f2bd7fcb1beebf6ee461c305b78f172192f23579590580a9002da6f37b54e"
+    },
+    {
+      "path": "models/tu-tuong-kim-giap-man-long-976-980.png",
+      "bytes": 2952036,
+      "sha256": "a50a96ee5b814eadb50089b98fb4333c47e84996317b13020d9e9db7ddfa2d54"
     },
     {
       "path": "models/tuc-luc-u-ho-trung-linh-559.png",

@@ -2550,3 +2550,14 @@ Nguồn: CHUONG_975.txt người dùng đính kèm, giữ nguyên byte trong SOU
 Sa Tâm dùng tinh huyết Thạch Trảm Phong mở quan tài và lấy Khôi Tâm từ cơ thể khôi lỗi của mình. Thạch Trảm Phong phản bội cướp cầu thủy tinh; Ách Quái phá trận Cốt Liên và lộ việc thông đồng. Sa Tâm dùng kim sa chữa thương, gọi Nộ Mục Kim Cương tám tay giữ Ách Quái; Tiểu Tử triệu khôi lỗi bốn cánh và thú mặt nữ đánh Thạch Trảm Phong.
 Điểm nối 976: Khôi Tâm còn phong trong cầu thủy tinh do Thạch Trảm Phong giữ ở bờ đối diện. Chưa có lồng vàng, chưa Hàn Lập cướp tim. Quan tài đã tan, chỉ còn thi hài trên tinh thạch đỏ. Mười hai cốt giáp, quân cờ và bàn đen đã vỡ; Tiểu Tử bị phản phệ nhưng tiếp tục điều khiển hai khôi lỗi mới. Hàn Lập chưa ra mặt nhận Tử Linh.
 Kiểm tra: gương mặt, trang phục, người nói, diễn biến; PNG giải mã hợp lệ, PDF A4 đặt vừa không cắt. Trang5 dùng bản sửa cuối khuôn mặt Tiểu Tử nữ theo cột trái966. Tiêu đề Vong Ngữ giữ như tệp nguồn; không tự đặt tên chương. Chưa có chương972–974 trong kho nên phần mở đầu căn cứ trực tiếp TXT975.
+
+
+## Model khôi lỗi trước976–980
+models/tu-tuong-kim-giap-man-long-976-980.png: TT-LONG/HO/QUY/DIEU bốn khôi lỗi vàng long/hổ/quy/điểu; KG-977 hai khôi giáp vàng giống nhau mỗi con kiếm phải/khiên trái; GL-980A chiến khôi cầm khiên cao hơn một trượng, GL-980B kiếm sĩ máy chưa tới ba thước cầm kiếm dài hơn thân. ML-977 Man Long kiếm đen uốn lượn vân tinh đồ trắng; HD-977 chiến đao đen của Thạch. Chú thích kích thước tự sinh trên sheet KHÔNG có giá trị cốt truyện; áp dụng kích thước TXT. Bốn Tứ Tượng chỉ xuất từ cuối976, bị hủy980; cặp KG bị hủy979; GL là cặp khác từ980. Không nhầm các cặp với GDN-01.
+
+
+## Chương 976 — Lấy tim: hoàn thành 4 trang (01/12/2026)
+Nguồn: CHUONG_976.txt người dùng đính kèm, giữ nguyên byte trong SOURCE.txt. PNG A4 dọc và PDF đủ trang tại chapters/976/; thoại/suy nghĩ/lời dẫn bám nguồn, model PNG gốc gắn trực tiếp theo nhân vật.
+Thạch Trảm Phong dùng lồng vàng tự bảo vệ và phá phong ấn cầu thủy tinh. Thạch Xuyên Không truyền âm xin Hàn Lập đoạt trái tim. Ách Quái phá Kim Cương tám tay; Hàn Lập đánh vỡ lồng, đánh bật Thạch Trảm Phong và lấy Khôi Tâm trước khi bị nuốt. Côn Ngọc ngăn Ách Quái rồi bị đánh bay; Sa Tâm triệu bốn Thiên Cương Tứ Tượng bảo vệ thánh hài.
+Điểm nối 977: Hàn Lập giữ trái tim đỏ đã giải phong; cầu thủy tinh/lồng vàng/Kim Cương tám tay đều đã vỡ. Thạch Trảm Phong bị thương nhưng còn sống. Bốn khôi vàng long/hổ/quy/điểu còn nguyên, Sa Tâm ngồi trên chim điều khiển; Ách Quái chưa rút Man Long kiếm. Hai khôi bốn cánh/thú mặt nữ của Tiểu Tử chỉ bị thổi văng, chưa bị chém. Côn Ngọc vừa bị đánh bay, chưa chết. Thạch Xuyên Không còn bị cấm chế. Quan tài không tái hiện, thánh hài trên tinh thạch đỏ.
+Kiểm tra: gương mặt, trang phục, người nói, diễn biến; PNG giải mã hợp lệ, PDF A4 đặt vừa không cắt. Trang4 dùng bản sửa cuối bỏ quan tài tái xuất và câu thoại Côn Ngọc tự sinh. Kích thước Tứ Tượng căn cứ TXT, không dùng nhãn tự sinh trên sheet.
