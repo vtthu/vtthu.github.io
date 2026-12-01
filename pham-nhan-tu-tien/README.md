@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 975: Vong Ngữ](chapters/975/): 5 trang, hoàn thành; [PDF A4](chapters/975/chuong-975.pdf)
+
 - [Chương 971: Thủ đoạn lôi đình](chapters/971/): 4 trang, hoàn thành; [PDF A4](chapters/971/chuong-971.pdf)
 
 - [Chương 970: Chiếm giữ](chapters/970/): 5 trang, hoàn thành; [PDF A4](chapters/970/chuong-970.pdf)

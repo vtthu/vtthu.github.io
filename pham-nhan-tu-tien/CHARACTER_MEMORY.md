@@ -2762,3 +2762,14 @@ Nguồn: file CHUONG 970.txt do người dùng đính kèm. Mỗi PNG một tran
 ## Chương 971 — Thủ đoạn lôi đình: hoàn thành 4 trang
 Nguồn: file CHUONG 971.txt do người dùng đính kèm. Mỗi PNG một trang A4 dọc; có thoại, suy nghĩ và lời dẫn. Gắn trực tiếp PNG model gốc tương ứng trong các lần tạo. Bộ chính chapters/971/ gồm 4 PNG, PDF A4, SOURCE.txt và README.
 - Dùng trực tiếp ảnh tham chiếu bach-lang-ngan-bao-khoi-loi-968.png, chu-huynh-muoi-phong-vo-tran-thach-xuyen-khong-917.png, han-lap-huyen-dau-si-mat-seo-861.png, huyet-mon-huyet-tri-954.png, khoi-thanh-tieu-tu-vu-van-hac-dai-966.png, kim-duc-kieu-cu-cam-bac-967.png, trac-qua-lan-thu-doan-tham-hiem-918.png.
+
+
+## Model bổ sung trước chương 975–982 (01/12/2026)
+models/thanh-hai-khoi-tam-cot-lien-khoi-loi-975.png: HH-975 thánh hài nam trưởng thành bất động trên tinh thạch đỏ có phù văn, quan tài trong suốt chỉ còn trước khi tan trong975; KT-975 Khôi Tâm đỏ phong trong cầu thủy tinh và tinh hạch vàng riêng; CL-975 một mẫu cốt giáp dùng cho12khôi/12quân trắng trên bàn đen; NK-975 Kim Cương thép tám tay; VS-975 người máy bốn cánh kim loại; TN-975 thú máy mặt nữ trưởng thành. Là thiết kế chuyển thể mới, lưu trước khi dùng. Kích thước/nhãn minh họa không bổ sung dữ kiện truyện.
+
+
+## Chương 975 — Vong Ngữ: hoàn thành 5 trang (01/12/2026)
+Nguồn: CHUONG_975.txt người dùng đính kèm, giữ nguyên byte trong SOURCE.txt. PNG A4 dọc và PDF đủ trang tại chapters/975/; thoại/suy nghĩ/lời dẫn bám nguồn, model PNG gốc gắn trực tiếp theo nhân vật.
+Sa Tâm dùng tinh huyết Thạch Trảm Phong mở quan tài và lấy Khôi Tâm từ cơ thể khôi lỗi của mình. Thạch Trảm Phong phản bội cướp cầu thủy tinh; Ách Quái phá trận Cốt Liên và lộ việc thông đồng. Sa Tâm dùng kim sa chữa thương, gọi Nộ Mục Kim Cương tám tay giữ Ách Quái; Tiểu Tử triệu khôi lỗi bốn cánh và thú mặt nữ đánh Thạch Trảm Phong.
+Điểm nối 976: Khôi Tâm còn phong trong cầu thủy tinh do Thạch Trảm Phong giữ ở bờ đối diện. Chưa có lồng vàng, chưa Hàn Lập cướp tim. Quan tài đã tan, chỉ còn thi hài trên tinh thạch đỏ. Mười hai cốt giáp, quân cờ và bàn đen đã vỡ; Tiểu Tử bị phản phệ nhưng tiếp tục điều khiển hai khôi lỗi mới. Hàn Lập chưa ra mặt nhận Tử Linh.
+Kiểm tra: gương mặt, trang phục, người nói, diễn biến; PNG giải mã hợp lệ, PDF A4 đặt vừa không cắt. Trang5 dùng bản sửa cuối khuôn mặt Tiểu Tử nữ theo cột trái966. Tiêu đề Vong Ngữ giữ như tệp nguồn; không tự đặt tên chương. Chưa có chương972–974 trong kho nên phần mở đầu căn cứ trực tiếp TXT975.
