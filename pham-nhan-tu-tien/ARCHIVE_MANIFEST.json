@@ -7114,6 +7114,12 @@
       "pages": 4,
       "directory": "chapters/978",
       "edition": "user-provided-text-adaptation"
+    },
+    {
+      "chapter": 979,
+      "pages": 5,
+      "directory": "chapters/979",
+      "edition": "user-provided-text-adaptation"
     }
   ],
   "files": [
@@ -17181,6 +17187,51 @@
       "path": "chapters/978/trang-04.png",
       "bytes": 3223928,
       "sha256": "41386e7bfc304a2d3d37862232ee90c11d0d88d990e39b8975b1e79f2ca49715"
+    },
+    {
+      "path": "chapters/979/MANIFEST.json",
+      "bytes": 1296,
+      "sha256": "988cec45f3a7f0c7425eb2a4cb8a1bc58579f13f48cfd4f2d21933edfbd65a35"
+    },
+    {
+      "path": "chapters/979/README.md",
+      "bytes": 1104,
+      "sha256": "2bcff736bd06e9014a5d07846c3933a4e0e393ec1b19408fdf1c2ed81c976c3e"
+    },
+    {
+      "path": "chapters/979/SOURCE.txt",
+      "bytes": 17485,
+      "sha256": "91b491892460e522f2bbce13cc7f570e02bc9f07204b2de4f60c86d58c539ca7"
+    },
+    {
+      "path": "chapters/979/chuong-979.pdf",
+      "bytes": 24846251,
+      "sha256": "a61f614dad88b858ca550384d07b3b634db5db5fd0fdcc0d60c7f6bb374e18df"
+    },
+    {
+      "path": "chapters/979/trang-01.png",
+      "bytes": 3349465,
+      "sha256": "548a0f69dd576e95031d18fe4a0aef8a89436315bc48dd64c53e64502dce7e4d"
+    },
+    {
+      "path": "chapters/979/trang-02.png",
+      "bytes": 3136815,
+      "sha256": "c72ddd9e698d452c241138b01739560257c536997782e8957b2fae6d0deca26d"
+    },
+    {
+      "path": "chapters/979/trang-03.png",
+      "bytes": 3273392,
+      "sha256": "1821b72d68d61be1832c75a1d31cabf0eeef5d9a2a18e959c7e13cda58352560"
+    },
+    {
+      "path": "chapters/979/trang-04.png",
+      "bytes": 3075851,
+      "sha256": "7d3f76c40d7685212899a41ecbf4131a8c1be9575d6d099cec644ba910e73962"
+    },
+    {
+      "path": "chapters/979/trang-05.png",
+      "bytes": 3277157,
+      "sha256": "05c414adeb78561cd1ca57f68000ca88ebe1310f5c5b76d5a1348305d9915739"
     },
     {
       "path": "drafts/468/README.md",

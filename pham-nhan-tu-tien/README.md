@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 979: Chủ nhân của Giải Đạo Nhân](chapters/979/): 5 trang, hoàn thành; [PDF A4](chapters/979/chuong-979.pdf)
+
 - [Chương 978: Nhiệm vụ hoàn thành](chapters/978/): 4 trang, hoàn thành; [PDF A4](chapters/978/chuong-978.pdf)
 
 - [Chương 977: Đại hoàng tử trả thù](chapters/977/): 4 trang, hoàn thành; [PDF A4](chapters/977/chuong-977.pdf)
