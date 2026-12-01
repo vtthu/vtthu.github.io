@@ -7108,6 +7108,12 @@
       "pages": 4,
       "directory": "chapters/977",
       "edition": "user-provided-text-adaptation"
+    },
+    {
+      "chapter": 978,
+      "pages": 4,
+      "directory": "chapters/978",
+      "edition": "user-provided-text-adaptation"
     }
   ],
   "files": [
@@ -17137,6 +17143,46 @@
       "sha256": "d39cfd997cbc6089469465d60cf0148848d320ce371265668f2814f44e0f2b7d"
     },
     {
+      "path": "chapters/978/MANIFEST.json",
+      "bytes": 1090,
+      "sha256": "abf4c9f48de1b74eb97fe92d29b0312333a508036ac61a4ed5a0044456f56b0b"
+    },
+    {
+      "path": "chapters/978/README.md",
+      "bytes": 1006,
+      "sha256": "aebe41896d11a5d59f3d407cf36930496276a41f644af9a21eb8d5ae0efc0030"
+    },
+    {
+      "path": "chapters/978/SOURCE.txt",
+      "bytes": 14958,
+      "sha256": "e4dc1bc4b26eeb7185bb18bb353b0741171ce580302c4b07a57486871c0984a3"
+    },
+    {
+      "path": "chapters/978/chuong-978.pdf",
+      "bytes": 19905305,
+      "sha256": "eecb624f69f5a16ff436c74e807ac2850985f1dd9ac5358bb20f0a49e20837ff"
+    },
+    {
+      "path": "chapters/978/trang-01.png",
+      "bytes": 3064435,
+      "sha256": "8fcf6f77f621ab884096f2d27589c57c8a96a174456780c00f36cafadd58247d"
+    },
+    {
+      "path": "chapters/978/trang-02.png",
+      "bytes": 3539293,
+      "sha256": "4b11088ec35d38379637cc6c86aca38f6108d7d7103000ece44b2991006979b9"
+    },
+    {
+      "path": "chapters/978/trang-03.png",
+      "bytes": 3080501,
+      "sha256": "50064395b6c0d3daecf4c1264f2837a7f579841d2500f941c521f2619ff28ea1"
+    },
+    {
+      "path": "chapters/978/trang-04.png",
+      "bytes": 3223928,
+      "sha256": "41386e7bfc304a2d3d37862232ee90c11d0d88d990e39b8975b1e79f2ca49715"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -22150,6 +22196,11 @@
       "path": "models/cu-nghi-nhan-dien-doc-nhan-nhan-ma-554.png",
       "bytes": 2888605,
       "sha256": "a3cf93a6f59c207cf9f72ccf7976883fb8b7b53f86e496bb0e8f16de1dc5a9db"
+    },
+    {
+      "path": "models/cu-vien-bac-ach-quai-bien-the-thanh-hai-978-982.png",
+      "bytes": 2965574,
+      "sha256": "05dffb743012c2dc2de842de69361cd37f0e4bbdf85c07e4a9b3bd867a9559e1"
     },
     {
       "path": "models/cu-vien-duoc-vien-nhi-chi-625.png",

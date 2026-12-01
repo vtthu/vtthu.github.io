@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 978: Nhiệm vụ hoàn thành](chapters/978/): 4 trang, hoàn thành; [PDF A4](chapters/978/chuong-978.pdf)
+
 - [Chương 977: Đại hoàng tử trả thù](chapters/977/): 4 trang, hoàn thành; [PDF A4](chapters/977/chuong-977.pdf)
 
 - [Chương 976: Lấy tim](chapters/976/): 4 trang, hoàn thành; [PDF A4](chapters/976/chuong-976.pdf)
