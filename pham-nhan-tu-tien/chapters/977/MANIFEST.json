@@ -1,0 +1,41 @@
+{
+  "chapter": 977,
+  "pages": 4,
+  "pdf": "chuong-977.pdf",
+  "source_preserved": true,
+  "files": [
+    {
+      "path": "chapters/977/trang-01.png",
+      "width": 1055,
+      "height": 1491,
+      "bytes": 3107139,
+      "sha256": "61cb79de64d755f3da45008925a5a73f24eab85b79e2bbd3f2a5921d229ff7ca"
+    },
+    {
+      "path": "chapters/977/trang-02.png",
+      "width": 1055,
+      "height": 1491,
+      "bytes": 3229409,
+      "sha256": "49649e679ba47998e4cdb1d9afebb45b590157569ebc2f50e72a3f9cd4c3a275"
+    },
+    {
+      "path": "chapters/977/trang-03.png",
+      "width": 1055,
+      "height": 1491,
+      "bytes": 3244737,
+      "sha256": "4c70c2929b5ee32d156f96ed6aa14b9a8f5ae7fa7844ba03cd835206fdccddb3"
+    },
+    {
+      "path": "chapters/977/trang-04.png",
+      "width": 1055,
+      "height": 1491,
+      "bytes": 2970299,
+      "sha256": "d39cfd997cbc6089469465d60cf0148848d320ce371265668f2814f44e0f2b7d"
+    },
+    {
+      "path": "chapters/977/SOURCE.txt",
+      "bytes": 15642,
+      "sha256": "6d19965cbca5ba51580c69cf1ea05c1090fcb5c776137367e331545ce772864c"
+    }
+  ]
+}

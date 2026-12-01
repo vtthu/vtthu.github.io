@@ -7102,6 +7102,12 @@
       "pages": 4,
       "directory": "chapters/976",
       "edition": "user-provided-text-adaptation"
+    },
+    {
+      "chapter": 977,
+      "pages": 4,
+      "directory": "chapters/977",
+      "edition": "user-provided-text-adaptation"
     }
   ],
   "files": [
@@ -17091,6 +17097,46 @@
       "sha256": "d37f50a5f3d53428e2324de57c82a32aa80b1d67b7b1c9a4d9e3ce431c3f8d87"
     },
     {
+      "path": "chapters/977/MANIFEST.json",
+      "bytes": 1090,
+      "sha256": "760fd7845e56cabd343198dde16f7741381b4ede52b8bfa3db74e877c8d0620c"
+    },
+    {
+      "path": "chapters/977/README.md",
+      "bytes": 990,
+      "sha256": "7a1547f3d27dec131d9c002adda33139fbf24804a06df53e0d869d6b6dcf9d79"
+    },
+    {
+      "path": "chapters/977/SOURCE.txt",
+      "bytes": 15642,
+      "sha256": "6d19965cbca5ba51580c69cf1ea05c1090fcb5c776137367e331545ce772864c"
+    },
+    {
+      "path": "chapters/977/chuong-977.pdf",
+      "bytes": 19728794,
+      "sha256": "29aa3854f07d270523ae7f1430197432a190fd746a47ad8ffe5f95ca7b790c3b"
+    },
+    {
+      "path": "chapters/977/trang-01.png",
+      "bytes": 3107139,
+      "sha256": "61cb79de64d755f3da45008925a5a73f24eab85b79e2bbd3f2a5921d229ff7ca"
+    },
+    {
+      "path": "chapters/977/trang-02.png",
+      "bytes": 3229409,
+      "sha256": "49649e679ba47998e4cdb1d9afebb45b590157569ebc2f50e72a3f9cd4c3a275"
+    },
+    {
+      "path": "chapters/977/trang-03.png",
+      "bytes": 3244737,
+      "sha256": "4c70c2929b5ee32d156f96ed6aa14b9a8f5ae7fa7844ba03cd835206fdccddb3"
+    },
+    {
+      "path": "chapters/977/trang-04.png",
+      "bytes": 2970299,
+      "sha256": "d39cfd997cbc6089469465d60cf0148848d320ce371265668f2814f44e0f2b7d"
+    },
+    {
       "path": "drafts/468/README.md",
       "bytes": 844,
       "sha256": "ec62133989ea1c23b6d2d938d8724bded7fcb5238871fe86b25f6132cb2c74c7"
@@ -23024,6 +23070,11 @@
       "path": "models/tieu-tan-han-chuong-an-phong-suong-481.png",
       "bytes": 2979383,
       "sha256": "73f68091c23a3f2fa8681f9aec3e7080184db04345b457794c914fa7716605dc"
+    },
+    {
+      "path": "models/tieu-tu-tu-linh-kim-giap-cot-thien-tam-bach-y-977.png",
+      "bytes": 2595802,
+      "sha256": "bdbd64b3cb074f98c2129a3720d070fbd00d80a7a566e6a137fd7a0bd9d2a786"
     },
     {
       "path": "models/tinh-tri-thu-ve-877.png",
