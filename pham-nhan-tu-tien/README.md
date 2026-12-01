@@ -89,6 +89,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 
 ## Các chương
 
+- [Chương 981: Tới lượt ngươi](chapters/981/): 4 trang, hoàn thành; [PDF A4](chapters/981/chuong-981.pdf)
+
 - [Chương 980: Hồng nhan khuynh thế](chapters/980/): 4 trang, hoàn thành; [PDF A4](chapters/980/chuong-980.pdf)
 
 - [Chương 979: Chủ nhân của Giải Đạo Nhân](chapters/979/): 5 trang, hoàn thành; [PDF A4](chapters/979/chuong-979.pdf)

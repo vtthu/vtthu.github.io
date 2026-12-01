@@ -8,5 +8,5 @@ Làm theo thứ tự tăng dần; mỗi chương hoàn tất được commit và
 - [Chương 978](../../chapters/978/README.md) · [PDF](../../chapters/978/chuong-978.pdf)
 - [Chương 979](../../chapters/979/README.md) · [PDF](../../chapters/979/chuong-979.pdf)
 - [Chương 980](../../chapters/980/README.md) · [PDF](../../chapters/980/chuong-980.pdf)
-- Chương 981: đang chờ dựng ảnh.
+- [Chương 981](../../chapters/981/README.md) · [PDF](../../chapters/981/chuong-981.pdf)
 - Chương 982: đang chờ dựng ảnh.
