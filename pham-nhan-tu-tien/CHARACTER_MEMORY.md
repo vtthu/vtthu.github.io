@@ -2976,3 +2976,14 @@ Nguồn CHUONG_1003.txt giữ nguyên byte. Bộ chính chapters/1003/ gồm PNG
 Tàn hồn Đào Cơ nhờ Thất Tinh Đăng ngưng thân Thiên Ảnh Phù đen, cầu kiến cung chủ Kim Nguyên Tiên Cung. Thiên Hồn Châu xác nhận Hàn pháp thể đều Thái Ất; tư liệu Đào Vũ khiến cung chủ nghi bảo vật là Tạo Hóa Tinh Hạt. Đào bị nghi che giấu chiếm riêng, quỳ xin rồi được tha và hứa cho thân để đoạt xá. Hắn thầm đạt mục đích đẩy truy sát sang tay người khác.
 Điểm nối 1004: HànkhôngởKimNguyênTiênCung,chỉhìnhghitrongchâu. ĐàoCơhiệnvẫnThiênẢnhPhùthânđen,hồnsótchưathânmới. CungchủáotrắngsạchrâutócmaihoarâmđãrờihoaViênđểbáoCửuNguyênQuan;TạoHóaTinhHạtchỉsuyđoán7–8phầntừtin,tuyệtđốikhôngthựcsởhữuvật. CậnXuyên/90KimTiênkhôngphụcsinh.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Người nóiĐàoCơđen/cungchủtrắngphânbiệtrõ. Đủ7đènxanh/cộtđen/runeđỏ. Ngọcgiảntưliệukhôngbiếnthànhbảovậtthực.
+
+
+### Model1004 — 03/12/2026
+`models/lu-van-hac-dao-lenh-bai-1004.png`: LữVânlãotócxámmắtnhỏmũidàiria thưa/bàoxám;HắcĐaonamvạmvỡbàođenQuỷĐầuch iếnđaođenđeoLƯNG. LệnhtímCửuNguyênQuan/sơnhàkháclệnhVÀNGĐàoCơ/KimNguyênTiênCung. Vòngđưatinvàngmộtxích. `models/han-cai-trang-de-hon-phi-xa-kim-son-1004.png`: Hàncảitrangnamdamặtsẫmrâuđenrậm/bàotealtrơntrâmđen/kìmKimTiênsơkỳcuốichương;khôngthayV2. ĐềHồnđãtỉnhsauhơn10nămmặtcũDH766/DH794,áoĐENviềnsóngbạc,trâmtrăngđen,khôngcảitrang. Phixamớilam/cobaltngọcviềnbạcmuixòe2chỗmởkhôngbánh/thú,khoChiếuCốtkhácphixabíchngọc. KimNguyênsơnvàngmùvàngĐôngTây,nửalụcđịa. Hànđầu1004dùngáoV2lànlặnlạisaut hu dọnchiếntrường,trangphụcđãthaykhôngthêmcảnhthoại;hơn10nămsaukhônggiữáocháyrách.
+
+
+## Chương 1004 — Vùng đất hỗn loạn: hoàn thành 5 trang (03/12/2026)
+Nguồn CHUONG_1004.txt giữ nguyên byte. Bộ chính chapters/1004/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Cung chủ dừng báo Cửu Nguyên Quan, sai Lữ Vân điều tra lai lịch Hàn ở Bắc Hàn, Hắc Đao tìm ở Thiên Tùng Quan. Hàn trên phi xa lam kiểm kê hơn trăm pháp khí, xác định Đào Cơ thuộc Tiên Cung, Cận Xuyên thuộc Thiên Thủy Tông. Hơn mười năm sau, Đề Hồn đã tỉnh áo đen, cùng Hàn đến Kim Nguyên sơn mạch. Hàn chọn vùng thế lực hỗn loạn để ẩn tu, đổi mặt đen râu đen/kìm Kim Tiên sơ kỳ rồi cùng Đề Hồn vào núi.
+Điểm nối 1005: Hànhiệncảitrangnamvạmvỡmặtsẫmrâuđenrậmáotealtrơntrâmđen,kìmKimTiênsơkỳ;ĐềHồnđãtỉnhmặtDH766áođenviềnsóngbạctrâmtrăngkhôngcảitrang. CảhaiđangphixalamChiếuCốcvàosơnvàng/mùvàng,chưađếnthành/chưabếquan. Cungchủchưatruyềntinquamàu tím,chỉsai2ngườiđiều tra. ĐàoCơthânđen ởtuyếnriêngkhôngđicùngHàn. ChưađượcxácnhậnChưởngThiênbìnhđãlộvớicungchủ.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trangít nhất16khung. Mốchơn10nămtrướckhiĐềHồnxuấthiệntỉnh. Modelmặtrâuđenmớichỉtừtrang5khung5. Đạo cụtokenTÍMquanvàVÀNGĐàoCơphânbiệt. KimThúchỉhìnhminhhọa trongsáchkhôngthêmtrậngặpquái.

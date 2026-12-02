@@ -1,6 +1,6 @@
 # Đợt chương 992–1004
 
-Đã hoàn thành **12/13 chương, 52 trang PNG và 12 PDF A4**. Mỗi trang ít nhất16khung; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
+Đã hoàn thành **13/13 chương, 57 trang PNG và 13 PDF A4**. Mỗi trang ít nhất16khung; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
 
 - [Chương 992](../../chapters/992/README.md) · [PDF](../../chapters/992/chuong-992.pdf)
 - [Chương 993](../../chapters/993/README.md) · [PDF](../../chapters/993/chuong-993.pdf)
@@ -14,4 +14,4 @@
 - [Chương 1001](../../chapters/1001/README.md) · [PDF](../../chapters/1001/chuong-1001.pdf)
 - [Chương 1002](../../chapters/1002/README.md) · [PDF](../../chapters/1002/chuong-1002.pdf)
 - [Chương 1003](../../chapters/1003/README.md) · [PDF](../../chapters/1003/chuong-1003.pdf)
-- Chương 1004: chờ dựng ảnh.
+- [Chương 1004](../../chapters/1004/README.md) · [PDF](../../chapters/1004/chuong-1004.pdf)
