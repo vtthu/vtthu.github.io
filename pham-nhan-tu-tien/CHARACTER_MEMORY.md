@@ -2943,3 +2943,14 @@ Nguồn CHUONG_1000.txt giữ nguyên byte. Bộ chính chapters/1000/ gồm PNG
 Thạch Phá Không đưa tiêu ký ngọc vào người Hàn lúc truyền tống. Hồi Long quan đã có Đào Cơ, Cận Xuyên và chín mươi Kim Tiên bố trí Lưỡng Nghi Âm Dương Trận. Hàn hiện ra áo xanh, nhận ra bị gài bẫy; Đào Cơ là cha Đào Vũ. Trận triệt linh khí rồi tách thành cối trắng bên trái, đen bên phải ép tới, khóa Hàn ở giữa.
 Điểm nối 1001: Hàn trở lại modelV2áoxanhtrâmngọckhôngsừng theo nguồn1000; chưaphátrận. ĐàoCơbàotrắngtócđenrâungắn/CậnXuyênlãocaogầybàoxanhxám;90ngườichínnhómmỗinhóm10. CốiđáđứngtrắngTRÁIđenPHẢI. TPKởMaVực, thápđãtiêuhơnphânnửatinhthạch. ĐềHồnvẫnhônmêtrongHoaChi.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Sửa nền13–16trang1thànhHồiLongngoàitrời, khônglẫnViệtKhôngTháp. Ảnhcuốidừngtrướccounterattack1001.
+
+
+### Model1001 — 03/12/2026
+`models/dao-co-hoa-kiem-han-rach-ao-1001.png`: ĐàoCơkiếmvàng9dấuhỏa,vận7lớplửa(7sáng2tắt);khôngnhầmThanhTrúcxanhlôivàng. HànV2sauđònkiếmrácháoxanhtrướcngực,ngựclànlặnkhôngbỏng;giữmặt/trâmngọc. SơnNhạcCựViêndùnggốc`models/han-lap-son-nhac-cu-vien.png`vàng/mặtxám/mắtamber/đaiTEAL,10trượngtheonguồn1001khônglấy12mtrênsheet.
+
+
+## Chương 1001 — Chỉ có năng lực như vậy?: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_1001.txt giữ nguyên byte. Bộ chính chapters/1001/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn giả đau khi bị cối đá ép để thử nhục thân. Đào Cơ dùng kiếm vàng vận bảy lớp hỏa văn chỉ đốt rách áo trước ngực, không làm thương Hàn. Hắn hóa Sơn Nhạc Cự Viên, giật hai cối đá đập diệt chín mươi Kim Tiên và Nguyên Anh. Cận Xuyên phẫn nộ mở thủy linh vực; Hàn trở lại người, bình thản nhìn hai đối thủ.
+Điểm nối 1002: HànV2mặt/trâmngọcáoxanhRÁCHTRƯỚCNGỰCda lànhkhôngbỏng;đãtrởngười,chưamặcáomới. Trậnbịphá90KimTiênđãdiệt,khôngphụcsinhquân. ĐàoCơtrắngcònkiếmvàng9hỏavăn7lớpđãgọi về;CậnXuyênxanhxámbaythủylinhvựcdàyhơinướctrùmkhenúi. Vượnvànggốc10trượngchỉbiếnthântạm.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Modelvượnvànggốcgắntrựctiếp. GiữdaHànlànlặn/chỉáorách;trậnchếtthểhiệnquaánhsáng/bụi/lờidẫnkhôngcậnthươngtích.

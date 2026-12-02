@@ -1,0 +1,51 @@
+{
+  "chapter": 1001,
+  "pages": 4,
+  "panel_target_per_page": 16,
+  "source_preserved": true,
+  "pdf": "chuong-1001.pdf",
+  "files": [
+    {
+      "path": "chapters/1001/trang-01.png",
+      "width": 1055,
+      "height": 1491,
+      "sha256": "3fb1eb83b6a947ad792c4a6702da2ab0bd0a6acfda07767ff986ae61d75a2405",
+      "bytes": 3212556,
+      "panels_minimum": 16
+    },
+    {
+      "path": "chapters/1001/trang-02.png",
+      "width": 1054,
+      "height": 1492,
+      "sha256": "aff7dd8a928e113e3d19c108d68672a46d605a98ad3074ab0485c678117e2db1",
+      "bytes": 3111485,
+      "panels_minimum": 16
+    },
+    {
+      "path": "chapters/1001/trang-03.png",
+      "width": 1055,
+      "height": 1491,
+      "sha256": "4db798209722117c3d0fd2b5dba93ebf7ac667588defd639dc6986932360eab3",
+      "bytes": 3249677,
+      "panels_minimum": 16
+    },
+    {
+      "path": "chapters/1001/trang-04.png",
+      "width": 1055,
+      "height": 1491,
+      "sha256": "e4ed9ee47cb18642650897e63abcca1cbe8dab7d6a5dcab735535d120aee7ed2",
+      "bytes": 3538473,
+      "panels_minimum": 16
+    },
+    {
+      "path": "chapters/1001/SOURCE.txt",
+      "bytes": 16082,
+      "sha256": "6a1e0617305d1da36739dffb89646084f2992a8ad02a149efc104ed0749fd9af"
+    },
+    {
+      "path": "chapters/1001/chuong-1001.pdf",
+      "bytes": 20489800,
+      "sha256": "a6de1f1338f9fc8ec1a46c7e8990cec070796e8caae010aaa33d72c30bdd9799"
+    }
+  ]
+}
