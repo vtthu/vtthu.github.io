@@ -2742,3 +2742,14 @@ Nguồn CHUONG_1002.txt giữ nguyên byte. Bộ chính chapters/1002/ gồm PNG
 Hàn phá thủy phược, dùng Bảo Luân giữ kiếm chín lớp hỏa của Đào Cơ. Dạng ba đầu sáu tay kết hợp Kim Viên/Chân Long/Côn Bằng diệt Cận Xuyên rồi bẻ kiếm. Hàn trở lại người truy Đào Cơ; Đào giả tự bạo tách hỏa đoàn trốn, bị mười tám kiếm lôi vàng đánh tan, Hàn thu nhẫn. Khi hắn trở lại chiến trường, tinh hỏa bí mật dưới tán cây bay đi.
 Điểm nối 1003: CậnXuyênthân/hồnđãdiệt. ĐàoCơkhôngkhẳngđịnhchếthoàntoànvìtinhhỏacuối. HànV2áoxanhrácho/ngựclành/trâmngọc,handsạmsaukiếmcháy,đãvềngườitừ3đầu6tay. NhẫnĐàoCơthuđược;18ThanhTrúcđãthuvề. Quaylạichiếntrườngthu dọnchưađinơimới.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Đếm3đầu6tay/18kiếm. SửaáoCậnXuyêntrang3vềxanhxám. LờiĐàoVũchỉđượcnhắclạikhôngvẽhồnhiệntại. Giữtinhhỏacuối.
+
+
+### Model1003 — 03/12/2026
+`models/dao-co-thien-anh-cung-chu-that-tinh-1003.png`: ĐàoCơcùngmặt1000nhưngThiênẢnhPhùthânđennhưdịch,hồnsótngưnghình,chưacóthânmới. CungchủKimNguyênTiênCungnamtrungniênmặtbìnhthườngsạchrâutócmaihoarâmbàotrắngtrơn,khôngphảiGiải/ĐàoCơ/TPK. ThanhniênbàovàngcháuĐàoCơchưatênvà2namhầuxám. ThấtTinhĐăngcộtĐEN7nhánh7đènlửaXANHLỤC,pháptrậnruneĐỎđiệnuám. HoaViênđìnhTRẮNGcâyhoađỏnhạt;ThiênHồnChâutrongthumbghiảnh,ThiênẢnhPhùhìnhngười. KhôngbiếntinhhạtthànhChưởngThiênbìnhđãsởhữubởicungchủ;chỉsuyđoántừtưliệu.
+
+
+## Chương 1003 — Tạo hoá tinh viên: hoàn thành 5 trang (03/12/2026)
+Nguồn CHUONG_1003.txt giữ nguyên byte. Bộ chính chapters/1003/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Tàn hồn Đào Cơ nhờ Thất Tinh Đăng ngưng thân Thiên Ảnh Phù đen, cầu kiến cung chủ Kim Nguyên Tiên Cung. Thiên Hồn Châu xác nhận Hàn pháp thể đều Thái Ất; tư liệu Đào Vũ khiến cung chủ nghi bảo vật là Tạo Hóa Tinh Hạt. Đào bị nghi che giấu chiếm riêng, quỳ xin rồi được tha và hứa cho thân để đoạt xá. Hắn thầm đạt mục đích đẩy truy sát sang tay người khác.
+Điểm nối 1004: HànkhôngởKimNguyênTiênCung,chỉhìnhghitrongchâu. ĐàoCơhiệnvẫnThiênẢnhPhùthânđen,hồnsótchưathânmới. CungchủáotrắngsạchrâutócmaihoarâmđãrờihoaViênđểbáoCửuNguyênQuan;TạoHóaTinhHạtchỉsuyđoán7–8phầntừtin,tuyệtđốikhôngthựcsởhữuvật. CậnXuyên/90KimTiênkhôngphụcsinh.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Người nóiĐàoCơđen/cungchủtrắngphânbiệtrõ. Đủ7đènxanh/cộtđen/runeđỏ. Ngọcgiảntưliệukhôngbiếnthànhbảovậtthực.
