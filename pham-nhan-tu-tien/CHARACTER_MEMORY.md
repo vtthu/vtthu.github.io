@@ -2884,3 +2884,14 @@ Nguồn CHUONG_995.txt giữ nguyên byte. Bộ chính chapters/995/ gồm PNG, 
 Bạch Linh phủ nhận ngoại viện năm xưa. Hàn đến chính điện, được Giải khôi phục tiên linh lực; Tử Linh ở lại tu luyện, nhận Tinh Không Giới cùng công pháp và mặt nạ liên lạc từ Hàn. Thạch Xuyên Không cũng ở lại. Hai người từ biệt; Giải mở trận đưa Hàn, Sa Tâm và hơn hai mươi người ra rừng Man Hoang Ma Vực. Sa cùng đoàn rời đi làm việc, Hàn bay riêng.
 Điểm nối 996: Hàn V2 áo xanh/trâm ngọc đã ra Ma Vực, vận chuyển tiên linh lực bình thường. Tử Linh mặt model776 nốt ruồi dưới mắt phải, trở lại áo tím sau nửa năm, nhẫn tayTRÁI; nàng, TXK tóc trắng xoăn ngắn và Giải ở lại. Sa áo trắng che mặt đen ra cùng Hàn nhưng đã tách đoàn. Chưa giải được bí mật nhân ảnh994.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung mỗi trang. Sửa trang1 trả lời đúng Bạch Linh nam áo trắng thay Sa. Trang5 sửa trong điện ở8khung đầu, rừng ngoài ở8khung sau; bỏ thoại tự thêm.
+
+
+### Model chương996 — 03/12/2026
+`models/han-ma-toc-dai-te-ti-bac-uyen-996.png`: Hàn cải trang thanh niên Ma tộc sạch râu một sừng ngắn giữa trán, trâm đen; ban ngày bào xanh trơn, ban đêm bào đen. Không đổi model Hàn V2 gốc. Đại Tế Ti rất béo áo choàng đen kín đầu/mặt hoàn toàn, bàn tay trắng bệch, 5đồng tiền và lệnh tròn Luân Hồi. Dân áo đen trung niên/lão gầy áo nâu/thiếu niên áo xám là thiết kế quần chúng, không đặt tên mới. Bắc Uyển đêm, điện kín cửa sổ/hơi thuốc, hồ tròn dịch đen, hai hộ vệ nam áo đen. Không nhầm Đại Tế Ti này với tế ti Thú tộc569. Đề Hồn vẫn hồng y DH794 hôn mê.
+
+
+## Chương 996 — Ban đêm xông vào Dạ Dương Thành: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_996.txt giữ nguyên byte. Bộ chính chapters/996/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn cải trang Ma tộc một sừng hỏi dân Hắc Thiên, biết Tam hoàng tử nắm quyền và Đại hoàng tử mất tích. Vài ngày sau hắn mặc đen đột nhập Bắc Uyển, đánh ngất hai hộ vệ, ép Đại Tế Ti bói lại. Quẻ mệnh hỗn loạn khiến lão nhận ra họ Hàn; chín kiếm uy hiếp, lão đưa Luân Hồi lệnh rồi đồng ý cứu. Hàn mở Hoa Chi bế Đề Hồn hồng y hôn mê ra.
+Điểm nối 997: Hàn còn cải trang Ma tộc một sừng trâm đen áo đen. Đại Tế Ti béo áo choàng đen kín mặt, chưa tháo; hai hộ vệ chỉ ngất. Đề Hồn hồng y DH794 vẫn hôn mê trên tay Hàn. Chưa khám/chữa. Bói5tiền,9kiếm đang dùng; không đổi số toàn bộ72kiếm.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Model mới gắn trực tiếp; Đề Hồn đúng hồng y, không nhầm Tử Linh. Đại Tế Ti không lộ mặt.
