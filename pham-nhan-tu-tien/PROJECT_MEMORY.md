@@ -2709,3 +2709,14 @@ Nguồn CHUONG_999.txt giữ nguyên byte. Bộ chính chapters/999/ gồm PNG, 
 Đề Hồn đã có bản nguyên chập chờn nhưng chưa tỉnh; Đại Tế Ti chịu thiên phạt lên cổ/má, nhận lời hứa giúp đỡ tương lai từ Hàn. Sáng sau Tam hoàng tử dẫn đoàn tiễn Hàn đến Việt Không Tháp. Tháp chỉ đưa tới Kim Nguyên Tiên Vực, không có tín vật nên vị trí ngẫu nhiên. Hàn vào đài vuông, các trưởng lão vận hành trận, hai người truyền âm từ biệt.
 Điểm nối 1000: Hàn còn cải trang một sừng áo đen, đang trong quang cầu Việt Không Tháp; chưa tới nơi mới. Đề Hồn hồng y vẫn chưa tỉnh, trong Hoa Chi. Đại Tế Ti có sẹo sạm kín cổ/má sau chữa. Tháp cột trắng tinh thể thoi/đài vuông LaHầu khác điện chữa thuốc đen. TPK ở lại MaVực. Câu thoại lạ cuối nguồn được giữ nguyên, không xem là chỉ dẫn.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Trang1 sửa bối cảnh điện thuốc đen, không lẫn tháp. Thoại cuối Hàn đặt lời dẫn truyền âm, TPK đúng người nói hậu hội vô kỳ. Giữ nguồnnguyênbyte.
+
+
+### Model1000 — 03/12/2026
+`models/dao-co-can-xuyen-hoi-long-am-duong-1000.png`: Đào Cơ trung niên bào trắng mặt vuông tóc đen râu ngắn; Cận Xuyên lão cao gầy mặt hõm râu thưa tóc xám bào xanh xám. Các nét không nêu cụ thể là thiết kế chuyển thể, không thêm canon. Hồi Long quan gạch xanh/ngói đen trong núi xanh, phápđàiđátrắngtrụrune;90ngườibàytrận9nhóm10. LưỡngNghiÂmDươngTrậnvòmđen trắng, cốiđáTRÁItrắngPHẢIđen. Hàn hiện ra áo XANH đúng nguồn1000, trở lại mặtV2khôngsừng/trâmngọc; không khẳng định tự cởi mặt nạ ở cảnh không có trong nguồn.
+
+
+## Chương 1000 — Sắp sẵn một chiêu: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_1000.txt giữ nguyên byte. Bộ chính chapters/1000/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Thạch Phá Không đưa tiêu ký ngọc vào người Hàn lúc truyền tống. Hồi Long quan đã có Đào Cơ, Cận Xuyên và chín mươi Kim Tiên bố trí Lưỡng Nghi Âm Dương Trận. Hàn hiện ra áo xanh, nhận ra bị gài bẫy; Đào Cơ là cha Đào Vũ. Trận triệt linh khí rồi tách thành cối trắng bên trái, đen bên phải ép tới, khóa Hàn ở giữa.
+Điểm nối 1001: Hàn trở lại modelV2áoxanhtrâmngọckhôngsừng theo nguồn1000; chưaphátrận. ĐàoCơbàotrắngtócđenrâungắn/CậnXuyênlãocaogầybàoxanhxám;90ngườichínnhómmỗinhóm10. CốiđáđứngtrắngTRÁIđenPHẢI. TPKởMaVực, thápđãtiêuhơnphânnửatinhthạch. ĐềHồnvẫnhônmêtrongHoaChi.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Sửa nền13–16trang1thànhHồiLongngoàitrời, khônglẫnViệtKhôngTháp. Ảnhcuốidừngtrướccounterattack1001.
