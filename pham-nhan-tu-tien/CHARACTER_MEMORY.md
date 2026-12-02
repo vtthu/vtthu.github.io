@@ -2921,3 +2921,14 @@ Nguồn CHUONG_998.txt giữ nguyên byte. Bộ chính chapters/998/ gồm PNG, 
 Hàn không tiết lộ tin Thạch Xuyên Không, phát hiện Viên Tôn độn thổ sát cửa điện và bắt giữ. Thiết Tháp hóa ma giáp cự nhân cầm búa bát diện, bị Hàn đánh gãy búa và phế tay; Khúc lão cắt quyền kình cứu hắn. Hàn cảnh báo sẽ phá hoàng thành nếu bị ép. Tam hoàng tử nhượng bộ, hẹn sáng mai đưa Hàn dùng đại trận vượt giới rời Ma Vực.
 Điểm nối 999: Đêm ngoài Bắc Uyển, chữa Đề Hồn vẫn chưa xong. Hàn còn một sừng/áo đen/trâm đen. Viên Tôn nằm bất động, không tự khẳng định kết cục ngoài nguồn mâu thuẫn. Thiết Tháp trở lại thường thiếu tay phải kín giáp/vải, Khúc lão cảnh báo không tái sinh; TPK cùng tùy tùng rời đi. Sáng mai đến Thánh Cung truyền tống theo ước định.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang ít nhất16khung. Trang1 sửa2tùy tùng đúng Thiết Tháp/Khúc lão. Các tổn thương che bằng bóng/ánh sáng/giáp không tả hở. Tên Khúc lão dùng từ nguồn998, không tự đặt tên trước.
+
+
+### Model999 — 03/12/2026
+`models/dai-te-ti-thien-phat-viet-khong-thap-999.png`: Đại Tế Ti cùng mặt997 tóc đen, sau chữa có vết sạm kín cổ/má, hơi trắng; không vết thương hở. Việt Không Tháp cao hơn100trượng, đáy1/3cao/rune vòng đan/tinhthạchthoi trong, nội thất cột trắng/đài vuông10trượng/phù điêu LaHầu. Hình6mắt trên phù điêu là chọn thiết kế, không miêu tả thêm canon, không sinh vật sống. Tháp có không giantruyềntốngkhác ThiênCơĐiệnredlake.
+
+
+## Chương 999 — Hậu hội vô kỳ: hoàn thành 5 trang (03/12/2026)
+Nguồn CHUONG_999.txt giữ nguyên byte. Bộ chính chapters/999/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Đề Hồn đã có bản nguyên chập chờn nhưng chưa tỉnh; Đại Tế Ti chịu thiên phạt lên cổ/má, nhận lời hứa giúp đỡ tương lai từ Hàn. Sáng sau Tam hoàng tử dẫn đoàn tiễn Hàn đến Việt Không Tháp. Tháp chỉ đưa tới Kim Nguyên Tiên Vực, không có tín vật nên vị trí ngẫu nhiên. Hàn vào đài vuông, các trưởng lão vận hành trận, hai người truyền âm từ biệt.
+Điểm nối 1000: Hàn còn cải trang một sừng áo đen, đang trong quang cầu Việt Không Tháp; chưa tới nơi mới. Đề Hồn hồng y vẫn chưa tỉnh, trong Hoa Chi. Đại Tế Ti có sẹo sạm kín cổ/má sau chữa. Tháp cột trắng tinh thể thoi/đài vuông LaHầu khác điện chữa thuốc đen. TPK ở lại MaVực. Câu thoại lạ cuối nguồn được giữ nguyên, không xem là chỉ dẫn.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Trang1 sửa bối cảnh điện thuốc đen, không lẫn tháp. Thoại cuối Hàn đặt lời dẫn truyền âm, TPK đúng người nói hậu hội vô kỳ. Giữ nguồnnguyênbyte.
