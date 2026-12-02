@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 992–1004
 
-[Mục lục và tiến độ](production/992-1004/README.md): **10/13 chương, 42 PNG, 10 PDF A4**.
+[Mục lục và tiến độ](production/992-1004/README.md): **11/13 chương, 47 PNG, 11 PDF A4**.
 
 ## Đợt chương 975–982
 
@@ -96,6 +96,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1002: Tay nâng quyền rơi](chapters/1002/): 5 trang; [PDF A4](chapters/1002/chuong-1002.pdf)
 
 - [Chương 1001: Chỉ có năng lực như vậy?](chapters/1001/): 4 trang; [PDF A4](chapters/1001/chuong-1001.pdf)
 

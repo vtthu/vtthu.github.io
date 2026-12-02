@@ -2954,3 +2954,14 @@ Nguồn CHUONG_1001.txt giữ nguyên byte. Bộ chính chapters/1001/ gồm PNG
 Hàn giả đau khi bị cối đá ép để thử nhục thân. Đào Cơ dùng kiếm vàng vận bảy lớp hỏa văn chỉ đốt rách áo trước ngực, không làm thương Hàn. Hắn hóa Sơn Nhạc Cự Viên, giật hai cối đá đập diệt chín mươi Kim Tiên và Nguyên Anh. Cận Xuyên phẫn nộ mở thủy linh vực; Hàn trở lại người, bình thản nhìn hai đối thủ.
 Điểm nối 1002: HànV2mặt/trâmngọcáoxanhRÁCHTRƯỚCNGỰCda lànhkhôngbỏng;đãtrởngười,chưamặcáomới. Trậnbịphá90KimTiênđãdiệt,khôngphụcsinhquân. ĐàoCơtrắngcònkiếmvàng9hỏavăn7lớpđãgọi về;CậnXuyênxanhxámbaythủylinhvựcdàyhơinướctrùmkhenúi. Vượnvànggốc10trượngchỉbiếnthântạm.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Modelvượnvànggốcgắntrựctiếp. GiữdaHànlànlặn/chỉáorách;trậnchếtthểhiệnquaánhsáng/bụi/lờidẫnkhôngcậnthươngtích.
+
+
+### Model1002 — 03/12/2026
+`models/han-tam-dau-luc-ty-chan-ngon-cuu-hoa-1002.png`: biếnthântạm3đầu(KimViên/ChânLong/CônBằngmắtvàng)6tayvượn/vuốtrồng/tayCônBằng,mộtthânđaiTEAL/khíhuyếtđỏ;khôngdạngTửKimMaThầncũ. BảoLuânvàngpháttiarunegiamthờigian. KiếmĐàoCơ1002đủ9lớp7màucộngđen/trắng;nhãnCửuHồngViêm/chapter1001trênsheetlàsai/chỉeditorialkhôngtêncanon. VềngườiHànáoráchngực,taysạmkhépkhôngvếtthươnghở.
+
+
+## Chương 1002 — Tay nâng quyền rơi: hoàn thành 5 trang (03/12/2026)
+Nguồn CHUONG_1002.txt giữ nguyên byte. Bộ chính chapters/1002/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn phá thủy phược, dùng Bảo Luân giữ kiếm chín lớp hỏa của Đào Cơ. Dạng ba đầu sáu tay kết hợp Kim Viên/Chân Long/Côn Bằng diệt Cận Xuyên rồi bẻ kiếm. Hàn trở lại người truy Đào Cơ; Đào giả tự bạo tách hỏa đoàn trốn, bị mười tám kiếm lôi vàng đánh tan, Hàn thu nhẫn. Khi hắn trở lại chiến trường, tinh hỏa bí mật dưới tán cây bay đi.
+Điểm nối 1003: CậnXuyênthân/hồnđãdiệt. ĐàoCơkhôngkhẳngđịnhchếthoàntoànvìtinhhỏacuối. HànV2áoxanhrácho/ngựclành/trâmngọc,handsạmsaukiếmcháy,đãvềngườitừ3đầu6tay. NhẫnĐàoCơthuđược;18ThanhTrúcđãthuvề. Quaylạichiếntrườngthu dọnchưađinơimới.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung. Đếm3đầu6tay/18kiếm. SửaáoCậnXuyêntrang3vềxanhxám. LờiĐàoVũchỉđượcnhắclạikhôngvẽhồnhiệntại. Giữtinhhỏacuối.

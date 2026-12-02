@@ -7208,23 +7208,30 @@
       "directory": "chapters/1001",
       "edition": "user-provided-text-adaptation",
       "panel_target_per_page": 16
+    },
+    {
+      "chapter": 1002,
+      "pages": 5,
+      "directory": "chapters/1002",
+      "edition": "user-provided-text-adaptation",
+      "panel_target_per_page": 16
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 593639,
-      "sha256": "1bf73d9d7f615293b68f47accca26264d710749c15429fc295ac152782ece7f9"
+      "bytes": 595509,
+      "sha256": "85b1d2bbb7708f402ce8280d13b35f486bcd7b8fff153d4d5a2d86c2448122c2"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 539855,
-      "sha256": "f3caa4ce5ffe23ef28c6904069e80ac22e5f7cccb7f6aa25f6b5af138b00019d"
+      "bytes": 541725,
+      "sha256": "d464840ff5f86da86dbb6d44f3400c5c1be31be29ad2a42c8c26c37e10bea165"
     },
     {
       "path": "README.md",
-      "bytes": 35723,
-      "sha256": "6d93611fc3b089989913d348260f59a5474c93a9790233a1789d743d7f0add0e"
+      "bytes": 35832,
+      "sha256": "12f557de6ff63712c9adf2dfc9f4b62c96becf398f66cdb3e604b0fd91f1a6a1"
     },
     {
       "path": "chapters/1000/MANIFEST.json",
@@ -7305,6 +7312,51 @@
       "path": "chapters/1001/trang-04.png",
       "bytes": 3538473,
       "sha256": "e4ed9ee47cb18642650897e63abcca1cbe8dab7d6a5dcab735535d120aee7ed2"
+    },
+    {
+      "path": "chapters/1002/MANIFEST.json",
+      "bytes": 1643,
+      "sha256": "056c6c15dc83885461bef20edf20ff2532199235b2ea0265f1c0d3bae0c68a25"
+    },
+    {
+      "path": "chapters/1002/README.md",
+      "bytes": 906,
+      "sha256": "aca88d3781250ba0bbd30cc83f57c6cdc967f1148f73c91caedd4244660037b9"
+    },
+    {
+      "path": "chapters/1002/SOURCE.txt",
+      "bytes": 14970,
+      "sha256": "6eea950aeb99749c81cc636b3b54d23b37c4648689bc26614cb3eb934cff6c78"
+    },
+    {
+      "path": "chapters/1002/chuong-1002.pdf",
+      "bytes": 25945082,
+      "sha256": "259438479fcf04fce22c027f5b733303248493bdb25a0380160e74caacbbb99f"
+    },
+    {
+      "path": "chapters/1002/trang-01.png",
+      "bytes": 3447942,
+      "sha256": "d7219bcdd61a47993f1824c02d9b809ca88c10aa1994a971602540a76efac4ae"
+    },
+    {
+      "path": "chapters/1002/trang-02.png",
+      "bytes": 3420434,
+      "sha256": "be90d69a57f2d0d62d499695c9ad3baa0f9a2ce7c335b24086466f1d295f77b1"
+    },
+    {
+      "path": "chapters/1002/trang-03.png",
+      "bytes": 3193344,
+      "sha256": "0e0180859964c052789e129e23fca679b4d18c5f06c93a46e8de508651716da5"
+    },
+    {
+      "path": "chapters/1002/trang-04.png",
+      "bytes": 3292681,
+      "sha256": "606a8561f19b54a5786ef6c15f463f60f7ac46a90e630edbdb9e81085a09041d"
+    },
+    {
+      "path": "chapters/1002/trang-05.png",
+      "bytes": 3262843,
+      "sha256": "c3c070c52f543d01bcdcf4b6b2a5eac79d814bd852b730cc1af3c01cc61b0b44"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -23117,6 +23169,11 @@
       "sha256": "cd8231467f54ab53aa9c0c0f966c2b6bbeb08fec77d267b1b6d74a6a3ad07047"
     },
     {
+      "path": "models/han-tam-dau-luc-ty-chan-ngon-cuu-hoa-1002.png",
+      "bytes": 3063343,
+      "sha256": "fce15cb8b8d897e03ae3871750de1fb33bb9ff81379842482d050916d741e75e"
+    },
+    {
       "path": "models/ho-bi-863.png",
       "bytes": 2402449,
       "sha256": "10233db84d6f7a27839013bcc8619039e341a6020c59043655d92591b774805a"
@@ -24717,6 +24774,11 @@
       "sha256": "6978935f7d7a70b1688f8b11369a49d56aa2f62050719dee01b58c27d899aaa9"
     },
     {
+      "path": "production/992-1004/1002.json",
+      "bytes": 1008,
+      "sha256": "eb79d3f74242fee114a38c4ee5e5ec502db4848cacb8f02a66b2978e9576f7a0"
+    },
+    {
       "path": "production/992-1004/992.json",
       "bytes": 1544,
       "sha256": "4c9618f45ceb5a06741123bdab0d7cb4ff4ca7e1b1d2461fffbf28371d4e3bbe"
@@ -24758,8 +24820,8 @@
     },
     {
       "path": "production/992-1004/README.md",
-      "bytes": 1226,
-      "sha256": "d36e39d82af761374038a362850aabf98960f468b6ad5205c06b5e0d15da5a48"
+      "bytes": 1284,
+      "sha256": "2ce7c9ee478f9ee736b03eb42bb0e884e363d83216f561ea71aa13e2325d597f"
     },
     {
       "path": "summaries/465/README.md",
