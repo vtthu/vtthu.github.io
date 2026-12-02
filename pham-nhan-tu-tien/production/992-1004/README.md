@@ -2,6 +2,8 @@
 
 Đã hoàn thành **13/13 chương, 57 trang PNG và 13 PDF A4**. Mỗi trang ít nhất16khung; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
 
+[Biên bản kiểm tra](VERIFICATION.json): nguồn TXT nguyên byte, ảnh giải mã đầy đủ, PDF A4 đúng số trang, manifest SHA-256 và ZIP từng chương hợp lệ. Đã bổ sung 16 sheet model/biến thể và cập nhật hai bộ nhớ.
+
 - [Chương 992](../../chapters/992/README.md) · [PDF](../../chapters/992/chuong-992.pdf)
 - [Chương 993](../../chapters/993/README.md) · [PDF](../../chapters/993/chuong-993.pdf)
 - [Chương 994](../../chapters/994/README.md) · [PDF](../../chapters/994/chuong-994.pdf)

@@ -1,0 +1,158 @@
+{
+  "chapters": [
+    {
+      "chapter": 992,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "f720daefaae163f9ef655ab4c3156ad95f95289eb8487b10a7ea7fad1a44e2fc",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 993,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "384265e6d7777e6200f9ad88b0ad54a2760bf6837b14a97dd9d501243427d8d1",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 994,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6d7314517c7999733201be1beec2836312925a2b5904d26f7c258ac41a02dc20",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 995,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "89a0838019365971b4ccb1e5a3d4d5192cd37fc8ce3a63d5df85c4f3985baae2",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 996,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "5f1588d3d20e60d8a8802dedb81afc94e3a44eb9c6f0630919f69095eafb12f1",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 997,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "bad93462f83c1641a0ff0660cb5772455606d28741aa745ab9c6c1992e53d2c7",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 998,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "cdf4abec9fff3497e816a933189e5471f18354e5f6af1ecf45307d1d8ea9b126",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 999,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6432852ab169f105db0ae3b6d57d1cd870a7ccce770fe3e7c04a5a9ff21d8204",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1000,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "4a8cfa4ebb122270a26e781be8bc454460f19e60fcf798133af1ffb47e582e55",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1001,
+      "png_pages": 4,
+      "pdf_pages": 4,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6a1e0617305d1da36739dffb89646084f2992a8ad02a149efc104ed0749fd9af",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1002,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "6eea950aeb99749c81cc636b3b54d23b37c4648689bc26614cb3eb934cff6c78",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1003,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "d14d20b45f95adf14b2ecae6f4fe96af879155c949f45ed0edfdcc3f500411b0",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1004,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "44762c96ed7942c77d0e9763dec2094efbc873ed2e33748f673b6162ad897558",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    }
+  ],
+  "total_png": 57,
+  "total_pdf": 13,
+  "panel_target_minimum": 16,
+  "source_text_is_story_data": true,
+  "new_model_sheets": 16,
+  "existing_model_files_unchanged": true,
+  "existing_archive_files_preserved": true,
+  "original_website_unchanged": true,
+  "manual_visual_review": "Each final page inspected; identity/speaker/background corrections applied where found; at least 16 numbered main panels per page. This is a visual review, not an OCR assertion of verbatim dialogue.",
+  "baseline_commit": "493c3f369988abd8a4c9193d7341a64ce2dcbed8",
+  "chapter_delivery_head": "137f498da21b32ce96815c7628ccd7cd95d443fc"
+}
