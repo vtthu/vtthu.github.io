@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 992–1004
 
-[Mục lục và tiến độ](production/992-1004/README.md): **2/13 chương, 8 PNG, 2 PDF A4**.
+[Mục lục và tiến độ](production/992-1004/README.md): **3/13 chương, 12 PNG, 3 PDF A4**.
 
 ## Đợt chương 975–982
 
@@ -96,6 +96,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 994: Là ta?](chapters/994/): 4 trang; [PDF A4](chapters/994/chuong-994.pdf)
 
 - [Chương 993: Trận chiến năm đó](chapters/993/): 4 trang; [PDF A4](chapters/993/chuong-993.pdf)
 

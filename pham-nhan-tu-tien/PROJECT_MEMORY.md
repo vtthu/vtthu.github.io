@@ -2643,3 +2643,14 @@ Nguồn CHUONG_993.txt giữ nguyên byte. Bộ chính chapters/993/ gồm PNG, 
 Trong thân Ô Tuyên, Hàn Lập dùng trường tiên xanh và thân pháp vượt Yểm Long vệ/thủ lĩnh. Ách Quái phóng Man Long kiếm làm thương tay trái; kim ưng của Sa Tâm đỡ kiếm rồi bắn hai tia mắt đóng cửa điện. Ô Tuyên xuống thông đạo từ ghế đá đen, thấy đài vuông/chín cột đỏ và Giải đang trảm thi. Hai trảm thi khôi lỗi trắng/đen giao chiến khôi lỗi tím do Thạch Không Ngư nhập vào; lời khuyên hòa giải bị bỏ ngoài tai, hắc liên đao mang vừa chém xuống.
 Điểm nối 994: Vẫn quá khứ và thân Ô Tuyên giápđen/áovàng, bụng bị thương, thêm tayTRÁI bị kiếm làm thương; không đổi mặt Hàn. Hắn giấu sau cửa hầm, thời gian đạo văn trên đầu tắt dần về sau. Kim ưng hỏng móng/torso nhưng đã đóng cửa; Man Long kiếm còn cắm kim ưng ngoàiđiện, chưa tự về tayÁch. Ngoài làÁchgiápxanh/Sa vàYLV; trong hầm chỉ Giải ngồi trảmthi, hai khôi trắngđen vàkhôitímSKN. Đòn hắc liên chưa có kết quả, nguyền rủa/mảnhxương/nhânảnhđen chưa xuất hiện.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đủ16ô mỗi trang. Trang4 dùng bản sửa lời dẫn nhận diện Ma Chủ không gắn nhầm vào khôi tím. Không dùng Giải đầu vàng robot; Bạch/Hắc cùng mặt nhân thân Giải. Trần hang quá khứ nguyên, không mang phá hủy tương lai vào.
+
+
+### Model bổ sung chương 994 — 03/12/2026
+- `models/tro-niem-ac-cot-nhan-anh-den-994.png`: Trớ niệm ác cốt màu xám, phù văn đen như bạch tuộc, lửa XÁM và mặt người hung dữ do phù văn tạo thành. Nhân ảnh áo đen mặt bị sương đen che, chỉ hé chưa đến nửa mặt giống Hàn Lập V2; danh tính chưa xác định, không tự suy diễn. Khác Hắc Linh có gương mặt Giải đạo nhân.
+
+
+## Chương 994 — Là ta?: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_994.txt giữ nguyên byte. Bộ chính chapters/994/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Thạch Không Ngư kích hoạt trớ niệm ác cốt, nguyền rủa khiến Giải trảm thi thất bại và Ô Tuyên/Hàn Lập đau đớn. Nhân ảnh áo đen bất ngờ bóp nát xương, hé chưa tới nửa mặt giống Hàn Lập. Hàn tỉnh lại hiện tại sau nửa năm, hỏi Bạch Linh về người cứu Giải năm đó.
+Điểm nối 995: Hàn hiện tại dùng model V2 áo xanh trâm ngọc; Ô Tuyên chỉ trong quá khứ giáp đen áo vàng trâm đen. Danh tính nhân ảnh áo đen chưa xác định. Bạch Linh chưa trả lời câu hỏi ngoại nhân; chương995 nối ngay câu hỏi cuối.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Mỗi trang16khung. Sửa trang2 trâm/trang phục Ô; sửa trang3 khung6/8 để người chứng kiến là Ô, không nhầm khôi tím. Lửa xương màu xám. Thoại trang4 phân biệt Hàn và Bạch.
