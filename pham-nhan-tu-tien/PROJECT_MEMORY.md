@@ -2672,3 +2672,18 @@ Nguồn CHUONG_996.txt giữ nguyên byte. Bộ chính chapters/996/ gồm PNG, 
 Hàn cải trang Ma tộc một sừng hỏi dân Hắc Thiên, biết Tam hoàng tử nắm quyền và Đại hoàng tử mất tích. Vài ngày sau hắn mặc đen đột nhập Bắc Uyển, đánh ngất hai hộ vệ, ép Đại Tế Ti bói lại. Quẻ mệnh hỗn loạn khiến lão nhận ra họ Hàn; chín kiếm uy hiếp, lão đưa Luân Hồi lệnh rồi đồng ý cứu. Hàn mở Hoa Chi bế Đề Hồn hồng y hôn mê ra.
 Điểm nối 997: Hàn còn cải trang Ma tộc một sừng trâm đen áo đen. Đại Tế Ti béo áo choàng đen kín mặt, chưa tháo; hai hộ vệ chỉ ngất. Đề Hồn hồng y DH794 vẫn hôn mê trên tay Hàn. Chưa khám/chữa. Bói5tiền,9kiếm đang dùng; không đổi số toàn bộ72kiếm.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Model mới gắn trực tiếp; Đề Hồn đúng hồng y, không nhầm Tử Linh. Đại Tế Ti không lộ mặt.
+
+
+### Model chương997 — 03/12/2026
+`models/dai-te-ti-lo-mat-thach-pha-khong-tuy-tung-997.png`: Đại Tế Ti hạ mũ lộ mặt nam trẻ tuyệt mỹ trắng bệch, thân phù nề dưới áo đen rộng, chỉ gợi bệnh bằng vết tím/sẹo kín không tả vết thương hở. Thạch Phá Không đúng mặt TPK825, tóc trắng chải kỹ/mắt tím theo nguồn997/cao miện châu báu/bào đen bạc. Thiết Tháp nam khổng lồ giáp đen mặt nạ kim loại che nửa dưới; lão thư sinh cao gầy tóc hoa râm bào xanh. Nhãn trưởng lão học giả chỉ miêu tả thiết kế, chưa phải tên/tước canon. Đại Tế Ti vẫn không phải thiếu niên nhỏ tuổi theo nhãn; là người trưởng thành dung mạo trẻ.
+
+- Model tách riêng cùng thiết kế: `models/dai-te-ti-lo-mat-rieng-997.png`, ưu tiên làm tham chiếu cảnh chữa bệnh để tránh lẫn tóc trắng/cao miện của Thạch Phá Không trên sheet ghép.
+
+- Model tách riêng Hàn cải trang ban đêm: `models/han-ma-toc-ao-den-rieng-997.png`, cùng mặt cộtTRÁI996; dùng tránh lẫn mặt dân áo đen trung niên.
+
+
+## Chương 997 — Bên trong thối rữa: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_997.txt giữ nguyên byte. Bộ chính chapters/997/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Đại Tế Ti hạ mũ lộ gương mặt trẻ đẹp trắng bệch; Hàn rút hồn châm, biết bản nguyên Luân Hồi của Đề Hồn ngủ say. Hồn nàng bắt đầu tan, Hàn dùng Luyện Thần Thuật giữ lại. Đại Tế Ti chữa bằng năm huyết hoa, thân bệnh hoạn ẩn dưới áo; Hàn ra hộ pháp và gặp Thạch Phá Không cùng Thiết Tháp, lão thư sinh áo xanh. Tam hoàng tử hỏi về quân cờ mất liên lạc.
+Điểm nối 998: Hàn còn thanh niên Ma tộc một sừng/áo đen; đứng ngoài cửa bảo vệ chữa trị ít nhất một canh giờ. Đại Tế Ti hạ mũ tóc đen mặt trẻ đẹp, Đề Hồn hồng y chưa tỉnh trong điện. TPK tóc trắng/mắt tím/cao miện/bào đen bạc, ThiếtThápgiápđenmặtnạ vàlãoáoxanh. Chưa giao chiến, chưa trả lời câu hỏi cuối.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Đã sửa trang1 nhầm TPK thành Đại Tế Ti; trang3 sửa mặt Hàn theo model tách riêng, không dùng mặt dân áo đen. Các model tách riêng cùng thiết kế đã đăng ký.

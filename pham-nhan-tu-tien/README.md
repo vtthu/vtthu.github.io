@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 992–1004
 
-[Mục lục và tiến độ](production/992-1004/README.md): **5/13 chương, 21 PNG, 5 PDF A4**.
+[Mục lục và tiến độ](production/992-1004/README.md): **6/13 chương, 25 PNG, 6 PDF A4**.
 
 ## Đợt chương 975–982
 
@@ -96,6 +96,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 997: Bên trong thối rữa](chapters/997/): 4 trang; [PDF A4](chapters/997/chuong-997.pdf)
 
 - [Chương 996: Ban đêm xông vào Dạ Dương Thành](chapters/996/): 4 trang; [PDF A4](chapters/996/chuong-996.pdf)
 
