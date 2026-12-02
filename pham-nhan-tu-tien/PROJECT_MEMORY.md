@@ -2654,3 +2654,10 @@ Nguồn CHUONG_994.txt giữ nguyên byte. Bộ chính chapters/994/ gồm PNG, 
 Thạch Không Ngư kích hoạt trớ niệm ác cốt, nguyền rủa khiến Giải trảm thi thất bại và Ô Tuyên/Hàn Lập đau đớn. Nhân ảnh áo đen bất ngờ bóp nát xương, hé chưa tới nửa mặt giống Hàn Lập. Hàn tỉnh lại hiện tại sau nửa năm, hỏi Bạch Linh về người cứu Giải năm đó.
 Điểm nối 995: Hàn hiện tại dùng model V2 áo xanh trâm ngọc; Ô Tuyên chỉ trong quá khứ giáp đen áo vàng trâm đen. Danh tính nhân ảnh áo đen chưa xác định. Bạch Linh chưa trả lời câu hỏi ngoại nhân; chương995 nối ngay câu hỏi cuối.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Mỗi trang16khung. Sửa trang2 trâm/trang phục Ô; sửa trang3 khung6/8 để người chứng kiến là Ô, không nhầm khôi tím. Lửa xương màu xám. Thoại trang4 phân biệt Hàn và Bạch.
+
+
+## Chương 995 — Tạm biệt, bảo trọng: hoàn thành 5 trang (03/12/2026)
+Nguồn CHUONG_995.txt giữ nguyên byte. Bộ chính chapters/995/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Bạch Linh phủ nhận ngoại viện năm xưa. Hàn đến chính điện, được Giải khôi phục tiên linh lực; Tử Linh ở lại tu luyện, nhận Tinh Không Giới cùng công pháp và mặt nạ liên lạc từ Hàn. Thạch Xuyên Không cũng ở lại. Hai người từ biệt; Giải mở trận đưa Hàn, Sa Tâm và hơn hai mươi người ra rừng Man Hoang Ma Vực. Sa cùng đoàn rời đi làm việc, Hàn bay riêng.
+Điểm nối 996: Hàn V2 áo xanh/trâm ngọc đã ra Ma Vực, vận chuyển tiên linh lực bình thường. Tử Linh mặt model776 nốt ruồi dưới mắt phải, trở lại áo tím sau nửa năm, nhẫn tayTRÁI; nàng, TXK tóc trắng xoăn ngắn và Giải ở lại. Sa áo trắng che mặt đen ra cùng Hàn nhưng đã tách đoàn. Chưa giải được bí mật nhân ảnh994.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trang16khung mỗi trang. Sửa trang1 trả lời đúng Bạch Linh nam áo trắng thay Sa. Trang5 sửa trong điện ở8khung đầu, rừng ngoài ở8khung sau; bỏ thoại tự thêm.
