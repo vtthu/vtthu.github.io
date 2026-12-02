@@ -2910,3 +2910,14 @@ Nguồn CHUONG_997.txt giữ nguyên byte. Bộ chính chapters/997/ gồm PNG, 
 Đại Tế Ti hạ mũ lộ gương mặt trẻ đẹp trắng bệch; Hàn rút hồn châm, biết bản nguyên Luân Hồi của Đề Hồn ngủ say. Hồn nàng bắt đầu tan, Hàn dùng Luyện Thần Thuật giữ lại. Đại Tế Ti chữa bằng năm huyết hoa, thân bệnh hoạn ẩn dưới áo; Hàn ra hộ pháp và gặp Thạch Phá Không cùng Thiết Tháp, lão thư sinh áo xanh. Tam hoàng tử hỏi về quân cờ mất liên lạc.
 Điểm nối 998: Hàn còn thanh niên Ma tộc một sừng/áo đen; đứng ngoài cửa bảo vệ chữa trị ít nhất một canh giờ. Đại Tế Ti hạ mũ tóc đen mặt trẻ đẹp, Đề Hồn hồng y chưa tỉnh trong điện. TPK tóc trắng/mắt tím/cao miện/bào đen bạc, ThiếtThápgiápđenmặtnạ vàlãoáoxanh. Chưa giao chiến, chưa trả lời câu hỏi cuối.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang16khung. Đã sửa trang1 nhầm TPK thành Đại Tế Ti; trang3 sửa mặt Hàn theo model tách riêng, không dùng mặt dân áo đen. Các model tách riêng cùng thiết kế đã đăng ký.
+
+
+### Model998 — 03/12/2026
+`models/vien-ton-thiet-thap-cu-nhan-998.png`: Viên Tôn thấp gầy toàn thân vảy đen hai tay lợi trảo, chuyên độn thổ; nhãn Yêu tộc trên ảnh không thay nguồn Ma tộc. Thiết Tháp cùng mặt/nạ997, biến cự nhân ma giáp10trượng gai xương/búa bát diện/đỏ trọng lực. Sau bị thương trở lại thường, mất tayPHẢI là chọn bên để nối hình (nguồn không nói bên), giáp/vải kín vai không vết thương hở. Khúc lão chính là lão thư sinh áo xanh997. Không dùng sốméteditorialtrênsheet thay trượng nguồn.
+
+
+## Chương 998 — Ước định: hoàn thành 4 trang (03/12/2026)
+Nguồn CHUONG_998.txt giữ nguyên byte. Bộ chính chapters/998/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn không tiết lộ tin Thạch Xuyên Không, phát hiện Viên Tôn độn thổ sát cửa điện và bắt giữ. Thiết Tháp hóa ma giáp cự nhân cầm búa bát diện, bị Hàn đánh gãy búa và phế tay; Khúc lão cắt quyền kình cứu hắn. Hàn cảnh báo sẽ phá hoàng thành nếu bị ép. Tam hoàng tử nhượng bộ, hẹn sáng mai đưa Hàn dùng đại trận vượt giới rời Ma Vực.
+Điểm nối 999: Đêm ngoài Bắc Uyển, chữa Đề Hồn vẫn chưa xong. Hàn còn một sừng/áo đen/trâm đen. Viên Tôn nằm bất động, không tự khẳng định kết cục ngoài nguồn mâu thuẫn. Thiết Tháp trở lại thường thiếu tay phải kín giáp/vải, Khúc lão cảnh báo không tái sinh; TPK cùng tùy tùng rời đi. Sáng mai đến Thánh Cung truyền tống theo ước định.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 4trang ít nhất16khung. Trang1 sửa2tùy tùng đúng Thiết Tháp/Khúc lão. Các tổn thương che bằng bóng/ánh sáng/giáp không tả hở. Tên Khúc lão dùng từ nguồn998, không tự đặt tên trước.
