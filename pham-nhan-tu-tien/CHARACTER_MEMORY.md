@@ -3043,3 +3043,14 @@ Nguồn CHUONG_1019.txt giữ nguyên byte. Bộ chính chapters/1019/ gồm PNG
 Đề Hồn phá quỷ vật; Hàn Lập tập sát Hắc Đao, phá mộc long và mộc thương của Đông Phương Bạch. Cung chủ tự phụ bước vào trận bốn Kim Cương. Đòn thần niệm làm tan bóng cổ mộc, để lửa và lôi điện phủ xuống; bên ngoài Đề Hồn đối chiến Lữ Vân cùng Đào Cơ.
 Điểm nối 1020: Đông Phương Bạch đang bị ngũ sắc hỏa vũ/thanh lôi tử điện che phủ sau đòn tinh quang vào thức hải, chưa có kết quả cuối. Lữ Vân điều18thiết kỳ đỏ vây Hình Thú, Đào Cơ thân mới tím còn sống; Hắc Đao đã chết cả Nguyên Anh.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem5ảnh, sửa đuôi thoại cảm tạ về Hắc Đao; sửa bộ bốn Kim Cương trang3 khớp màu/vật cầm model. Đòn cổ và nuốt Nguyên Anh thể hiện kín qua áo/linh quang, không đổi kết quả truyện.
+
+
+## Đăng ký model1020 trước khi dựng ảnh
+models/dong-phuong-bach-moc-giap-sam-la-1020.png: giữ mặt Đông Phương Bạch1017; thân cháy dùng hình than/gỗ kín có lục quang ngực; tái sinh từ cỏ kẽ đá về cẩm bào trắng. Sâm La Vạn Tượng rừng trăm trượng/dây leo kim văn hút lực.18mộc giáp binh trăm trượng, khác mộc giáp riêng của Đông Phương Bạch hơn10trượng có kim văn, tay trái đằng tiên/tay phải mộc thương. Thanh Trúc giữ model770. Tái dùng nguyên models/han-tam-dau-luc-ty-chan-ngon-cuu-hoa-1002.png cho Hàn biến thể3đầu KimViên/ChânLong/CônBằng6tay, một thân đaiTEAL, không TửKimMaThần522; trở người dùngV2không tự thêm áo rách1002. Đề Hồn bị kim văn trói, mất lực trở lại nữ áo đen bạc1018; không tự thoát trước nguồn. Hai lần Đông Phương Bạch bị phá thân/tái sinh phải phân biệt, chưa chết thật. Thương/đằng tiên dùng màu gỗ xanh kim văn, không coi thành kim loại dù ánh sáng trên sheet mạnh.
+
+
+## Chương 1020 — Phản công: hoàn thành 5 trang (04/12/2026)
+Nguồn CHUONG_1020.txt giữ nguyên byte. Bộ chính chapters/1020/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Đông Phương Bạch tái sinh sau khi thân cháy bị phá, dùng Sâm La Vạn Tượng khóa Hàn Lập và Đề Hồn. Hàn vận Thiên Sát Trấn Ngục Công, hiện ba đầu sáu tay, phá mười tám mộc giáp và mộc giáp riêng của đối thủ. Hắn chất vấn chuyện Thanh Hồ thành; Đông Phương Bạch lại tái sinh, định rút lui nhưng bị Linh Vực vàng chặn.
+Điểm nối 1021: Hàn đã trở lại người V2, vừa mở Linh Vực vàng trong Linh Vực xanh. Đông Phương Bạch tái sinh lần hai đứng cùng Lữ Vân và Đào Cơ, chưa trốn thoát. Đề Hồn đã mất lực, trở về nữ áo đen bạc còn bị dây kim văn trói. Bốn Kim Cương bị vùi,18mộc giáp binh đã phá.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem5ảnh, sửa khung10trang2 từ Đề Hồn thành Đào Cơ thân mới đúng nguồn. Dùng model ba đầu/sáu tay1002; phân biệt18binh trăm trượng và mộc giáp riêng hơn10trượng. Hai lần phá thân thể hiện kín bằng than gỗ/ánh sáng/áo, không thay kết quả tái sinh.
