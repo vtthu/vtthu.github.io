@@ -3021,3 +3021,14 @@ Nguồn CHUONG_1017.txt giữ nguyên byte. Bộ chính chapters/1017/ gồm PNG
 Hàn Lập cùng Hồ Tiểu Thành tra xét Tổ Sư đường, thu vạc và tìm Vô Hình Lục. Hắn tặng đan dược, truyền công pháp và khuyên nàng rời đi; sau đó cùng Đề Hồn chuẩn bị đón địch. Nửa tháng sau nhóm Đông Phương Bạch tới Sơ Bề Sơn.
 Điểm nối 1018: Đông Phương Bạch trên phi toa trắng hỏi chưởng môn Sơ Lưu và Lỗ trưởng lão có tiết lộ tin ra ngoài không; chưa có câu trả lời. Hàn Lập giữ dung mạo thật V2, Đề Hồn áo đen bạc, Đào Cơ thân mới áo tím rực rỡ.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Sửa trang2 nhầm lão mặt tròn thành Hồ Tiểu Thành, trang1 bỏ vạc xuất hiện lại sau khi thu, trang4 sửa cửa nhìn ra đáy hồ thay vì mặt nước. Đã xem cả5ảnh. Hoa súng giữ xanh sẫm theo mô tả đầu nguồn; nguồn vẫn giữ nguyên các dị bản Thanh Tịnh/Thanh Tinh và màu hoa.
+
+
+## Đăng ký model1018 trước khi dựng ảnh
+models/de-hon-hinh-thu-linh-vuc-1018.png: Đề Hồn thức tỉnh người áo đen bạc cùng mặt1004, biến thể Hình Thú cự viên lông đen dựng kim, hai sừng/ba mắt (mắt dọc đỏ giữa trán)/ba gai xương đen ở lưng. Xích đỏ phóng từ mắt trán, đã sửa vị trí xuất phát trong sheet. Mô hình sân bàn đá hai chén rượu hổ phách; màn trắng bị phá, xoáy nước dựng quanh sườn núi vẫn giữ lòng sân khô; Linh Vực xanh giới hạn biến động, ngoài yên tĩnh. Hiệu ứng rêu xanh trơn/hoa đỏ hút sinh cơ dùng cho hai thủ lĩnh Sơ Lưu; không vẽ thương tích chi tiết. Giữ nguyên mặt chưởng môn xanh và Lỗ trưởng lão nâu1017/1016, không thay người.
+
+
+## Chương 1018 — Tìm tới cửa: hoàn thành 5 trang (04/12/2026)
+Nguồn CHUONG_1018.txt giữ nguyên byte. Bộ chính chapters/1018/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Đông Phương Bạch sát hại hai thủ lĩnh Sơ Lưu để giữ bí mật, rồi mở xoáy nước và Linh Vực xuống Quỷ Sầu phủ. Hàn Lập cự tuyệt đề nghị giao bảo vật; Hắc Đao xuất thủ nhưng gặp khắc tinh Đề Hồn. Nàng hiện Hình Thú, phóng xích đỏ từ mắt giữa trán.
+Điểm nối 1019: Xích đỏ của Hình Thú vừa xuyên qua các quỷ vật trong đao khí; Hắc Đao đang thu đao, chưa dựng kết quả sang1019. Hai thủ lĩnh Sơ Lưu đã chết. Vùng nước bị giam trong Linh Vực xanh, lòng sân còn khô.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem5ảnh, sửa nam áo đen nhầm ở trang3 thành Đề Hồn nữ áo đen bạc. Model xích sửa đúng xuất phát từ mắt trán; cảnh chết thể hiện qua rêu/hoa và bóng áo che kín.

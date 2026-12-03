@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1016–1026
 
-[Mục lục và tiến độ](production/1016-1026/README.md): **2/11 chương, 10 PNG, 2 PDF A4**.
+[Mục lục và tiến độ](production/1016-1026/README.md): **3/11 chương, 15 PNG, 3 PDF A4**.
 
 ## Đợt chương 992–1004
 
@@ -100,6 +100,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1018: Tìm tới cửa](chapters/1018/): 5 trang; [PDF A4](chapters/1018/chuong-1018.pdf)
 
 - [Chương 1017: Chờ người](chapters/1017/): 5 trang; [PDF A4](chapters/1017/chuong-1017.pdf)
 
