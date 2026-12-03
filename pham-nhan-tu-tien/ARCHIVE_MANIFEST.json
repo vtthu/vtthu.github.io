@@ -7278,23 +7278,30 @@
       "directory": "chapters/1022",
       "edition": "user-provided-text-adaptation",
       "panel_target_per_page": 16
+    },
+    {
+      "chapter": 1023,
+      "pages": 5,
+      "directory": "chapters/1023",
+      "edition": "user-provided-text-adaptation",
+      "panel_target_per_page": 16
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 620169,
-      "sha256": "19e06aa7f332126004a58449442fd530b702f5554ed47a11674c2d644181284e"
+      "bytes": 622947,
+      "sha256": "df717a69bd1f638023c6728fbc7cc9897c41a40f440b3c932fdd12119acafb9c"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 566385,
-      "sha256": "395d2891f721878d5aeb363f5a99e608292b21ef83b88cdc6224b5c1ce2e67ce"
+      "bytes": 569163,
+      "sha256": "fdca0c0c5939dc8e27c038aea3e3c5b9f6e6b115a3973752f6bc377af5425977"
     },
     {
       "path": "README.md",
-      "bytes": 36943,
-      "sha256": "1de2290ec7d8cbfbe4259ea52dd0645d1754f3c887626780c4e51a2d436523d1"
+      "bytes": 37050,
+      "sha256": "8c55c8b9da1be0ccd1fdfc69b6f42e8299bbc26f26387c1df95f6ed52aa809f4"
     },
     {
       "path": "chapters/1000/MANIFEST.json",
@@ -7825,6 +7832,51 @@
       "path": "chapters/1022/trang-05.png",
       "bytes": 2916740,
       "sha256": "f7fc63046f0dbc123deb608509288838c88a61885ebce8030f024aed8171e2b0"
+    },
+    {
+      "path": "chapters/1023/MANIFEST.json",
+      "bytes": 1643,
+      "sha256": "fae6f8cfd3ce0669663fc7cad0a40331c63afef92ba1db703bb83e41f2c55d9f"
+    },
+    {
+      "path": "chapters/1023/README.md",
+      "bytes": 886,
+      "sha256": "57e85fb0d4c632bc0dbf5b0a419d51a7a7f7767b6bbcb2cc0f226f6dfb490117"
+    },
+    {
+      "path": "chapters/1023/SOURCE.txt",
+      "bytes": 17428,
+      "sha256": "c62f525bf934c10950c478206a1e496ab4bf0671270c082e7f85c2148b876a47"
+    },
+    {
+      "path": "chapters/1023/chuong-1023.pdf",
+      "bytes": 25587489,
+      "sha256": "fc3b8365232e47a66c6b732868195e292fdc5ee7212e792eca96df8e1eeac6c0"
+    },
+    {
+      "path": "chapters/1023/trang-01.png",
+      "bytes": 3360922,
+      "sha256": "9a1ae36fdf2f0961b15c495c736c9e8d6659ff529744059b065df7fd9e58949b"
+    },
+    {
+      "path": "chapters/1023/trang-02.png",
+      "bytes": 2869437,
+      "sha256": "b087fbcab5079070bfb7b18e7a83c839f2e8b4b06310fc6fc763dd7ad4e090ee"
+    },
+    {
+      "path": "chapters/1023/trang-03.png",
+      "bytes": 2934507,
+      "sha256": "efb58a87acf393334f1a60c5c32e8ab1a9cff3248b371aa9f2e7dff7963c1f5c"
+    },
+    {
+      "path": "chapters/1023/trang-04.png",
+      "bytes": 3038113,
+      "sha256": "6d990524a18f1f45c5702d9bb0c88e9bf49a1e04eea92aec452ae1a265d2da6b"
+    },
+    {
+      "path": "chapters/1023/trang-05.png",
+      "bytes": 2911829,
+      "sha256": "a94e0aebcd7865c16ffbab49cecad193dc988846240b963fdbd6a7e5a39442db"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -23807,6 +23859,11 @@
       "sha256": "889db2d7b4748d04abffa638cafa4d668daedb3823c5b0029d9f061cc2dc07f5"
     },
     {
+      "path": "models/khoi-loi-the-than-tu-di-dong-at-1023.png",
+      "bytes": 2827880,
+      "sha256": "ff4d045b8d76061d12377ef17f9ccacafa3f0d57ef4edf9f70a6fa48cf5db371"
+    },
+    {
       "path": "models/khoi-thanh-doan-thong-lan-mang-920-ref.png",
       "bytes": 2599367,
       "sha256": "70d2b497b9a3664da1abcd339abb40240e38ca5f4ae9b7a0121a37f61a92e9ae"
@@ -24657,9 +24714,14 @@
       "sha256": "3101ec76e72fbabd3a8f0ed2f20afa96638f8503a25cf9342c237d73c3f5278b"
     },
     {
+      "path": "production/1016-1026/1023.json",
+      "bytes": 1211,
+      "sha256": "f423e877a906573f86c8bd8ffb204737043c42e0ede36361f7e2f900b923db33"
+    },
+    {
       "path": "production/1016-1026/README.md",
-      "bytes": 1009,
-      "sha256": "522c73e67d4c927d9bbd2ba2d5d7f2defadb2cf797fab4dcb3e80da9cda2e2cf"
+      "bytes": 1067,
+      "sha256": "1c3d6cc8c37a7d5266646271a426cfc4a516f040ce7990b4ee972371585afdad"
     },
     {
       "path": "production/488-498/README.md",
