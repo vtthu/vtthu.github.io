@@ -13,3 +13,6 @@ Workspace /workspace/truyen-repo/pham-nhan-tu-tien; nếu máy mới, đồng b�
 Khi đủ5PNGcuối cùng, viết production/1016-1026/1026.json: title,pages,summary,continuity,qa. Có thể chạy production/1016-1026/finish_chapter.py 1026 (script đang trỏ /workspace/truyen-repo), kiểm PNG/PDF A4/SOURCE/manifests/ZIP rồi commit và pushngay. Người dùng đã cho phép direct main, không cần hỏi lại. Cập nhật checkpoint này thành đã hoàn thành, xóa trạng thái chặn đã hết ở overview/hai memory bằng ghi chú mới, không xóa lịch sử/nguồn.
 
 Sau đó kiểm cả11chương,55PNG/11PDFnếu1026dùng5trang, cập nhậtVERIFICATION.json/ARCHIVE_MANIFEST và push báo cáo. Không đổi model/chương cũ/website ngoài dự án. Công cụ sửaảnhbắtbuộcimage_gen, không sửa tranh bằngPIL. Cần xem từng ảnh sửa lỗi người nói/đuôi thoại/trang phục/địađiểm trước bàn giao. Tool reference tối đa5paths/call, không gắn quá5. Gọiimagegen yield120000ms. Lỗi quota429khônggiảlàmđãtạo.
+
+
+Đã tạo thành công một lượt tiếp tục riêng cho1026 lúc00:47:47ngày05/12/2026(Asia/Ho_Chi_Minh), sau mốc reset báo về10phút. Trạng thái ảnh1026vẫn0trang tại thời điểm lưu; lịch không phải kết quả đã hoàn thành. Chi tiết production/1016-1026/CONTINUATION.json.

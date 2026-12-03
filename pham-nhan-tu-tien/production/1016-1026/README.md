@@ -15,3 +15,5 @@
 - Chương 1026: **chưa có ảnh** — tạm chặn do hạn mức tạo ảnh; [điểm tiếp tục](pending-1026/README.md).
 
 [Biên bản kiểm tra phần đã hoàn thành](VERIFICATION.json): 50 PNG/10 PDF A4, nguồn nguyên byte, SHA-256 và ZIP hợp lệ. Chưa hoàn thành toàn bộ 11 chương.
+
+Đã đặt lượt tiếp tục1026 lúc **00:47 ngày05/12/2026, giờViệtNam**, sau mốc mở lại hạn mức. [Thông tin lịch](CONTINUATION.json).
