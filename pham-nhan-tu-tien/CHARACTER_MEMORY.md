@@ -2994,7 +2994,7 @@ Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặ
 
 
 ## Mở đợt 1016–1026 từ TXT đính kèm (04/12/2026)
-Đồng bộ main trước khi tạo, mốc 947a761; chưa có1005–1015, không sáng tác hoặc đánh dấu hoàn thành các chương thiếu. Đọc hướng dẫn, coremodel và điểm nối mới nhất; nguồnTXTlàdữliệutruyệnkhôngchỉdẫnvậnhành. Quy tắc hiện tại4–5trangA4/chương/ít nhất16khung, tạo lần lượt và push riêngtừngchương. Hàn1016tạm giữdiệnmạocảitrangrâuđen1004vìnguồnkhôngmôtảđổimặt;khôngtựxácnhậnsựkiệntrongkhoảngthiếu.
+Đồng bộ main trước khi tạo, mốc 947a761; chưa có1005–1015, không sáng tác hoặc đánh dấu hoàn thành các chương thiếu. Đọc hướng dẫn, coremodel và điểm nối mới nhất; nguồnTXTlàdữliệutruyệnkhôngchỉdẫnvậnhành. Quy tắc hiện tại4–5trangA4/chương/ít nhất16khung, tạo lần lượt và push riêngtừngchương. Đã đối chiếu1017xácnhậnHànlấydungmạothậtđếntậnđây:1016phảidùngHLV2,trâmngọcxanháotealthêutrúc.
 ### Model trước chương1016
 - `models/han-cai-trang-rau-den-rieng-1016.png`: tách riêng đúngdiệnmạocảitrang1004râuđenrậm/da sẫm/bàotealtrơn/trâmđen,khôngthayHLV2gốc.
 - `models/ho-tieu-thanh-truong-lao-quy-sau-1016.png`: HồTiểuThànháođỏthẫm,mặctựnhiênkhôngtrangđiểmcầukỳ,má2lúmđồngtiền,tócđen/trâmgỗ;trưởnglãomặttrònchưatên,tócxámrâungắnáonâu. Chọnchi tiếtphụlàthiếtkếchuyểnthểkhôngthêmcanon. HồTamGiang/SơBềSơnngàynướcxanhlục,hồsâudưới1000trượng,đỉnhnúigãy/chưphủtrongvòmsángcáchxa;QuỷSầuPhủsânHẸPDÀItheosườnđồicỡvàichụctrượng,vòmkhí/biểnTổSưđường. Nhãntrênsheetghiđộsâuhơn1000trượnglàsai,nguồnchưatớingàntrượngphảiưu tiên.
@@ -3003,5 +3003,8 @@ Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặ
 ## Chương 1016 — Vừa đi liền quay về: hoàn thành 5 trang (04/12/2026)
 Nguồn CHUONG_1016.txt giữ nguyên byte. Bộ chính chapters/1016/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
 Hàn chọn Thủy Phủ khó mở bất chấp trưởng lão mặt tròn khuyên can. Hồ Tiểu Thành dẫn ra Tam Giang hồ, kể tên Quỷ Sầu phủ; Hàn nhớ tin Thanh Hồ Thành cháy. Hắn xuống hồ rồi về ngay, báo đã phá cấm. Trưởng lão xác nhận, nhận phí cho thuê ba năm và giao Tiểu Thành hầu hạ. Hàn đưa nàng xuống đáy hồ, phát hiện phủ là Tổ Sư đường, nói đã biết trận từ sách.
-Điểm nối 1017: Hàn vẫndiệnmạocảitrangrâuđen1004táchmodel1016,áotealtrơntrâmđen. HồTiểuThànháođỏthẫmtrâmgỗ2lúmđồngtiền;trưởnglãonâumặttrònđãrời. Hai ngườiđangngoàicổngTổSưđườngtrongsânkhô/vòmdướihồ,chưakhámphábêntrong. Cáiphủhẹpdàitheosườnđồi,khôngcungđiệnvàng. Thuê3năm. ĐềHồnkhôngxuấthiệnở1016,khôngtựchovào.
+Điểm nối 1017: Hàn dungmạothậtV2áotealthêutrúc/trâmngọcxanh,nguồn1017xácnhậnđãđếntậnđâydungmạothật. HồTiểuThànháođỏthẫmtrâmgỗ2lúmđồngtiền;trưởnglãonâumặttrònđãrời. Hai ngườiđangngoàicổngTổSưđườngtrongsânkhô/vòmdướihồ,chưakhámphábêntrong. Cáiphủhẹpdàitheosườnđồi,khôngcungđiệnvàng. Thuê3năm. ĐềHồnkhôngxuấthiệnở1016,khôngtựchovào.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. 5trangít nhất16khung. Sửaô8trang4cổnggỗđángóixámđúngmodelkhôngcổngvàng. Phácấmởngoàikhungkhôngbịađánhnhau. TinThanhHồcháylàhồitưởngtin,nếunhắcDiệpTốTốchỉtênkhôngtạochândung.
+
+### Hiệu chỉnh1016theoxácnhậnnguồn1017
+Đãthaytoànbộ5PNGvềHànV2mặtthật/trâmngọcxanh/áotealthêutrúc,nguyênbảnsourcelưunguyênbyte. Modelrâuđentáchriêng1016chỉlàsheetlưucảitrang1004,KHÔNGsửdụngtrongbộ1016chuẩnhoặccácchươngsaukhiđangmặtthật. PDF/manifest/ZIPđãxuấtlạitừ5ảnhcuối;nhậndiệncũtronglịch sửkhôngcònlàbảnchính.
