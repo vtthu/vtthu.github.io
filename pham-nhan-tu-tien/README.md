@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1016–1026
 
-[Mục lục và tiến độ](production/1016-1026/README.md): **9/11 chương, 45 PNG, 9 PDF A4**.
+[Mục lục và tiến độ](production/1016-1026/README.md): **10/11 chương, 50 PNG, 10 PDF A4**.
 
 ## Đợt chương 992–1004
 
@@ -100,6 +100,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1025: Diệt cỏ tận gốc](chapters/1025/): 5 trang; [PDF A4](chapters/1025/chuong-1025.pdf)
 
 - [Chương 1024: Diệt Ngũ Ác](chapters/1024/): 5 trang; [PDF A4](chapters/1024/chuong-1024.pdf)
 
