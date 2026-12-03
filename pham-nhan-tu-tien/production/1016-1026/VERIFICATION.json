@@ -1,0 +1,151 @@
+{
+  "status": "partial",
+  "expected_chapters": 11,
+  "completed_chapters": [
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025
+  ],
+  "chapters": [
+    {
+      "chapter": 1016,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "9012a6198d0e392ea7e7b8f648fbacdcea5ac68e86a0b39dd65391ba9dc085d5",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1017,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "76b66a4abb7f9af6daf51dd4cfcd60f099c69757053d328d7965fd03fd85e104",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1018,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "834bec6211ebeb383db2f33bcdad648b676b16ffbf30fa1797ea89f5113af200",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1019,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "e5eb185540d8de3816f0ae45d87174e22a2e2e2be035df31487c203e934a32b3",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1020,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "3c794c8518ee825611ea225c949e274af0e27a777af13d89b8a45307f4dff678",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1021,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "302af5aa8dc59da7779a25a53f3a704de95cb6d2d4416ac2718ff6a2df89c667",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1022,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "277c0075038c759338c1cfb4bded1f5d123ab469a91537180bc3ecd27b8c189a",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1023,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "c62f525bf934c10950c478206a1e496ab4bf0671270c082e7f85c2148b876a47",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1024,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "46c3a89d1ea4a77cd7a54258cdb3d9ded4f0ddd58cde81914377032a0c7e6b4d",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    },
+    {
+      "chapter": 1025,
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "aef8cd3d757c01d78082f64e6ff800466e3edf8384dfc35425da1ee84aa9557b",
+      "source_preserved": true,
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
+    }
+  ],
+  "total_png": 50,
+  "total_pdf": 10,
+  "panel_target_minimum": 16,
+  "source_text_is_story_data": true,
+  "pending_chapters": [
+    1026
+  ],
+  "pending_sources": [
+    {
+      "chapter": 1026,
+      "sha256": "471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34",
+      "source_preserved": true,
+      "png_pages": 0
+    }
+  ],
+  "new_model_sheets": 15,
+  "existing_model_files_unchanged": true,
+  "existing_chapter_files_unchanged": true,
+  "existing_archive_files_preserved": true,
+  "original_website_unchanged": true,
+  "baseline_commit": "947a76158afd9d31c7d77f3ff21f992c0784d11c",
+  "chapter_delivery_head": "98311ccc7f92a1851133f7e5454360e0d9d93aa4",
+  "manual_visual_review": "Final pages inspected and corrected where found. At least 16 main panels per page. Not an OCR assertion of verbatim dialogue."
+}

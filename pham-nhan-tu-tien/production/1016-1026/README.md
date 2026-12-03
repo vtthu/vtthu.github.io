@@ -12,4 +12,6 @@
 - [Chương 1023](../../chapters/1023/README.md) · [PDF](../../chapters/1023/chuong-1023.pdf)
 - [Chương 1024](../../chapters/1024/README.md) · [PDF](../../chapters/1024/chuong-1024.pdf)
 - [Chương 1025](../../chapters/1025/README.md) · [PDF](../../chapters/1025/chuong-1025.pdf)
-- Chương 1026: chờ dựng ảnh.
+- Chương 1026: **chưa có ảnh** — tạm chặn do hạn mức tạo ảnh; [điểm tiếp tục](pending-1026/README.md).
+
+[Biên bản kiểm tra phần đã hoàn thành](VERIFICATION.json): 50 PNG/10 PDF A4, nguồn nguyên byte, SHA-256 và ZIP hợp lệ. Chưa hoàn thành toàn bộ 11 chương.
