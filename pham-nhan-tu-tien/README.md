@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1016–1026
 
-[Mục lục và tiến độ](production/1016-1026/README.md): **6/11 chương, 30 PNG, 6 PDF A4**.
+[Mục lục và tiến độ](production/1016-1026/README.md): **7/11 chương, 35 PNG, 7 PDF A4**.
 
 ## Đợt chương 992–1004
 
@@ -100,6 +100,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1022: Đơn độc xông vào Tiên Cung](chapters/1022/): 5 trang; [PDF A4](chapters/1022/chuong-1022.pdf)
 
 - [Chương 1021: Bẩm báo lên trên](chapters/1021/): 5 trang; [PDF A4](chapters/1021/chuong-1021.pdf)
 
