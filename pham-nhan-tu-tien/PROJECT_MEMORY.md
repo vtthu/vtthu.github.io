@@ -2785,3 +2785,16 @@ Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặ
 
 ### Hiệu chỉnh1016theoxácnhậnnguồn1017
 Đãthaytoànbộ5PNGvềHànV2mặtthật/trâmngọcxanh/áotealthêutrúc,nguyênbảnsourcelưunguyênbyte. Modelrâuđentáchriêng1016chỉlàsheetlưucảitrang1004,KHÔNGsửdụngtrongbộ1016chuẩnhoặccácchươngsaukhiđangmặtthật. PDF/manifest/ZIPđãxuấtlạitừ5ảnhcuối;nhậndiệncũtronglịch sửkhôngcònlàbảnchính.
+
+
+## Đăng ký model chương 1017 trước khi dựng ảnh
+- models/to-su-duong-vo-hinh-luc-1017.png: bố cục sân hẹp–hai hành lang–sảnh bồ đoàn mục–sân đá trắng–điện; vạc đồng xanh/rêu, non nửa nước xanh, một hoa súng xanh sẫm; chín tầng Trường Sinh bài người sống, hai sách kim ngọc lịch sử/gia phả, ngọc giản Vô Hình Lục ẩn trong bài Thường Thanh Lưu; bình sứ son. Nguồn tự mâu thuẫn hoa xanh sẫm/vàng, giữ mô tả đầu xanh sẫm xuyên suốt. Nhãn thần vị/bài vị trên sheet chỉ là nhãn hình minh họa, không đổi tính chất Trường Sinh bài người sống.
+- models/dong-phuong-bach-dao-co-tan-the-so-luu-1017.png: Đông Phương Bạch cùng mặt cung chủ sheet1003, cẩm bào trắng; Đào Cơ thân mới thiếu niên áo tím/đỏ/vàng rực rỡ, mặt trẻ khác thân cũ và khác người cháu áo vàng; chưởng môn Sơ Lưu trẻ tuấn dật sa bào xanh; phi toa trắng dài mười trượng. Chi tiết khuôn mặt/trang phục không nêu nguồn là lựa chọn hình họa, không thêm lore. Nhãn phụ 'Tam Công Tử' trên sheet là lỗi chữ, tuyệt đối bỏ, không phải danh vị Đông Phương Bạch. Vẫn dùng Lữ Vân/Hắc Đao1004, Hồ Tiểu Thành/Lỗ trưởng lão1016. Lỗ là tên của lão mặt tròn áo nâu đã có, không tạo người mới.
+- Hàn Lập1016 trở đi dung mạo thật V2 theo câu nói rõ1017; Đề Hồn thức tỉnh áo đen bạc1004, chỉ xuất hiện sau Hồ Tiểu Thành rời đi. Không vẽ thêm cầu nối1005–1015.
+
+
+## Chương 1017 — Chờ người: hoàn thành 5 trang (04/12/2026)
+Nguồn CHUONG_1017.txt giữ nguyên byte. Bộ chính chapters/1017/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn Lập cùng Hồ Tiểu Thành tra xét Tổ Sư đường, thu vạc và tìm Vô Hình Lục. Hắn tặng đan dược, truyền công pháp và khuyên nàng rời đi; sau đó cùng Đề Hồn chuẩn bị đón địch. Nửa tháng sau nhóm Đông Phương Bạch tới Sơ Bề Sơn.
+Điểm nối 1018: Đông Phương Bạch trên phi toa trắng hỏi chưởng môn Sơ Lưu và Lỗ trưởng lão có tiết lộ tin ra ngoài không; chưa có câu trả lời. Hàn Lập giữ dung mạo thật V2, Đề Hồn áo đen bạc, Đào Cơ thân mới áo tím rực rỡ.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Sửa trang2 nhầm lão mặt tròn thành Hồ Tiểu Thành, trang1 bỏ vạc xuất hiện lại sau khi thu, trang4 sửa cửa nhìn ra đáy hồ thay vì mặt nước. Đã xem cả5ảnh. Hoa súng giữ xanh sẫm theo mô tả đầu nguồn; nguồn vẫn giữ nguyên các dị bản Thanh Tịnh/Thanh Tinh và màu hoa.
