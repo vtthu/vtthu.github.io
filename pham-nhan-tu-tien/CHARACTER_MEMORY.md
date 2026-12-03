@@ -3032,3 +3032,14 @@ Nguồn CHUONG_1018.txt giữ nguyên byte. Bộ chính chapters/1018/ gồm PNG
 Đông Phương Bạch sát hại hai thủ lĩnh Sơ Lưu để giữ bí mật, rồi mở xoáy nước và Linh Vực xuống Quỷ Sầu phủ. Hàn Lập cự tuyệt đề nghị giao bảo vật; Hắc Đao xuất thủ nhưng gặp khắc tinh Đề Hồn. Nàng hiện Hình Thú, phóng xích đỏ từ mắt giữa trán.
 Điểm nối 1019: Xích đỏ của Hình Thú vừa xuyên qua các quỷ vật trong đao khí; Hắc Đao đang thu đao, chưa dựng kết quả sang1019. Hai thủ lĩnh Sơ Lưu đã chết. Vùng nước bị giam trong Linh Vực xanh, lòng sân còn khô.
 Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem5ảnh, sửa nam áo đen nhầm ở trang3 thành Đề Hồn nữ áo đen bạc. Model xích sửa đúng xuất phát từ mắt trán; cảnh chết thể hiện qua rêu/hoa và bóng áo che kín.
+
+
+## Đăng ký model1019 trước khi dựng ảnh
+models/kim-cuong-moc-long-thiet-ky-1019.png: bốn Nộ Mục Kim Cương pháp trận, mỗi vị một đầu hai tay: tím xanh cầm bảo tán bảy màu khóa nguyên khí; chàm cầm bảo kính trắng; đỏ cầm kiếm mưa lửa năm màu; đen cầm mãng phun thanh lôi tử điện. Đây là tượng/trận, không phải khôi lỗi tám tay của Sa Tâm959. Bàn Long Mộc thương xanh sẫm, Mộc thiên cự long kết từ chồi gỗ, bóng cổ mộc tái sinh;18thiết kỳ xích hồng của Lữ Vân; Thanh Trúc giữ nguyên kiếm770. Kiếm tinh quang nhỏ là đòn thần niệm vô hình vào thức hải. Nhãn header phi xa/hồ lô và cột binh khí Lữ Vân trên sheet là phần sinh thừa, KHÔNG sử dụng, không thêm pháp khí/lore/tên chiêu ngoài TXT. Hắc Đao chết1019, không đưa lại vào cảnh sau; Đào Cơ không bị Hàn đánh khi hắn lướt qua.
+
+
+## Chương 1019 — Mời địch vào trận: hoàn thành 5 trang (04/12/2026)
+Nguồn CHUONG_1019.txt giữ nguyên byte. Bộ chính chapters/1019/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Đề Hồn phá quỷ vật; Hàn Lập tập sát Hắc Đao, phá mộc long và mộc thương của Đông Phương Bạch. Cung chủ tự phụ bước vào trận bốn Kim Cương. Đòn thần niệm làm tan bóng cổ mộc, để lửa và lôi điện phủ xuống; bên ngoài Đề Hồn đối chiến Lữ Vân cùng Đào Cơ.
+Điểm nối 1020: Đông Phương Bạch đang bị ngũ sắc hỏa vũ/thanh lôi tử điện che phủ sau đòn tinh quang vào thức hải, chưa có kết quả cuối. Lữ Vân điều18thiết kỳ đỏ vây Hình Thú, Đào Cơ thân mới tím còn sống; Hắc Đao đã chết cả Nguyên Anh.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem5ảnh, sửa đuôi thoại cảm tạ về Hắc Đao; sửa bộ bốn Kim Cương trang3 khớp màu/vật cầm model. Đòn cổ và nuốt Nguyên Anh thể hiện kín qua áo/linh quang, không đổi kết quả truyện.
