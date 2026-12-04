@@ -1,9 +1,9 @@
 # Đợt chương 1033–1044
 
-Đã hoàn thành **1/12 chương, 5 trang PNG và 1 PDF A4**. Mỗi trang ít nhất16khung vuông và dài đan xen; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
+Đã hoàn thành **2/12 chương, 10 trang PNG và 2 PDF A4**. Mỗi trang ít nhất16khung vuông và dài đan xen; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
 
 - [Chương 1033](../../chapters/1033/README.md) · [PDF](../../chapters/1033/chuong-1033.pdf)
-- Chương 1034: chờ dựng ảnh.
+- [Chương 1034](../../chapters/1034/README.md) · [PDF](../../chapters/1034/chuong-1034.pdf)
 - Chương 1035: chờ dựng ảnh.
 - Chương 1036: chờ dựng ảnh.
 - Chương 1037: chờ dựng ảnh.
