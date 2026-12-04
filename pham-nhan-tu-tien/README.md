@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1033–1044
 
-[Mục lục và tiến độ](production/1033-1044/README.md): **3/12 chương, 15 PNG, 3 PDF A4**.
+[Mục lục và tiến độ](production/1033-1044/README.md): **4/12 chương, 20 PNG, 4 PDF A4**.
 
 ## Đợt chương 1016–1026
 
@@ -104,6 +104,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1036: Mở phong ấn](chapters/1036/): 5 trang; [PDF A4](chapters/1036/chuong-1036.pdf)
 
 - [Chương 1035: Thái Tuế phủ](chapters/1035/): 5 trang; [PDF A4](chapters/1035/chuong-1035.pdf)
 
