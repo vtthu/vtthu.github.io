@@ -14,3 +14,7 @@
 - Chương 1042: chờ dựng ảnh.
 - Chương 1043: chờ dựng ảnh.
 - Chương 1044: chờ dựng ảnh.
+
+## Điểm dừng hạn mức ảnh
+
+1042 có3ảnhnháp1/2/4, thiếu3/5vàcầnsửa1/2, chưaPDF/chưahoànthành.1043–1044chưa dựng. [Checkpoint và hướng dẫn tiếp tục](pending-1042/README.md) · [Trạng thái máy đọc](CHECKPOINT.json). Mốcresettool00:51:46ngày06/12/2026Asia/Ho_Chi_Minh.

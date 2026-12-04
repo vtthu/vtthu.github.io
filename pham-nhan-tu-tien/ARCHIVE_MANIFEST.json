@@ -7374,13 +7374,13 @@
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 662109,
-      "sha256": "b156daaf16951c7c076913dc1bd2d740e2b54ba6ce13d5d710f4c93b530beb3a"
+      "bytes": 664471,
+      "sha256": "e56e4f03cb743ef1ac88626ef1a5d171727e1ec2273206d9dbad3e4813ce10a3"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 608325,
-      "sha256": "b64b425f425584cd5209ecd66c328aa718fc7d7b4fbb0a2115021e9b9f8093ce"
+      "bytes": 610687,
+      "sha256": "7dedf8e02de546ade862d69362babaeaddac1b295197f18ada60aec45b3347fe"
     },
     {
       "path": "README.md",
@@ -23918,6 +23918,11 @@
       "sha256": "5d87e223f01e324e3db4e2786fdee4e530969c7182febfc7635f4d32863a8b0f"
     },
     {
+      "path": "models/am-duong-song-sinh-nhat-nguyet-ky-1042.png",
+      "bytes": 3245499,
+      "sha256": "f2e561de1d2f449c3604351a7574ce7cc6cf0cd495064207a93371b59373c3ca"
+    },
+    {
       "path": "models/am-quat-khoi-loi-hoa-lo-hac-an-730.png",
       "bytes": 2659762,
       "sha256": "296ab861712a62d4cab5d641d725cc730561f463c5e8b57f9817c376b490444e"
@@ -25583,24 +25588,64 @@
       "sha256": "ed89f2ddc50fc9291323a49b06c78187c596e86d7be5616df89d97312d442809"
     },
     {
+      "path": "production/1033-1044/1042-prompts.json",
+      "bytes": 16168,
+      "sha256": "64100899ae10639e254a01fb969b0bb3382af65974ec4f530d6295d7f6df4ae8"
+    },
+    {
       "path": "production/1033-1044/BASELINE.txt",
       "bytes": 41,
       "sha256": "32287f35a4822d576b617d3b4e96482fa20794438eeceba845055eabccd776fc"
     },
     {
+      "path": "production/1033-1044/CHECKPOINT.json",
+      "bytes": 1786,
+      "sha256": "4d7e8a870a56335056cc451000ea498f01893e2c58c1ffb22bfa20bf333884dd"
+    },
+    {
       "path": "production/1033-1044/README.md",
-      "bytes": 1187,
-      "sha256": "35960d4e6f1f0453effc89c0e6ce6b9f7649a8b817efe8023b1dca9d9e8de082"
+      "bytes": 1503,
+      "sha256": "212bbf72b46e1e89df88dfb1270105f63c79c56ad44bccb0213c761599ff11e2"
     },
     {
       "path": "production/1033-1044/SOURCES.json",
-      "bytes": 2880,
-      "sha256": "16c2fec632c7d612d7c78c4deb6c02345b3b88c076b7438e6dd68d2c9b50baee"
+      "bytes": 3231,
+      "sha256": "38513e07ee3f93984dc5b498de717419136ce1f43bafdc82fc02edde1b718fe7"
+    },
+    {
+      "path": "production/1033-1044/VERIFICATION.json",
+      "bytes": 4573,
+      "sha256": "db0e8ca970b8eb80009ed04b01d385ed75c9bfecb644184d4a91f7afaaa8280a"
     },
     {
       "path": "production/1033-1044/finish_chapter.py",
       "bytes": 5429,
       "sha256": "06edc9a1b063b391f1d8f74ffbeaedf209531a2f5e2323c1e35287967330cd32"
+    },
+    {
+      "path": "production/1033-1044/pending-1042/README.md",
+      "bytes": 5429,
+      "sha256": "464ff5e3758e49eabc8e89450f91560ca5d93ee03e66ec3e2316c7571dce0333"
+    },
+    {
+      "path": "production/1033-1044/pending-1042/SOURCE.txt",
+      "bytes": 16771,
+      "sha256": "26bd98115d538920253c2ad4a46b400646d94b5c9a656905eecc207cacc2843d"
+    },
+    {
+      "path": "production/1033-1044/pending-1042/draft-trang-01.png",
+      "bytes": 3111672,
+      "sha256": "f23757e9f8f8d8d92524431d5420bbefdf5fc3b75479bcc0d0f90e390b5b7a53"
+    },
+    {
+      "path": "production/1033-1044/pending-1042/draft-trang-02.png",
+      "bytes": 2990739,
+      "sha256": "0628095aca32139a6ad97847720817029640af7d19c50fb07cc6ec008f17c771"
+    },
+    {
+      "path": "production/1033-1044/pending-1042/draft-trang-04.png",
+      "bytes": 3311697,
+      "sha256": "2422efad023b0f4fb4eb87832666063209089e656f37365f2ae00ca6b0e851e3"
     },
     {
       "path": "production/1033-1044/sources/1033/SOURCE.txt",
@@ -25661,6 +25706,11 @@
       "path": "production/1033-1044/sources/1044/SOURCE.txt",
       "bytes": 14905,
       "sha256": "cbfba715fb359fa4d1c259832dd4d16de152ba610af975d74bdc245279e26cd9"
+    },
+    {
+      "path": "production/1033-1044/verify_batch.py",
+      "bytes": 5628,
+      "sha256": "432f5cf2adf5648986b9ebd6409a00ea578d140a61a99b629e500ecfce6a8e61"
     },
     {
       "path": "production/488-498/README.md",

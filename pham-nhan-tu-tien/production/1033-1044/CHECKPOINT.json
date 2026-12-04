@@ -1,0 +1,69 @@
+{
+  "status": "blocked_image_quota",
+  "completed_chapters": [
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041
+  ],
+  "completed_png": 45,
+  "completed_pdf": 9,
+  "pending_chapters": [
+    1042,
+    1043,
+    1044
+  ],
+  "pending_1042": {
+    "source_sha256": "26bd98115d538920253c2ad4a46b400646d94b5c9a656905eecc207cacc2843d",
+    "full_text_read": true,
+    "planned_pages": 5,
+    "draft_pages": [
+      {
+        "page": 1,
+        "path": "production/1033-1044/pending-1042/draft-trang-01.png",
+        "sha256": "f23757e9f8f8d8d92524431d5420bbefdf5fc3b75479bcc0d0f90e390b5b7a53",
+        "status": "reviewed_needs_corrections"
+      },
+      {
+        "page": 2,
+        "path": "production/1033-1044/pending-1042/draft-trang-02.png",
+        "sha256": "0628095aca32139a6ad97847720817029640af7d19c50fb07cc6ec008f17c771",
+        "status": "reviewed_needs_corrections"
+      },
+      {
+        "page": 4,
+        "path": "production/1033-1044/pending-1042/draft-trang-04.png",
+        "sha256": "2422efad023b0f4fb4eb87832666063209089e656f37365f2ae00ca6b0e851e3",
+        "status": "reviewed_available_not_chapter_complete"
+      }
+    ],
+    "missing_pages": [
+      3,
+      5
+    ],
+    "pages_needing_corrections": [
+      1,
+      2
+    ],
+    "pdf_created": false,
+    "chapter_complete": false
+  },
+  "unread_unstarted_chapters": [
+    1043,
+    1044
+  ],
+  "blocker": {
+    "http_status": 429,
+    "type": "usage_limit_reached",
+    "resets_at_epoch": 1796493106,
+    "resets_at_utc": "2026-12-05T17:51:46Z",
+    "resets_at_Asia_Ho_Chi_Minh": "2026-12-06T00:51:46+07:00"
+  },
+  "previous_batch_1016_1026": "complete_55_png_11_pdf; 1026 completed in this run",
+  "resume_instructions": "production/1033-1044/pending-1042/README.md"
+}
