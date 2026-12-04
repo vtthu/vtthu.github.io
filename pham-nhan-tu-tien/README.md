@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1033–1044
 
-[Mục lục và tiến độ](production/1033-1044/README.md): **8/12 chương, 40 PNG, 8 PDF A4**.
+[Mục lục và tiến độ](production/1033-1044/README.md): **9/12 chương, 45 PNG, 9 PDF A4**.
 
 ## Đợt chương 1016–1026
 
@@ -104,6 +104,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1041: Một màn mạo hiểm](chapters/1041/): 5 trang; [PDF A4](chapters/1041/chuong-1041.pdf)
 
 - [Chương 1040: Dốc sức khuyển mã](chapters/1040/): 5 trang; [PDF A4](chapters/1040/chuong-1040.pdf)
 
