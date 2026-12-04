@@ -1,4 +1,6 @@
-# Chương 1026 chưa dựng ảnh — điểm tiếp tục
+# Chương 1026 — checkpoint lịch sử đã xử lý
+
+**Đã hoàn tất ngày 05/12/2026 (Asia/Ho_Chi_Minh): 5 PNG thật, PDF A4, SOURCE và MANIFEST tại [chapters/1026](../../../chapters/1026/README.md). Model mới đã đăng ký. Trở ngại quota cũ đã được xử lý; phần dưới giữ lịch sử, không phải tiến độ hiện tại.**
 
 Trạng thái lúc lưu: 1016–1025 đã hoàn thành và đẩy main, 50 PNG/10 PDF A4. Chương1026: **0 PNG, chưa PDF, chưa model mới**, không phải chương hoàn thành. Công cụ image_gen trả429 usage_limit_reached; mốc reset báo về2026-12-04T17:37:34Z (00:37:34 ngày05/12/2026 Asia/Ho_Chi_Minh).
 

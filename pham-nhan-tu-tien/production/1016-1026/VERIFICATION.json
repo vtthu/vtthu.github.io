@@ -1,5 +1,5 @@
 {
-  "status": "partial",
+  "status": "complete",
   "expected_chapters": 11,
   "completed_chapters": [
     1016,
@@ -11,7 +11,8 @@
     1022,
     1023,
     1024,
-    1025
+    1025,
+    1026
   ],
   "chapters": [
     {
@@ -123,29 +124,30 @@
       "png_decodes": true,
       "manifest_hashes_match": true,
       "zip_valid": true
-    }
-  ],
-  "total_png": 50,
-  "total_pdf": 10,
-  "panel_target_minimum": 16,
-  "source_text_is_story_data": true,
-  "pending_chapters": [
-    1026
-  ],
-  "pending_sources": [
+    },
     {
       "chapter": 1026,
-      "sha256": "471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34",
+      "png_pages": 5,
+      "pdf_pages": 5,
+      "pdf_format": "A4 portrait",
+      "source_sha256": "471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34",
       "source_preserved": true,
-      "png_pages": 0
+      "png_decodes": true,
+      "manifest_hashes_match": true,
+      "zip_valid": true
     }
   ],
-  "new_model_sheets": 15,
+  "total_png": 55,
+  "total_pdf": 11,
+  "panel_target_minimum": 16,
+  "source_text_is_story_data": true,
+  "pending_chapters": [],
+  "new_model_sheets": 16,
   "existing_model_files_unchanged": true,
   "existing_chapter_files_unchanged": true,
   "existing_archive_files_preserved": true,
   "original_website_unchanged": true,
   "baseline_commit": "947a76158afd9d31c7d77f3ff21f992c0784d11c",
-  "chapter_delivery_head": "98311ccc7f92a1851133f7e5454360e0d9d93aa4",
+  "chapter_delivery_head": "85f8115e6d94cf516f281145b9c7a5f165ff97c1",
   "manual_visual_review": "Final pages inspected and corrected where found. At least 16 main panels per page. Not an OCR assertion of verbatim dialogue."
 }
