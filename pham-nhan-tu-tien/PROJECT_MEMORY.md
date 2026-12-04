@@ -2911,3 +2911,16 @@ Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặ
 
 ### Đã xử lý checkpoint quota 1026 (05/12/2026)
 1026 đã tạo và xem kiểm đủ 5 PNG thật, PDF A4 5 trang, SOURCE khớp SHA256 471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34. Toàn đợt 1016–1026 đủ 11 chương, 55 PNG/11 PDF. Các ghi chú thiếu ảnh/quota trước đây chỉ còn giá trị lịch sử.
+
+
+## Model1033 — đăng ký trước khi dựng (05/12/2026)
+models/bi-canh-tinh-viem-that-sac-1033.png: HànV2 đúng mặt/teal/trâmngọc xanh gốc, tay áo nguyên theo modelV2 khi nguồn mở đầu sau bế quan; không dựng cảnh thay áo/chữa thương hoặc suy diễn 1027–1032. ĐềHồn nữ đenbạc mặt1021. TinhViêm tiểu nhân linh thể NGÂN DIỄM người lớn thu nhỏ theoTV502, thêm thải diễm bảy màu trên đầu đúng1033, không trẻ em thịt da. Bí cảnh: một điện vàng/bồđoàn bạchngọc/quảngtrường đátrắng/rừng/mùxám; khác điện truyền tống1025 và KimNguyênTiênCung. Saubiếnđộng: cộtvàng, cửavôhình chặn, hai dãy núiVÀNG/rừnggiữa, xíchXÁM to bằngvại thả từmâyxám/lôiXÁM. Ngoài: ThanhTi/BạchThủ/cộtvàng/mâyvàng/DưLương nhàthô.
+models/hoang-phong-hac-sat-du-luong-1033.png: Lâm sưthúc bàlão tócxámtrắng/xàtrượngVÀNG; đệtử namda trắng; mônchủ trungniên mặtvàng; thiếuphụ; lãođầubạc. CùngáoVÀNGĐẤT, không hoàngbào sứ. HaiHắcSát namáođen mặtâm lệ khácnhau. DânDưLương áo thô. Khuônmặt/trâm/râu/đai là lựa chọn hìnhhọa đểliên tục, khôngthêm tên/cảnhgiới/lore. Đĩatruyềntin là trận bàn, khôngphápkhímới.
+Nguồn1033 đãđọcđầyđủ; 1027–1032 chưa có chương trongrepo, không bịa cầu nối. Yêu cầu mới: 16khung/trang, VUÔNG và DÀI đanxen, khônglưới4x4đều.
+
+
+## Chương 1033 — Dị tượng trùng thiên: hoàn thành 5 trang (05/12/2026)
+Nguồn CHUONG_1033.txt giữ nguyên byte. Bộ chính chapters/1033/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung vuông và dài đan xen, model PNG gốc gắn trực tiếp theo nhân vật.
+Bồ đoàn bạch ngọc tan thành bột, bí cảnh rung chuyển và lối ra biến mất. Đề Hồn kể các lần chấn động khi Hàn Lập bế quan; cột vàng phóng từ đại điện, lực vô hình ngăn cửa. Bên ngoài, dân Dư Lương kinh hãi, Hoàng Phong môn và Hắc Sát tông truyền tin. Hơn nửa tháng sau, bí cảnh mở rộng thành hẻm núi giữa hai dãy núi vàng, xích xám mang lôi điện; Hàn thử chạm rồi đi sâu. Ngoài Thanh Ti, mấy vạn tu sĩ tụ tập, Hoàng Phong môn bị đẩy ra sau; lão đầu bạc thắc mắc người Tiên cung vắng mặt.
+Điểm nối 1034: Hàn bay vào đường sâu bí cảnh, chưa tới nơi mới. Đề Hồn nữ đen bạc và Tinh Viêm ngân diễm đầu bảy màu vẫn ở bí cảnh. Ngoài: cột vàng mạnh hơn; Hoàng Phong môn gồm Lâm sư thúc/đệ tử và ba Kim Tiên mới tới, chờ cùng các tông môn. Chưa có lời giải người Tiên cung.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem đủ 5 trang, 16 khung vuông/dài mỗi trang; sửa trang3 bỏ các nhân vật xuất hiện sớm, chỉ Lâm và đệ tử trước khi Hắc Sát tới; sửa số trang1 và bồ đoàn đã tan, bỏ bồ đoàn tái hiện trang4. Không suy diễn 1027–1032. Thoại đúng người, mới Tinh Viêm bảy màu và quần chúng đã đăng ký model. Không tuyên bố đối chiếu OCR nguyên văn.
