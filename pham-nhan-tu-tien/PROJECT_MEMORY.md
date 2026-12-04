@@ -2896,3 +2896,18 @@ Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặ
 
 
 Đã tạo thành công một lượt tiếp tục riêng cho1026 lúc00:47:47ngày05/12/2026(Asia/Ho_Chi_Minh), sau mốc reset báo về10phút. Trạng thái ảnh1026vẫn0trang tại thời điểm lưu; lịch không phải kết quả đã hoàn thành. Chi tiết production/1016-1026/CONTINUATION.json.
+
+
+## Model1026 — đăng ký trước khi dựng (05/12/2026)
+models/ky-ma-tu-giam-sat-hoa-ba-1026.png: KỳMaTử namcao tócđỏ/dacopperđỏ/tứchidài, áosẫmđỏviềnlửaVÀNG/trâmvàng làquyướchìnhhọa. GiámSátTiênSứtrẻ chưa nêutên cómặtriêng/tócđen/hoàngbào/mặctrờivàngtheohệ607, khônggánnhânthân/mặthai sứ607. ĐoạnThìHỏaBả thânvàngngưngthực/lửađỉnhvàng/>2000đạovăn; lôitrậntiavàng2ngườikhác hỏakhônggiantrận1người; lụađenphẳng100trượng. TênHắcTrùLưuQuangĐới tựsinh trênsheet KHÔNGcanon, chỉgọi dảilụađen. HànV2teal/tayphảiáorách và ĐềHồnđenbạc theo1021, khôngCựMa1026. Điện12cộtbạc/cửađenđãvỡ theo1025. Nguồn1026 đãđọcđầyđủ, hash471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34; hạnmứcđãmởlại, đangdựng5trangthật, chưađánhdấuhoànthành.
+
+
+## Chương 1026 — Một chút phong ba: hoàn thành 5 trang (05/12/2026)
+Nguồn CHUONG_1026.txt giữ nguyên byte. Bộ chính chapters/1026/ gồm PNG, PDF A4, SOURCE và manifest; mỗi trang ít nhất16khung, model PNG gốc gắn trực tiếp theo nhân vật.
+Hàn Lập và Đề Hồn kích hoạt truyền tống trận rồi thoát khỏi điện, để lại màn cầu giam Kỳ Ma Tử và giám sát tiên sứ. Kỳ Ma Tử dùng Đoạn Thì Hỏa Bả phá màn cầu, truy đuổi bằng hỏa diễm kết hợp Không Gian. Dải lụa đen phá lôi trận; Hàn Lập bảo Đề Hồn ôm lấy mình, liên tiếp đánh quyền ảnh ngăn truy kích.
+Điểm nối 1027: Hàn Lập vẫn là chân thân V2 áo teal, tay áo phải rách; Đề Hồn áo đen bạc đi cùng, chưa vào Hoa Chi Động Thiên. Cuối chương Hàn Lập thở dốc vì hao tổn, chưa xác nhận thoát truy đuổi. Không tự tạo cầu nối 1027.
+Kiểm tra: PNG giải mã, đủ trang/PDF A4 không cắt; người nói, mặt/trang phục/bối cảnh và số lượng đối chiếu ảnh. Đã xem đủ 5 ảnh, mỗi trang 16 khung vuông và dài đan xen. Đã sửa mặt thần hồn Đông Phương Bạch, màn cầu bao cả trận với hai địch bên trong, số khung 8 trang 4 và mắt nâu tự nhiên Hàn Lập. Model mới ky-ma-tu-giam-sat-hoa-ba-1026.png đăng ký trước dùng; sứ trẻ không gán tên, không lấy mặt sứ 607. Không có biến thân Cự Ma.
+
+
+### Đã xử lý checkpoint quota 1026 (05/12/2026)
+1026 đã tạo và xem kiểm đủ 5 PNG thật, PDF A4 5 trang, SOURCE khớp SHA256 471bf0d7f713730b7bb0ec375b9e33c3682980b9f0a137273ea33edf408b0a34. Toàn đợt 1016–1026 đủ 11 chương, 55 PNG/11 PDF. Các ghi chú thiếu ảnh/quota trước đây chỉ còn giá trị lịch sử.
