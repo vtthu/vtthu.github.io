@@ -7376,23 +7376,30 @@
       "directory": "chapters/1049",
       "edition": "user-provided-text-adaptation",
       "panel_target_per_page": 16
+    },
+    {
+      "chapter": 1050,
+      "pages": 5,
+      "directory": "chapters/1050",
+      "edition": "user-provided-text-adaptation",
+      "panel_target_per_page": 16
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 667883,
-      "sha256": "7a81efef4349daec4cf24e09f7d4b533f33496d330a8fa1e644ff962562d843c"
+      "bytes": 671651,
+      "sha256": "911f68e85c75474dce6f0ec334d92383e285c3dd2c02685d4554f38c607aee2e"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 614099,
-      "sha256": "dd50a429efab5c061254e0d472bb67092ac7b4eb9bcf116fe025813567472de1"
+      "bytes": 617867,
+      "sha256": "6856efb831884aa7190ddf6f86395da53fb3b64beb4968aa4cebfd758014a7b8"
     },
     {
       "path": "README.md",
-      "bytes": 38723,
-      "sha256": "cd8f3d00773ad080dc7b050ac20a84bc5ff86b12661cc9a097ff3d4dd1e92ccf"
+      "bytes": 38820,
+      "sha256": "274df3c2ed854e708269822fdad1bcb9d761e4af510e9697d219498f6c85f432"
     },
     {
       "path": "chapters/1000/MANIFEST.json",
@@ -8553,6 +8560,51 @@
       "path": "chapters/1049/trang-05.png",
       "bytes": 2786234,
       "sha256": "874d0b5845b8cd989458a57938a7a4248178d05a9065d7ec386070b18c8fc3fe"
+    },
+    {
+      "path": "chapters/1050/MANIFEST.json",
+      "bytes": 1643,
+      "sha256": "36c7a69093604301676be5a98f9df7b23861a5f3184a241cfd7d3e4d12f4b5ad"
+    },
+    {
+      "path": "chapters/1050/README.md",
+      "bytes": 965,
+      "sha256": "95179673da7715553765ed5c53fba23fcf523c46cf38f71d00b3245b089af3c4"
+    },
+    {
+      "path": "chapters/1050/SOURCE.txt",
+      "bytes": 17483,
+      "sha256": "e3555cd742f1e6456cd124c695bb4cc4d6fd2a2835b828f908bc3106be35e7f7"
+    },
+    {
+      "path": "chapters/1050/chuong-1050.pdf",
+      "bytes": 24478963,
+      "sha256": "51ec867832b2d737a4493376023f90bf5ee6a3052d00b9cb15cf87a9e819cb59"
+    },
+    {
+      "path": "chapters/1050/trang-01.png",
+      "bytes": 3150589,
+      "sha256": "5b911f2feaf7e94d62a40dbdfd1997a8652694de44b4ff858bc2524ddafcd617"
+    },
+    {
+      "path": "chapters/1050/trang-02.png",
+      "bytes": 2972829,
+      "sha256": "a4e165da797b05d2a2b236a8fed62c9d39b4b40b0c5aa4914244d6d00177b5e3"
+    },
+    {
+      "path": "chapters/1050/trang-03.png",
+      "bytes": 2777843,
+      "sha256": "61f27d26ffb1ac0bedbe8102f8bd97f35ec0431b5826267f7a768770c22eabdd"
+    },
+    {
+      "path": "chapters/1050/trang-04.png",
+      "bytes": 2874019,
+      "sha256": "686bf0b3dfa17a8c735e5ece2e82e4cfef891cac4388595160e6de0f31254d22"
+    },
+    {
+      "path": "chapters/1050/trang-05.png",
+      "bytes": 2926245,
+      "sha256": "89ece2e6072bbe046673fb936de5722dfe831b1930209b6f85bbcdaad104509c"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -24715,6 +24767,11 @@
       "sha256": "81c9cc7e638e2cf1e9ba5307628883369105758595762cc4d5e614533258d5ce"
     },
     {
+      "path": "models/lam-thi-truy-tung-huyet-mac-1050.png",
+      "bytes": 2609230,
+      "sha256": "8bdb2d9f144c8cffc2506779b11c76b05b91db3f55c81445333a1acd397508c4"
+    },
+    {
       "path": "models/lan-hong-thu-ve-hau-dien-957.png",
       "bytes": 3247794,
       "sha256": "52196c979cb3624b406cac83db80b6e59d5237d49887fe3439bf2ece8f406c90"
@@ -25810,6 +25867,41 @@
       "sha256": "1d8a20913a8d1a15d29141494a4061afc1e66aa7b58d74b2e93a7b2a2451d99f"
     },
     {
+      "path": "production/1049-1061/1050.json",
+      "bytes": 2065,
+      "sha256": "d7afe05c638f12d643d9b5b43576700a6a4fa71181044885d9fc740caa6ac25d"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_01_FIX.txt",
+      "bytes": 715,
+      "sha256": "f1995f6fe9a3edbf2998e7b5398a2f6305fcf6caa8d179ea99782296ca976e0b"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_01_PROMPT.txt",
+      "bytes": 3136,
+      "sha256": "b71246ff630fa63c9d75e783104db55f4f49d0642ede8b09132c4fd02f61616e"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_02_PROMPT.txt",
+      "bytes": 2866,
+      "sha256": "986dae6ee41ce038c23d90d7102bd27a0783665326cb821185d63dc2e81e95ae"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_03_PROMPT.txt",
+      "bytes": 2723,
+      "sha256": "f5e0330bb0e636089c292049509d7f41c902037b78b20d499be69f648e85f3c4"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_04_PROMPT.txt",
+      "bytes": 2898,
+      "sha256": "8cc333eca3095d2ea371c1df29544f9a6facf35d9485cef947f40d496e75ee64"
+    },
+    {
+      "path": "production/1049-1061/1050/PAGE_05_PROMPT.txt",
+      "bytes": 3311,
+      "sha256": "4750542e107d7c190f31f59b150e2186a0cea24fed7ab6d8fbbc5e19d1d90d49"
+    },
+    {
       "path": "production/1049-1061/BASELINE.txt",
       "bytes": 41,
       "sha256": "76c1e0f732cd46c7c678b14f4039696e189c74237459e16829ff939144743620"
@@ -25820,14 +25912,19 @@
       "sha256": "ca80aa60f30fc849cc66e8c8d1d08800cea657238a65d2541c0e55a31bda956f"
     },
     {
+      "path": "production/1049-1061/MODEL_1050_PROMPT.txt",
+      "bytes": 1945,
+      "sha256": "c73e5d2124699de4703c7e8c344ea046d18a8a429452f02a9e463804becb5326"
+    },
+    {
       "path": "production/1049-1061/README.md",
-      "bytes": 759,
-      "sha256": "2bedc3a86d16664f544b09f3fd0875c2f8ba19112a8842d4f73687b06043b368"
+      "bytes": 818,
+      "sha256": "9e47ab300a6ce7627831d84f44a4c23fb676983cac2fc4609e0cf958d08b659d"
     },
     {
       "path": "production/1049-1061/SOURCES.json",
-      "bytes": 4070,
-      "sha256": "f13c52fd4432f24d290d7e3b75cf0709090261a2ed2a07e799e0657ca3410279"
+      "bytes": 4069,
+      "sha256": "72b0a9c79585e7d259a280630174d7d1c6bdb4030ddaf717a65d2a557fdf62c2"
     },
     {
       "path": "production/1049-1061/finish_chapter.py",

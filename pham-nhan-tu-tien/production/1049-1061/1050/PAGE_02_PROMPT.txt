@@ -1,0 +1,18 @@
+Create ONE FINISHED A4 PORTRAIT Vietnamese manhua comic page. Canvas1055x1491, width/height210/297, white outer margins. Cinematic semi-realistic3D xianxia, realistic expressive faces, detailed opaque clothing, black borders white gutters. Exactly16 individually bounded PAINTED panels, tiny numbers1–16. Mix SQUARE and LONG panels with staggered5–6tiers, varied widths, no uniform4x4. High/low/overhead/over-shoulder/close/extremeclose/wide alternate meaningfully. Readable accented Vietnamese blacktext whiteballoons, thoughts clouds, narrator rectangles; exact speaker and tail. No invented dialogue. Header “Chương1050: Truy tung · Trang2/5”. HAN=LEFTONLY farmer1039 originalreference: SHORT STOCKY matureclean-shaven broadbrow droopingoutereyes, tatteredTEALbamboo robe OPAQUEcharcoalundershirt paleGREENJADEpin; notVuPURPLEBLACKbeard/rightcolumn. LAM siblings disguised square CLEANSHAVENman/ROUNDwoman firsttwooriginal1034faces,1050variantBLUEGRAYrobes nowSCORCHEDBLACK/TATTERED, simpleBLACKpins. Preserve direct PNG model identities. No original handsomeHan switch. Only show people/events in panel instructions, other models are references not extra cast. Endexactly16frames, alltextinsidepaper.
+PAGE2 ONLY OUTSIDE GRAYstonegoldhazedoor then FIRSTFLOOR GRAYstoneGOLDpillars. NO redsecondfloor/stairs/portal yet. Namedcast:CanLuuNARROWEYESHOOKNOSEblue notbigbrute;ToAnThienBLUEsilverICEFLOWERpin;PhoCocChuGREENclean-shavenwoodpin. NoVu/Duonglivingpresent.
+1 wide exteriorcrowd waitinggoldhazedoor, narration “Ngoài cửa, đã lâu không còn động tĩnh.”
+2 close CanLuu thoughtful.
+3 medium CanLuu speaks “Không đợi nữa, chúng ta cũng vào thôi.”
+4 close genericadultdisciple uneasy noextraquote.
+5 medium two genericsectleaderslookateachother hesitate, caption “Chẳng ai dám nhúc nhích.”
+6 close CanLuu cold expression: “Tiền trạm có lẽ đã vượt qua chỗ này.”
+7 CanLuu continues correcttail “Không nhanh lên, sau này cặn cũng chẳng có mà húp.”
+8 extremeclose PhoCocChuGREEN uncertain no speech.
+9 close CanLuu glancesToAnThien, she nodswithoutdialogue.
+10 tall lowangle CanLuu andToAnThien stepthroughgraydoor GOLDhaze.
+11 long highangle remainingpeople follow.
+12 close shoulderspressedbyGOLDwaves, strainedfaces, caption “Kim thuộc tính chi lực ngày càng nặng.”
+13 wide interiorGOLDpillarsGRAYfloor ruinedclothes/coveredbodyshapes scattered/NOgraphicgore, caption “Một vùng đất đá hỗn loạn, tiền trạm đã bị diệt.”
+14 close PhoGREENpales: “Rốt cuộc đã xảy ra chuyện gì…”
+15 tall PhoLOOKSUPatGOLDpillar, ONE GOLDmetalJACKAL leapsfromabove.
+16 wide packsGOLDmetalJACKALS4legs fromsides towardcrowd, actionsuspense noexplicitbitinggore, caption “Kim Chúc Thú nhao nhao hiện thân. Tiếng chém giết lại vang lên!”

@@ -1,0 +1,18 @@
+Create ONE FINISHED A4 PORTRAIT Vietnamese manhua comic page. Canvas1055x1491, width/height210/297, white outer margins. Cinematic semi-realistic3D xianxia, realistic expressive faces, detailed opaque clothing, black borders white gutters. Exactly16 individually bounded PAINTED panels, tiny numbers1–16. Mix SQUARE and LONG panels with staggered5–6tiers, varied widths, no uniform4x4. High/low/overhead/over-shoulder/close/extremeclose/wide alternate meaningfully. Readable accented Vietnamese blacktext whiteballoons, thoughts clouds, narrator rectangles; exact speaker and tail. No invented dialogue. Header “Chương1050: Truy tung · Trang4/5”. HAN=LEFTONLY farmer1039 originalreference: SHORT STOCKY matureclean-shaven broadbrow droopingoutereyes, tatteredTEALbamboo robe OPAQUEcharcoalundershirt paleGREENJADEpin; notVuPURPLEBLACKbeard/rightcolumn. LAM siblings disguised square CLEANSHAVENman/ROUNDwoman firsttwooriginal1034faces,1050variantBLUEGRAYrobes nowSCORCHEDBLACK/TATTERED, simpleBLACKpins. Preserve direct PNG model identities. No original handsomeHan switch. Only show people/events in panel instructions, other models are references not extra cast. Endexactly16frames, alltextinsidepaper.
+PAGE4 SECONDfloorREDdesert DARKREDsky/BLOODclouds, noGRAYhall/greenforest. First6panelsHan, laterLamrobesBLACKSCORCHEDandTORN. BLUEbirdisflightAURA withLamTWOpeopleinside, NOTsilverTinhViem.
+1 wide GOLDstreakHan suddenly slowedoverREDdunes “Ồ!”
+2 closeHan thought “Độn tốc chỉ còn một nửa…”
+3 mediumHan flyingthought “Cấm chế này giống Linh Vực thời gian, lại còn hạn chế thần thức.”
+4 extremecloseHanthinking “Nếu tương quan Thời Gian, Nghịch Chuyển Chân Luân có lẽ hữu hiệu.”
+5 closegoldwheelhintoverOPAQUEchest “ÔNG…”
+6 long GOLDspeedtrailstrengthens, caption “Tốc độ gần khôi phục bình thường!”
+7 wide ahead TWO Lampeople flyinginBLUEglow, robesSCORCHEDBLACKandTORNfullyopaque, caption “Huynh muội Lam thị khí tức suy yếu.”
+8 closeLamNguyenTu looksbackfear: “Không tốt, tiểu tử họ Hàn đuổi tới!”
+9 closeLamNhan panicked: “Ca ca!”
+10 close theirhandspalmsmeet reciting silentchants noadditionalquote.
+11 wide twoBLUELAWaurasmerge, caption “Hai luồng pháp tắc dung hợp.”
+12 BIGlong birdSHAPED BLUEenergy hundredsmetres with2Lampeopleinsidewingsflap, caption “Cự cầm lam tăng tốc hơn một nửa!”
+13 overhead GOLDpursuesBLUEoverREDsand, caption “Vẫn chậm hơn Hàn Lập. Khoảng cách chỉ còn hơn mười dặm.”
+14 closeLamNhanlooksbackalarmed: “Tốc độ hắn thật quá nhanh!”
+15 mediumLamMANdetermined: “Để ta ngăn hắn, ngươi mau đi trước!”
+16 wideLamMANonepalmPRESSONBACK ofLamwoman propelsherFORWARDawayfrompursuingHan, himselfturnsBACKtowardHan; noharm, womancries “Ca ca!”
