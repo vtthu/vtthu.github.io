@@ -7383,23 +7383,30 @@
       "directory": "chapters/1050",
       "edition": "user-provided-text-adaptation",
       "panel_target_per_page": 16
+    },
+    {
+      "chapter": 1051,
+      "pages": 5,
+      "directory": "chapters/1051",
+      "edition": "user-provided-text-adaptation",
+      "panel_target_per_page": 16
     }
   ],
   "files": [
     {
       "path": "CHARACTER_MEMORY.md",
-      "bytes": 671651,
-      "sha256": "911f68e85c75474dce6f0ec334d92383e285c3dd2c02685d4554f38c607aee2e"
+      "bytes": 675296,
+      "sha256": "b267fe60d3a7d23441313bfac74edfe3164c4ce8a8d0f2b0b4e84ba5235c226f"
     },
     {
       "path": "PROJECT_MEMORY.md",
-      "bytes": 617867,
-      "sha256": "6856efb831884aa7190ddf6f86395da53fb3b64beb4968aa4cebfd758014a7b8"
+      "bytes": 621512,
+      "sha256": "be40bf059c13cc6002377c532a5d5023c6dccd8996a26639daa4097f00f7e0c9"
     },
     {
       "path": "README.md",
-      "bytes": 38820,
-      "sha256": "274df3c2ed854e708269822fdad1bcb9d761e4af510e9697d219498f6c85f432"
+      "bytes": 38918,
+      "sha256": "a6d05f09b2dbdeca5b6b934d52ce56f1d357c97207bf8c7419b0bba135db41df"
     },
     {
       "path": "chapters/1000/MANIFEST.json",
@@ -8605,6 +8612,51 @@
       "path": "chapters/1050/trang-05.png",
       "bytes": 2926245,
       "sha256": "89ece2e6072bbe046673fb936de5722dfe831b1930209b6f85bbcdaad104509c"
+    },
+    {
+      "path": "chapters/1051/MANIFEST.json",
+      "bytes": 1643,
+      "sha256": "bde7c240ba650a62c01ec56008608e7592a7eebf2930bce024b94f7271464691"
+    },
+    {
+      "path": "chapters/1051/README.md",
+      "bytes": 976,
+      "sha256": "b8fa11d705d6e128ed2b70604a4a913a9da03418f55d4d420b92202998ff8d80"
+    },
+    {
+      "path": "chapters/1051/SOURCE.txt",
+      "bytes": 16257,
+      "sha256": "a041d571ee060d5499cb785d0c18b951f08edea48926057b6e0473e194e77d39"
+    },
+    {
+      "path": "chapters/1051/chuong-1051.pdf",
+      "bytes": 23171346,
+      "sha256": "a2cdf55c3fbf3d85a793f9ece12e51a8a6934d78e477b62ac7993d3a01431bb7"
+    },
+    {
+      "path": "chapters/1051/trang-01.png",
+      "bytes": 3141086,
+      "sha256": "d495c30874ab76a56502d964b37b02d9ccfe01593c19f4ff338266ecfb02e72f"
+    },
+    {
+      "path": "chapters/1051/trang-02.png",
+      "bytes": 2771348,
+      "sha256": "fd81a707232548538c577940afec7b07f903863f601ce0281d78245cf3866e6d"
+    },
+    {
+      "path": "chapters/1051/trang-03.png",
+      "bytes": 2595842,
+      "sha256": "7e6dda8a7b5732e085589f860eade966b428dc1f65cf104105cd6c1063750764"
+    },
+    {
+      "path": "chapters/1051/trang-04.png",
+      "bytes": 2865301,
+      "sha256": "b69e212aec2d43dde309d285d29e274a976b25486c7207701446a971fbb5d959"
+    },
+    {
+      "path": "chapters/1051/trang-05.png",
+      "bytes": 2816300,
+      "sha256": "7061cbd1292645da53aa8750b529064591a66ce593630a251de1fd4d7696d77d"
     },
     {
       "path": "chapters/441/trang-01.png",
@@ -25072,6 +25124,11 @@
       "sha256": "996ed31e3693e69896fffed6dfa5c3f419ecdc05481d5836619d55d47dec4ce4"
     },
     {
+      "path": "models/phong-an-de-hon-sa-tich-1051.png",
+      "bytes": 3142963,
+      "sha256": "de5b117f184f4cd370c6529643c0683eb12a71af3d2fd59dc086881642eca05c"
+    },
+    {
       "path": "models/phong-khanh-nguyen-da-hac-tuyet-634.png",
       "bytes": 2471406,
       "sha256": "0b568497030bb011a6d1ae82a2db37dd4677e7532ab75d89dfc16c997292d477"
@@ -25902,6 +25959,36 @@
       "sha256": "4750542e107d7c190f31f59b150e2186a0cea24fed7ab6d8fbbc5e19d1d90d49"
     },
     {
+      "path": "production/1049-1061/1051.json",
+      "bytes": 1790,
+      "sha256": "4c4a799084d4eacc3f8a21fd40e5014bc074d4da0907f4f18075ffbaaf345085"
+    },
+    {
+      "path": "production/1049-1061/1051/PAGE_01_PROMPT.txt",
+      "bytes": 3012,
+      "sha256": "bd5a0c1f778f3d5c350ea01d1589e9cd5e94838ae9a479e419e7b5f9e7930778"
+    },
+    {
+      "path": "production/1049-1061/1051/PAGE_02_PROMPT.txt",
+      "bytes": 3135,
+      "sha256": "52235fa2707736a3af81527266d3da5c64434f1d6cd7f774c2fa4bbec250ce53"
+    },
+    {
+      "path": "production/1049-1061/1051/PAGE_03_PROMPT.txt",
+      "bytes": 3357,
+      "sha256": "4f65749664440a4c00f946c4f75d4dc7fb90ffcc4673e1b5524d091119e04c9f"
+    },
+    {
+      "path": "production/1049-1061/1051/PAGE_04_PROMPT.txt",
+      "bytes": 3086,
+      "sha256": "dda607d4af02047089d0d3b50fa07ee44a92e404fa78b18115532e05262da4a3"
+    },
+    {
+      "path": "production/1049-1061/1051/PAGE_05_PROMPT.txt",
+      "bytes": 3033,
+      "sha256": "19604a8021c276682b9a11fe422d3078adc94d029dd9261c9477f04a33b00fef"
+    },
+    {
       "path": "production/1049-1061/BASELINE.txt",
       "bytes": 41,
       "sha256": "76c1e0f732cd46c7c678b14f4039696e189c74237459e16829ff939144743620"
@@ -25917,14 +26004,24 @@
       "sha256": "c73e5d2124699de4703c7e8c344ea046d18a8a429452f02a9e463804becb5326"
     },
     {
+      "path": "production/1049-1061/MODEL_1051_PROMPT.txt",
+      "bytes": 1937,
+      "sha256": "ae9bb12adf9f8a11b7b42e2131e5adcc1316fef06030539f2ca383c2957fb0a8"
+    },
+    {
       "path": "production/1049-1061/README.md",
-      "bytes": 818,
-      "sha256": "9e47ab300a6ce7627831d84f44a4c23fb676983cac2fc4609e0cf958d08b659d"
+      "bytes": 876,
+      "sha256": "4a2b4669951ce08d858956300d8dbfdd7eb19a013ff66aa7a37677d08c94962a"
     },
     {
       "path": "production/1049-1061/SOURCES.json",
-      "bytes": 4069,
-      "sha256": "72b0a9c79585e7d259a280630174d7d1c6bdb4030ddaf717a65d2a557fdf62c2"
+      "bytes": 4068,
+      "sha256": "6687bc81415473e6268dfb752ce49ab569f89697ac14594ebfa8cb7a05845c02"
+    },
+    {
+      "path": "production/1049-1061/VERIFICATION.json",
+      "bytes": 2284,
+      "sha256": "ce981a434290f4feb43ed0d0df55b694796de07920f650c91720d7a464dde3a6"
     },
     {
       "path": "production/1049-1061/finish_chapter.py",
@@ -25995,6 +26092,11 @@
       "path": "production/1049-1061/sources/1061/SOURCE.txt",
       "bytes": 14819,
       "sha256": "edc5f47a849af0f511696a54105103e4e635c7473d867a98fb86fe94ce8a7573"
+    },
+    {
+      "path": "production/1049-1061/verify_batch.py",
+      "bytes": 3728,
+      "sha256": "7f2275fa99678b00fc3a4a7e4348566c26f45928e4bae9edbd61e3cb3fce131d"
     },
     {
       "path": "production/488-498/README.md",

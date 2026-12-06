@@ -1,0 +1,68 @@
+{
+  "status": "partial",
+  "baseline": "c47c71fe0179a5ace012471adaab62c1786733cf",
+  "completed_chapters": [
+    1049,
+    1050,
+    1051
+  ],
+  "png_count": 15,
+  "pdf_count": 3,
+  "pending_chapters": [
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061
+  ],
+  "sources_verified": 13,
+  "source_hashes": {
+    "1049": "82c3c85f47bb708de2b2bb00dcb22dcfd7d821efc45794d46e45f614c89d7553",
+    "1050": "e3555cd742f1e6456cd124c695bb4cc4d6fd2a2835b828f908bc3106be35e7f7",
+    "1051": "a041d571ee060d5499cb785d0c18b951f08edea48926057b6e0473e194e77d39",
+    "1052": "696cd8422ebc96fb7ce160b2c0675ee6b08254d865d2e3495c891121fe8fdaac",
+    "1053": "0f1ce733040b3bf0397d868853a101239509f2978228bbe56c35d459eabdc121",
+    "1054": "f8fb0c0bcd283ccdd540b5a812a63167da4b4a48168b53956cb1a7c5d7166e3c",
+    "1055": "2c2a8a9b1342833827e6c8aded557e443df5dd520dc164cb3545688834075363",
+    "1056": "f3cfc219d609d242c0e770540b435c6e4b8f08627d01f44f70371254a407a324",
+    "1057": "e9fb61aa0f36f026c5e5954ae687261ae197499f97ae0547822df0f29ed8631c",
+    "1058": "3033a407b6a1a4c58f62f128c1aa41cc355fa34f2b838649a5e6cb8e054b6616",
+    "1059": "793c44e121163cfebe0535d152ac57280456d128f304ab85605c186d3d6079ee",
+    "1060": "36ec02dbe1c3e3adbc0d8257f75692bad9086fccae21f765acdeb324a245609e",
+    "1061": "edc5f47a849af0f511696a54105103e4e635c7473d867a98fb86fe94ce8a7573"
+  },
+  "sources_all_attachment_byte_match": true,
+  "old_chapters_models_site_unchanged": true,
+  "old_archive_entries_preserved": true,
+  "chapters": [
+    {
+      "chapter": 1049,
+      "pages": 5,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "20a4ecaa0c79f059577f7f85b6554f8c75375f3031d772bd8d44c40a5737e9e6"
+    },
+    {
+      "chapter": 1050,
+      "pages": 5,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "d6da8e327b13b70883e59341f9310c969f46d3a1befffeef4a2296e32c0e023f"
+    },
+    {
+      "chapter": 1051,
+      "pages": 5,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "e093f37c4cf24363ca714b874b18823f303c79b1c40e44df14d6d943b5470d64"
+    }
+  ]
+}
