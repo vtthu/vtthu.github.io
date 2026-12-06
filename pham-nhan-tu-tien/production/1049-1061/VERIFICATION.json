@@ -4,12 +4,12 @@
   "completed_chapters": [
     1049,
     1050,
-    1051
+    1051,
+    1052
   ],
-  "png_count": 15,
-  "pdf_count": 3,
+  "png_count": 20,
+  "pdf_count": 4,
   "pending_chapters": [
-    1052,
     1053,
     1054,
     1055,
@@ -63,6 +63,14 @@
       "source_attachment_byte_match": true,
       "manifest_hashes_match": true,
       "zip_sha256": "e093f37c4cf24363ca714b874b18823f303c79b1c40e44df14d6d943b5470d64"
+    },
+    {
+      "chapter": 1052,
+      "pages": 5,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "fad7ac92952be1d5de45ae4d88d501333ede2e002e036dc0eccf970935e8fec1"
     }
   ]
 }
