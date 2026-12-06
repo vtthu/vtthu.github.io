@@ -15,3 +15,5 @@
 - Chương 1059: chờ dựng ảnh.
 - Chương 1060: chờ dựng ảnh.
 - Chương 1061: chờ dựng ảnh.
+
+Công cụ tạo ảnh bị chặn bởi `HTTP429 usage_limit_reached` sau khi hoàn thành1057. **1058–1061 chưa có ảnh/PDF/model mới.** [Điểm tiếp tục](pending-1058-1061/README.md) · [Checkpoint](CHECKPOINT.json) · [Đối chiếu nguồn GitHub](REMOTE_SOURCE_VERIFICATION.json).

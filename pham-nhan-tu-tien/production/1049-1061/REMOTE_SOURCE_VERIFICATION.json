@@ -1,0 +1,70 @@
+{
+  "verified_at_commit": "45d43a28430fadc1ac991765cb99b3a04fc79a3e",
+  "sources": {
+    "1049": {
+      "sha256": "82c3c85f47bb708de2b2bb00dcb22dcfd7d821efc45794d46e45f614c89d7553",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1050": {
+      "sha256": "e3555cd742f1e6456cd124c695bb4cc4d6fd2a2835b828f908bc3106be35e7f7",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1051": {
+      "sha256": "a041d571ee060d5499cb785d0c18b951f08edea48926057b6e0473e194e77d39",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1052": {
+      "sha256": "696cd8422ebc96fb7ce160b2c0675ee6b08254d865d2e3495c891121fe8fdaac",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1053": {
+      "sha256": "0f1ce733040b3bf0397d868853a101239509f2978228bbe56c35d459eabdc121",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1054": {
+      "sha256": "f8fb0c0bcd283ccdd540b5a812a63167da4b4a48168b53956cb1a7c5d7166e3c",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1055": {
+      "sha256": "2c2a8a9b1342833827e6c8aded557e443df5dd520dc164cb3545688834075363",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1056": {
+      "sha256": "f3cfc219d609d242c0e770540b435c6e4b8f08627d01f44f70371254a407a324",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1057": {
+      "sha256": "e9fb61aa0f36f026c5e5954ae687261ae197499f97ae0547822df0f29ed8631c",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": true
+    },
+    "1058": {
+      "sha256": "3033a407b6a1a4c58f62f128c1aa41cc355fa34f2b838649a5e6cb8e054b6616",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": false
+    },
+    "1059": {
+      "sha256": "793c44e121163cfebe0535d152ac57280456d128f304ab85605c186d3d6079ee",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": false
+    },
+    "1060": {
+      "sha256": "36ec02dbe1c3e3adbc0d8257f75692bad9086fccae21f765acdeb324a245609e",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": false
+    },
+    "1061": {
+      "sha256": "edc5f47a849af0f511696a54105103e4e635c7473d867a98fb86fe94ce8a7573",
+      "backup_remote_origin_main_byte_match": true,
+      "chapter_remote_origin_main_byte_match": false
+    }
+  }
+}

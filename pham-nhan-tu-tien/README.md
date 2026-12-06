@@ -3,6 +3,7 @@
 ## Đợt mới nhất: chương 1049–1061
 
 [Mục lục và tiến độ](production/1049-1061/README.md): **9/13 chương, 43 PNG, 9 PDF A4**.
+Công cụ ảnh hết hạn mức sau1057;1058–1061chưa cóảnh. [Điểm tiếp tục](production/1049-1061/pending-1058-1061/README.md).
 
 ## Đợt chương 1033–1044
 

@@ -1,0 +1,48 @@
+{
+  "status": "blocked_image_generation_quota",
+  "completed_chapters": [
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057
+  ],
+  "png_count": 43,
+  "pdf_count": 9,
+  "last_completed_pushed_commit": "45d43a28430fadc1ac991765cb99b3a04fc79a3e",
+  "pending_chapters": [
+    1058,
+    1059,
+    1060,
+    1061
+  ],
+  "pending_png_count": 0,
+  "pending_new_models_count": 0,
+  "all_13_sources_read_and_preserved": true,
+  "blocker": {
+    "http_status": 429,
+    "type": "usage_limit_reached",
+    "message": "The usage limit has been reached",
+    "plan_type": "plus",
+    "resets_at_unix": 1796622259,
+    "reset_time_Asia_Saigon_reported_by_tool": "2026-12-07T12:44:19+07:00",
+    "note": "Tool-reported reset only; no automatic retry or schedule was created."
+  },
+  "resume_folder": "production/1049-1061/pending-1058-1061",
+  "resume_at_chapter": 1058,
+  "do_not_redo": [
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057
+  ]
+}
