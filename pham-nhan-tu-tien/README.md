@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1049–1061
 
-[Mục lục và tiến độ](production/1049-1061/README.md): **4/13 chương, 20 PNG, 4 PDF A4**.
+[Mục lục và tiến độ](production/1049-1061/README.md): **5/13 chương, 25 PNG, 5 PDF A4**.
 
 ## Đợt chương 1033–1044
 
@@ -108,6 +108,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1053: Do dự](chapters/1053/): 5 trang; [PDF A4](chapters/1053/chuong-1053.pdf)
 
 - [Chương 1052: Chạy trốn nhanh nhất](chapters/1052/): 5 trang; [PDF A4](chapters/1052/chuong-1052.pdf)
 
