@@ -85,7 +85,7 @@
     "attachment": "/workspace/attachments/8c97705d-8337-40d2-83ed-addc62c38977/CHUONG_1059.txt",
     "bytes": 15787,
     "sha256": "793c44e121163cfebe0535d152ac57280456d128f304ab85605c186d3d6079ee",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1060,
@@ -93,7 +93,7 @@
     "attachment": "/workspace/attachments/b5baa5b7-d3fe-4683-b96a-15644bd91ada/CHUONG_1060.txt",
     "bytes": 15312,
     "sha256": "36ec02dbe1c3e3adbc0d8257f75692bad9086fccae21f765acdeb324a245609e",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1061,
@@ -101,6 +101,6 @@
     "attachment": "/workspace/attachments/4227ea68-8331-44fd-bb11-2bcc79b9c3a4/CHUONG_1061.txt",
     "bytes": 14819,
     "sha256": "edc5f47a849af0f511696a54105103e4e635c7473d867a98fb86fe94ce8a7573",
-    "full_text_read": false
+    "full_text_read": true
   }
 ]
