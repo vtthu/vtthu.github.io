@@ -1,6 +1,10 @@
 # Phàm Nhân Tu Tiên — Kho truyện và bộ nhớ dự án
 
-## Đợt mới nhất: chương 1033–1044
+## Đợt mới nhất: chương 1049–1061
+
+[Mục lục và tiến độ](production/1049-1061/README.md): **1/13 chương, 5 PNG, 1 PDF A4**.
+
+## Đợt chương 1033–1044
 
 [Mục lục và tiến độ](production/1033-1044/README.md): **9/12 chương, 45 PNG, 9 PDF A4**.
 
@@ -104,6 +108,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 - [Chương 498: Đoạt đan](chapters/498/): 5 trang; [PDF A4](chapters/498/chuong-498.pdf)
 
 ## Các chương
+
+- [Chương 1049: Phá băng](chapters/1049/): 5 trang; [PDF A4](chapters/1049/chuong-1049.pdf)
 
 - [Chương 1041: Một màn mạo hiểm](chapters/1041/): 5 trang; [PDF A4](chapters/1041/chuong-1041.pdf)
 
