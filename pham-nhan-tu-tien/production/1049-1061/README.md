@@ -1,6 +1,6 @@
 # Đợt chương 1049–1061
 
-Đã hoàn thành **6/13 chương, 30 trang PNG và 6 PDF A4**. Mỗi trang ít nhất16khung vuông và dài đan xen; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
+Đã hoàn thành **7/13 chương, 35 trang PNG và 7 PDF A4**. Mỗi trang ít nhất16khung vuông và dài đan xen; hoàn thành và đẩy từng chương theo thứ tự tăng dần.
 
 - [Chương 1049](../../chapters/1049/README.md) · [PDF](../../chapters/1049/chuong-1049.pdf)
 - [Chương 1050](../../chapters/1050/README.md) · [PDF](../../chapters/1050/chuong-1050.pdf)
@@ -8,7 +8,7 @@
 - [Chương 1052](../../chapters/1052/README.md) · [PDF](../../chapters/1052/chuong-1052.pdf)
 - [Chương 1053](../../chapters/1053/README.md) · [PDF](../../chapters/1053/chuong-1053.pdf)
 - [Chương 1054](../../chapters/1054/README.md) · [PDF](../../chapters/1054/chuong-1054.pdf)
-- Chương 1055: chờ dựng ảnh.
+- [Chương 1055](../../chapters/1055/README.md) · [PDF](../../chapters/1055/chuong-1055.pdf)
 - Chương 1056: chờ dựng ảnh.
 - Chương 1057: chờ dựng ảnh.
 - Chương 1058: chờ dựng ảnh.
