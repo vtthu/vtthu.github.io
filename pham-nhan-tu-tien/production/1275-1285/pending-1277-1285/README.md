@@ -1,0 +1,3 @@
+# Kế hoạch phần còn lại1278–1285
+
+1275–1277đãhoànthànhvàpushliêntiếp;1277khôngcònthiếu. CácfilePLAN/MODEL_REQUIREMENTSởđâychỉlàhồsơchuẩnbịphầncònlại,KHÔNGphảiảnhthànhphẩm. ĐọclạiSOURCE/models/bộnhớmớinhấttrướctạotừngchương. Thưmụcgiữtêncũpending-1277-1285đểbảotoàntàiliệuvàlink. Lỗi429TPMtemporarytrong1277đãxửlý/retrythànhcông,khôngđượcbáotoànđợthếthạnmứcchưacókiểmtrathật.

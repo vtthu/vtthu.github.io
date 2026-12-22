@@ -1,0 +1,40 @@
+{
+  "chapter": 1277,
+  "status": "RESOLVED_FINAL_CHAPTER_CREATED",
+  "pages_requested": 5,
+  "finished_pdf": false,
+  "pages": [
+    {
+      "page": 1,
+      "file": "trang-01-needs-footer.png",
+      "status": "needs_minor_footer_fix",
+      "notes": "16panels/contentreviewedcorrect. FooterwrongTrang1/1→Trang1/5. image_geneditonlyfooter."
+    },
+    {
+      "page": 2,
+      "file": null,
+      "status": "NOT_GENERATED",
+      "notes": "Initialreferencepathreaderrorafter sparsecheckoutupdated;retrymultipleTPM429. Allrefsrestorednow. SavedPAGE02PROMPTcomplete."
+    },
+    {
+      "page": 3,
+      "file": "trang-03-needs-captive-and-space-fix.png",
+      "status": "needs_identity_and_location_fix",
+      "notes": "16panelsgooddialogue/3mainfaces. Captive6/7/8MUSTREDarmorCÂUHỒNSỨGIẢONEhorn/BIGEARS/LONGmuzzle/TONGUEcurrentlyHUMANbeardedmanwrong! ReplacecaptiveonlynotTon, BLACKchains. EntirepageINSIDEDINGplainCRIMSONBRONZEspaceNOTcityprisonironbars/redstonecells. Removebackgroundbars/cellswhilepreservingfaces/dialogue. DoNOTpublishraw."
+    },
+    {
+      "page": 4,
+      "file": "trang-04-reviewed-ready.png",
+      "status": "reviewed_ready_for_final_chapter_assembly",
+      "notes": "16panelscorrecttransportCLUBman/ONEblackportal/2HanDeHonenter/BLACKabyssnewlocation;noTonphysicaloutside. Footer4/5correct."
+    },
+    {
+      "page": 5,
+      "file": "trang-05-rejected-wrong-location.png",
+      "status": "REJECTED_REGENERATE",
+      "notes": "AlltopframeswrongREDprison/cagepoolinsteadOUTDOORBLACKABYSS, inventedhugandlongcaptions. RegeneratefreshusingONLYHANV2/1275CHAR/1277ARMYrefs. NOprisonref/noCauHonguardref. Correct16eventsPAGE05PROMPT, ensureonlyOUTDOORBLACKabyss/blackcliff/fog, noRedstone/noindoorpool. DeHonpalmDARKREDDINGindicatesabyssBOTTOM, Hanhalt/herquestion/taunt/BLACKCLOUDforms/wails/bothprotectownspirits/RIGHTGOLDlightningclearswind/army2–3thousandscaledgoblinsTRIDENT/REDEYEslenderBLACKSPEARBACKleader/endingHanquestion. Nofuturebattle/KimDong."
+    }
+  ],
+  "final_directory": "chapters/1277",
+  "notes": "All5finalimagesreviewed; priorTPMblockresolved. IndividualdraftnotesbelowarehistoricalandNOTcurrentproductionstatus."
+}

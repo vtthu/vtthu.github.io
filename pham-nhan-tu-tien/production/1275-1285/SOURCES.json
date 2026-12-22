@@ -37,7 +37,7 @@
     "attachment": "/workspace/attachments/95ea8476-7c1a-414d-afe5-44c2e1956a23/CHUONG_1279.txt",
     "bytes": 14711,
     "sha256": "06ce5ef136726cc53b29640c6875395dc844dbcf2f28540d3b6bc487b97c5371",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1280,
@@ -45,7 +45,7 @@
     "attachment": "/workspace/attachments/4e8cab13-7378-4bcd-ac2d-ac261160a8c2/CHUONG_1280.txt",
     "bytes": 14936,
     "sha256": "45f0c974d2bf766afe545d4cdac4abf8b9b0493f4e88b5ad5dfa6d03e90cdf7a",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1281,
@@ -53,7 +53,7 @@
     "attachment": "/workspace/attachments/a34b8fce-c4df-4054-b297-edb93a3c1cc6/CHUONG_1281.txt",
     "bytes": 13822,
     "sha256": "8194b6f607dd01e88f7aa12822cb1a17402af47c61e2302d40e4c880320f7c85",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1282,
@@ -61,7 +61,7 @@
     "attachment": "/workspace/attachments/88d3b739-fa65-4d21-9be9-f8097b1bfdb7/CHUONG_1282.txt",
     "bytes": 14331,
     "sha256": "74b2327512203593021c117c5afde99c587e2bf1d4009bc83d86b32eb4f1bf6f",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1283,
@@ -69,7 +69,7 @@
     "attachment": "/workspace/attachments/c8fee217-fb0b-4e56-a888-3671c3b93ef9/CHUONG_1283.txt",
     "bytes": 14358,
     "sha256": "7c3e70b215dbb157ff61b9fa3d50aedb1edf26cd4ee561173fc904c152da7e54",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1284,
@@ -77,7 +77,7 @@
     "attachment": "/workspace/attachments/c3070c09-71ff-4da3-a1a5-e7b7e3f8792b/CHUONG_1284.txt",
     "bytes": 15773,
     "sha256": "20f27d0e9d40ceb094f1045709129a1e48c161697805e8ab179b5d7f80828f7f",
-    "full_text_read": false
+    "full_text_read": true
   },
   {
     "chapter": 1285,
@@ -85,6 +85,6 @@
     "attachment": "/workspace/attachments/fb347ac1-8b12-4a67-b1fc-714cc60377b3/CHUONG_1285.txt",
     "bytes": 13651,
     "sha256": "5e713beca48248e04ed0b48040782349ed799dad80501a21ee61945c8163aa7d",
-    "full_text_read": false
+    "full_text_read": true
   }
 ]
