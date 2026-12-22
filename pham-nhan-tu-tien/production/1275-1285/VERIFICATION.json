@@ -1,0 +1,48 @@
+{
+  "status": "partial",
+  "baseline": "6bc2f14bc61f78eb7572f3d4d4ce0a093028f158",
+  "completed_chapters": [
+    1275
+  ],
+  "png_count": 5,
+  "pdf_count": 1,
+  "pending_chapters": [
+    1276,
+    1277,
+    1278,
+    1279,
+    1280,
+    1281,
+    1282,
+    1283,
+    1284,
+    1285
+  ],
+  "sources_verified": 11,
+  "source_hashes": {
+    "1275": "9f157ce7724c09251b02e7b4898f0fbadb8f9b860a4a9d99822f28f1a0620ae4",
+    "1276": "83087877919bee88c647e23b308c043e9ac5a4cbf91779fc2d1ea97a42d9f356",
+    "1277": "b86a26a668e68bf95ec97ed35b5ce2f80dea1f319fdd90360f4b7aae5f92cfa2",
+    "1278": "ba6fce73ec5f4282cb9681bb3f0d80e84944b20f8c7a19712c73b7c72ae40df2",
+    "1279": "06ce5ef136726cc53b29640c6875395dc844dbcf2f28540d3b6bc487b97c5371",
+    "1280": "45f0c974d2bf766afe545d4cdac4abf8b9b0493f4e88b5ad5dfa6d03e90cdf7a",
+    "1281": "8194b6f607dd01e88f7aa12822cb1a17402af47c61e2302d40e4c880320f7c85",
+    "1282": "74b2327512203593021c117c5afde99c587e2bf1d4009bc83d86b32eb4f1bf6f",
+    "1283": "7c3e70b215dbb157ff61b9fa3d50aedb1edf26cd4ee561173fc904c152da7e54",
+    "1284": "20f27d0e9d40ceb094f1045709129a1e48c161697805e8ab179b5d7f80828f7f",
+    "1285": "5e713beca48248e04ed0b48040782349ed799dad80501a21ee61945c8163aa7d"
+  },
+  "sources_all_attachment_byte_match": true,
+  "old_chapters_models_site_unchanged": true,
+  "old_archive_entries_preserved": true,
+  "chapters": [
+    {
+      "chapter": 1275,
+      "pages": 5,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "3b420010c0cde9d0119e5df9dc580f944af93376324821699fb8725e81c6d9c9"
+    }
+  ]
+}
