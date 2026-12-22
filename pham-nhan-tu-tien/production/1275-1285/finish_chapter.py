@@ -16,7 +16,7 @@ for p in pages:
  with Image.open(p) as im:
   im.load();w,h=im.size;assert h>w and abs(w/h-1/2**.5)<.025
   scale=min(A4[0]/w,A4[1]/h);pdf.drawImage(ImageReader(im),(A4[0]-w*scale)/2,(A4[1]-h*scale)/2,w*scale,h*scale);pdf.showPage()
- records.append({'path':str(p.relative_to(root)),'width':w,'height':h,'sha256':sha(p),'bytes':p.stat().st_size,'panels_minimum':target})
+ records.append({'path':str(p.relative_to(root)),'width':w,'height':h,'sha256':sha(p),'bytes':p.stat().st_size,'panels_minimum':target,'panels_actual':meta.get('panel_counts',[target]*len(pages))[len(records)]})
 pdf.setTitle(f'Chương {n}: '+meta['title']);pdf.save()
 source=prod/'sources'/str(n)/'SOURCE.txt';assert source.read_bytes()==(d/'SOURCE.txt').read_bytes()
 for p in [d/'SOURCE.txt',d/f'chuong-{n}.pdf']:

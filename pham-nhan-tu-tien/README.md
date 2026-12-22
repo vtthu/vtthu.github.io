@@ -2,7 +2,7 @@
 
 ## Đợt mới nhất: chương 1275–1285
 
-[Mục lục và tiến độ](production/1275-1285/README.md): **1/11 chương, 5 PNG, 1 PDF A4**.
+[Mục lục và tiến độ](production/1275-1285/README.md): **2/11 chương, 9 PNG, 2 PDF A4**.
 
 ## Đợt chương 1049–1061
 
@@ -115,6 +115,8 @@ Kho lưu các chương truyện, bản nháp được ghi rõ trạng thái, ả
 ## Các chương
 
 - [Chương 1275: Quỷ môn](chapters/1275/): 5 trang; [PDF A4](chapters/1275/chuong-1275.pdf)
+- [Chương 1276: Tẩy dương vào thành](chapters/1276/): 4 trang; [PDF A4](chapters/1276/chuong-1276.pdf)
+
 
 - [Chương 1057: Không thể lui được nữa](chapters/1057/): 4 trang; [PDF A4](chapters/1057/chuong-1057.pdf)
 

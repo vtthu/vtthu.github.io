@@ -2,12 +2,12 @@
   "status": "partial",
   "baseline": "6bc2f14bc61f78eb7572f3d4d4ce0a093028f158",
   "completed_chapters": [
-    1275
+    1275,
+    1276
   ],
-  "png_count": 5,
-  "pdf_count": 1,
+  "png_count": 9,
+  "pdf_count": 2,
   "pending_chapters": [
-    1276,
     1277,
     1278,
     1279,
@@ -43,6 +43,14 @@
       "source_attachment_byte_match": true,
       "manifest_hashes_match": true,
       "zip_sha256": "3b420010c0cde9d0119e5df9dc580f944af93376324821699fb8725e81c6d9c9"
+    },
+    {
+      "chapter": 1276,
+      "pages": 4,
+      "pdf_A4": true,
+      "source_attachment_byte_match": true,
+      "manifest_hashes_match": true,
+      "zip_sha256": "933a837e2de15dcd78045cab2004496afa9ccbe76e9493659cc078a413efd492"
     }
   ]
 }
