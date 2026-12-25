@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '**/android-bank-listener/**'
+      - 'android-bank-listener/**'
       - '.github/workflows/build-android-apk.yml'
 
 jobs:
@@ -13,12 +13,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          filter: blob:none
-          sparse-checkout: |
-            android-bank-listener
-            quan-ly-sale-thu-chi/android-bank-listener
-          sparse-checkout-cone-mode: true
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -31,20 +25,40 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build Debug APK
+      - name: Prepare Release Keystore
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          APP_DIR=$(find . -maxdepth 4 -name "settings.gradle.kts" -printf '%h\n' | head -n 1)
-          if [ -z "$APP_DIR" ]; then
-            echo "Không tìm thấy thư mục android-bank-listener trong repo!"
-            exit 1
+          KS_FILE="$RUNNER_TEMP/release.jks"
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 --decode > "$KS_FILE"
+            echo "RELEASE_KEYSTORE_PASSWORD=$KS_PASS" >> $GITHUB_ENV
+            echo "RELEASE_KEY_ALIAS=${KEY_ALIAS:-armyenglish}" >> $GITHUB_ENV
+            echo "RELEASE_KEY_PASSWORD=${KEY_PASS:-$KS_PASS}" >> $GITHUB_ENV
+          else
+            # Tạo keystore Release tự động nếu chưa cấu hình GitHub Secrets
+            keytool -genkeypair -v \
+              -keystore "$KS_FILE" \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -alias armyenglish \
+              -storepass armyenglish2026 -keypass armyenglish2026 \
+              -dname "CN=ARMY English, OU=IT, O=ARMY English, L=Ho Chi Minh, C=VN"
+            echo "RELEASE_KEYSTORE_PASSWORD=armyenglish2026" >> $GITHUB_ENV
+            echo "RELEASE_KEY_ALIAS=armyenglish" >> $GITHUB_ENV
+            echo "RELEASE_KEY_PASSWORD=armyenglish2026" >> $GITHUB_ENV
           fi
-          echo "Building Android project at: $APP_DIR"
-          cd "$APP_DIR"
-          gradle assembleDebug --no-daemon
+          echo "RELEASE_KEYSTORE_PATH=$KS_FILE" >> $GITHUB_ENV
 
-      - name: Upload APK Artifact
+      - name: Build Signed Release APK
+        working-directory: android-bank-listener
+        run: gradle assembleRelease --no-daemon
+
+      - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: army-bank-listener-apk
-          path: '**/app/build/outputs/apk/debug/app-debug.apk'
+          name: army-bank-listener-release-apk
+          path: android-bank-listener/app/build/outputs/apk/release/app-release.apk
           retention-days: 30
