@@ -4,15 +4,19 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'android-bank-listener/**'
+      - 'quan-ly-sale-thu-chi/android-bank-listener/**'
       - '.github/workflows/build-android-apk.yml'
 
 jobs:
   build-apk:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout only Android project
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            quan-ly-sale-thu-chi/android-bank-listener
+          sparse-checkout-cone-mode: true
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -39,7 +43,6 @@ jobs:
             echo "RELEASE_KEY_ALIAS=${KEY_ALIAS:-armyenglish}" >> $GITHUB_ENV
             echo "RELEASE_KEY_PASSWORD=${KEY_PASS:-$KS_PASS}" >> $GITHUB_ENV
           else
-            # Tạo keystore Release tự động nếu chưa cấu hình GitHub Secrets
             keytool -genkeypair -v \
               -keystore "$KS_FILE" \
               -keyalg RSA -keysize 2048 -validity 10000 \
@@ -53,12 +56,12 @@ jobs:
           echo "RELEASE_KEYSTORE_PATH=$KS_FILE" >> $GITHUB_ENV
 
       - name: Build Signed Release APK
-        working-directory: android-bank-listener
+        working-directory: quan-ly-sale-thu-chi/android-bank-listener
         run: gradle assembleRelease --no-daemon
 
       - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: army-bank-listener-release-apk
-          path: android-bank-listener/app/build/outputs/apk/release/app-release.apk
+          path: quan-ly-sale-thu-chi/android-bank-listener/app/build/outputs/apk/release/app-release.apk
           retention-days: 30
