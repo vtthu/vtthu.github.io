@@ -1,0 +1,14 @@
+{
+  "name": "quan-ly-sale-thu-chi",
+  "version": "1.0.0",
+  "description": "Hệ thống Quản lý Sale, Thu tiền, Công nợ & Xuất báo cáo VietInvoice trên Google Apps Script + Google Sheet",
+  "scripts": {
+    "login": "npx -y @google/clasp login",
+    "push": "npx -y @google/clasp push -f",
+    "deploy": "npx -y @google/clasp deploy --description \"Production Release\"",
+    "open": "npx -y @google/clasp open"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}

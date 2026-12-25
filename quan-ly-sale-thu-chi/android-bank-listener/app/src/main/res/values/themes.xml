@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.BankListener" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0F6B4E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#1C4E78</item>
+        <item name="android:statusBarColor">#0F6B4E</item>
+    </style>
+</resources>
