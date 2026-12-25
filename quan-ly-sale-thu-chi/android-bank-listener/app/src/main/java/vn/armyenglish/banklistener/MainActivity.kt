@@ -108,7 +108,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         btnIgnoreBattery.setOnClickListener {
-            val intent = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+            Toast.makeText(this, "Chọn Pin → Không hạn chế để app chạy nền ổn định", Toast.LENGTH_LONG).show()
+            val intent = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
                 data = Uri.parse("package:$packageName")
             }
             try {
