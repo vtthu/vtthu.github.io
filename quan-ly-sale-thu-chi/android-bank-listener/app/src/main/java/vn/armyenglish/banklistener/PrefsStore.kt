@@ -23,13 +23,35 @@ class PrefsStore(context: Context) {
         get() = prefs.getString("device_name", "${Build.MANUFACTURER} ${Build.MODEL}") ?: "Android"
         set(v) = prefs.edit().putString("device_name", v.trim()).apply()
 
-    var extraPackages: String
-        get() = prefs.getString("extra_packages", "") ?: ""
-        set(v) = prefs.edit().putString("extra_packages", v.trim()).apply()
+    var isServerConnected: Boolean
+        get() = prefs.getBoolean("server_connected", false)
+        set(v) = prefs.edit().putBoolean("server_connected", v).apply()
+
+    var lastConnectedAt: String
+        get() = prefs.getString("last_connected_at", "") ?: ""
+        set(v) = prefs.edit().putString("last_connected_at", v).apply()
+
+    var hasCustomSelection: Boolean
+        get() = prefs.getBoolean("has_custom_apps", false)
+        set(v) = prefs.edit().putBoolean("has_custom_apps", v).apply()
+
+    var selectedPackages: Set<String>
+        get() = (prefs.getStringSet("selected_packages", emptySet()) ?: emptySet())
+            .map { it.trim().lowercase() }
+            .filter { it.isNotEmpty() }
+            .toSet()
+        set(v) {
+            prefs.edit()
+                .putStringSet("selected_packages", v.map { it.trim().lowercase() }.toSet())
+                .putBoolean("has_custom_apps", true)
+                .apply()
+        }
 
     var keepAliveEnabled: Boolean
         get() = prefs.getBoolean("keep_alive", true)
         set(v) = prefs.edit().putBoolean("keep_alive", v).apply()
+
+    fun isConfigured(): Boolean = webhookUrl.isNotBlank() && webhookSecret.isNotBlank()
 
     @Synchronized
     fun enqueuePending(item: JSONObject) {
@@ -41,7 +63,6 @@ class PrefsStore(context: Context) {
             }
         }
         arr.put(item)
-        // Giới hạn tối đa 200 bản ghi trong hàng đợi offline
         val trimmed = JSONArray()
         val start = if (arr.length() > 200) arr.length() - 200 else 0
         for (i in start until arr.length()) trimmed.put(arr.get(i))
@@ -64,8 +85,8 @@ class PrefsStore(context: Context) {
 
     @Synchronized
     fun appendLog(line: String) {
-        val ts = SimpleDateFormat("HH:mm:ss dd/MM", Locale.getDefault()).format(Date())
-        val entry = "[$ts] $line"
+        val ts = SimpleDateFormat("HH:mm dd/MM", Locale.getDefault()).format(Date())
+        val entry = "$ts · $line"
         val arr = try {
             JSONArray(prefs.getString("local_logs", "[]") ?: "[]")
         } catch (_: Exception) {
@@ -73,7 +94,7 @@ class PrefsStore(context: Context) {
         }
         val next = JSONArray()
         next.put(entry)
-        val maxKeep = minOf(arr.length(), 29)
+        val maxKeep = minOf(arr.length(), 14)
         for (i in 0 until maxKeep) next.put(arr.get(i))
         prefs.edit().putString("local_logs", next.toString()).apply()
     }
@@ -85,7 +106,7 @@ class PrefsStore(context: Context) {
         } catch (_: Exception) {
             JSONArray()
         }
-        if (arr.length() == 0) return "Chưa có thông báo nào được bắt."
+        if (arr.length() == 0) return "Chưa có biến động nào được đồng bộ."
         val sb = StringBuilder()
         for (i in 0 until arr.length()) {
             if (i > 0) sb.append('\n')

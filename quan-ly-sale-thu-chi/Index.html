@@ -3525,9 +3525,9 @@
   </div>
 
   <!-- MODAL: KẾT NỐI APP ANDROID BẮT THÔNG BÁO NGÂN HÀNG -->
-  <div id="modal-android-webhook" class="hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden border border-md-outline">
-      <div class="px-5 py-4 border-b border-md-outline flex items-center justify-between bg-[#F6FAF8]">
+  <div id="modal-android-webhook" class="hidden fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-5xl max-h-[92vh] flex flex-col overflow-hidden border border-md-outline">
+      <div class="px-5 py-3.5 border-b border-md-outline flex items-center justify-between bg-[#F6FAF8] shrink-0">
         <div>
           <h3 class="font-bold text-base text-[#16221C] flex items-center gap-2">
             <span class="material-symbols-outlined text-[#0F6B4E]">smartphone</span>
@@ -3539,25 +3539,27 @@
           <span class="material-symbols-outlined text-[20px]">close</span>
         </button>
       </div>
-      <div class="p-5 space-y-4 text-xs overflow-y-auto">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
-          <div class="md:col-span-2 space-y-3">
-            <div>
-              <label class="block font-bold text-[#16221C] mb-1">Webhook URL (Server nhận dữ liệu)</label>
-              <div class="flex gap-1.5">
-                <input id="and-webhook-url" type="text" readonly class="md-input py-1.5 text-[11px] font-mono bg-[#F4F7F5]" />
-                <button type="button" onclick="copyAndroidConfigField('and-webhook-url','Webhook URL')" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] shrink-0">Copy</button>
+      <div class="p-5 space-y-4 text-xs overflow-y-auto flex-1">
+        <div class="flex flex-col md:flex-row gap-4 items-stretch p-3.5 rounded-2xl bg-[#FAFDFB] border border-md-outline">
+          <div class="flex-1 min-w-0 space-y-2.5 flex flex-col justify-between">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+              <div>
+                <label class="block font-bold text-[#16221C] mb-1">Webhook URL (Server nhận dữ liệu)</label>
+                <div class="flex gap-1.5">
+                  <input id="and-webhook-url" type="text" readonly class="md-input py-1.5 text-[11px] font-mono bg-white" />
+                  <button type="button" onclick="copyAndroidConfigField('and-webhook-url','Webhook URL')" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] shrink-0">Copy</button>
+                </div>
+              </div>
+              <div>
+                <label class="block font-bold text-[#16221C] mb-1">Mã bí mật (Webhook Secret)</label>
+                <div class="flex gap-1.5">
+                  <input id="and-webhook-secret" type="text" readonly class="md-input py-1.5 text-[11px] font-mono bg-white font-bold text-[#0F6B4E]" />
+                  <button type="button" onclick="copyAndroidConfigField('and-webhook-secret','Webhook Secret')" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] shrink-0">Copy</button>
+                  <button type="button" onclick="regenerateAndroidWebhookSecret()" title="Tạo mã mới (vô hiệu hóa mã cũ)" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] text-[#BA1A1A] border-red-200 hover:bg-red-50 shrink-0">Đổi mã</button>
+                </div>
               </div>
             </div>
-            <div>
-              <label class="block font-bold text-[#16221C] mb-1">Mã bí mật (Webhook Secret)</label>
-              <div class="flex gap-1.5">
-                <input id="and-webhook-secret" type="text" readonly class="md-input py-1.5 text-[11px] font-mono bg-[#F4F7F5] font-bold text-[#0F6B4E]" />
-                <button type="button" onclick="copyAndroidConfigField('and-webhook-secret','Webhook Secret')" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] shrink-0">Copy</button>
-                <button type="button" onclick="regenerateAndroidWebhookSecret()" title="Tạo mã mới (vô hiệu hóa mã cũ)" class="md-btn md-btn-outlined py-1.5 px-2.5 text-[11px] text-[#BA1A1A] border-red-200 hover:bg-red-50 shrink-0">Đổi mã</button>
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-2 pt-1">
+            <div class="flex flex-wrap items-center gap-2 pt-1">
               <button type="button" onclick="copyAndroidJsonConfig()" class="md-btn md-btn-tonal py-1.5 px-3 text-[11px]">
                 <span class="material-symbols-outlined text-[15px]">content_copy</span>
                 Copy gói JSON cấu hình nhanh
@@ -3568,35 +3570,37 @@
               </button>
             </div>
           </div>
-          <div class="flex flex-col items-center justify-center p-3 rounded-2xl bg-[#F4F7F5] border border-md-outline">
-            <img id="and-webhook-qr" alt="QR cấu hình App Android" class="w-36 h-36 rounded-xl bg-white p-1.5 border border-md-outline" />
-            <div class="text-[10.5px] text-[#5B6D63] text-center mt-2">Quét hoặc dán JSON vào App Android để cấu hình 1 chạm</div>
+          <div class="flex flex-row md:flex-col items-center justify-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white border border-md-outline shrink-0">
+            <img id="and-webhook-qr" alt="QR cấu hình App Android" class="w-24 h-24 rounded-lg bg-white p-1 border border-md-outline" />
+            <div class="text-[10.5px] text-[#5B6D63] md:text-center max-w-[140px] leading-snug">Quét QR trên App Android để cấu hình 1 chạm</div>
           </div>
         </div>
 
-        <div class="space-y-2 pt-2 border-t border-md-outline">
+        <div class="space-y-2">
           <div class="flex items-center justify-between">
-            <div class="font-bold text-[#16221C]">Nhật ký 30 thông báo gần nhất từ Android</div>
-            <span id="and-log-count" class="text-[11px] text-[#5B6D63]">0 mục</span>
+            <div class="font-bold text-sm text-[#16221C]">Nhật ký 30 thông báo gần nhất từ Android</div>
+            <span id="and-log-count" class="px-2.5 py-0.5 rounded-full bg-[#EBF0EC] text-[11px] font-bold text-[#33453B]">0 mục</span>
           </div>
-          <div class="table-wrap max-h-56 overflow-y-auto">
-            <table class="md-table text-[11px]">
-              <thead>
-                <tr>
-                  <th>Thời gian</th>
-                  <th>Ngân hàng / Thiết bị</th>
-                  <th>Trạng thái</th>
-                  <th>Nội dung nhận được</th>
-                </tr>
-              </thead>
-              <tbody id="and-log-tbody">
-                <tr><td colspan="4" class="text-center py-5 text-[#5B6D63]">Chưa có dữ liệu.</td></tr>
-              </tbody>
-            </table>
+          <div class="rounded-2xl border border-md-outline overflow-hidden bg-white">
+            <div class="max-h-[46vh] overflow-y-auto overflow-x-auto">
+              <table class="w-full border-collapse text-[11.5px] min-w-[680px]">
+                <thead class="sticky top-0 z-10 bg-[#F2F6F3] text-[#47594F] uppercase text-[10.5px] font-bold border-b border-md-outline">
+                  <tr>
+                    <th class="text-left py-2.5 px-3 w-[115px]">Thời gian</th>
+                    <th class="text-left py-2.5 px-3 w-[150px]">Ngân hàng / Máy</th>
+                    <th class="text-left py-2.5 px-3 w-[165px]">Trạng thái</th>
+                    <th class="text-left py-2.5 px-3">Nội dung nhận được</th>
+                  </tr>
+                </thead>
+                <tbody id="and-log-tbody" class="divide-y divide-[#EDF2EE]">
+                  <tr><td colspan="4" class="text-center py-6 text-[#5B6D63]">Chưa có dữ liệu.</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
-      <div class="px-5 py-3 border-t border-md-outline flex justify-end bg-[#FAFDFB]">
+      <div class="px-5 py-3 border-t border-md-outline flex justify-end bg-[#FAFDFB] shrink-0">
         <button type="button" onclick="closeModal('modal-android-webhook')" class="md-btn md-btn-outlined">Đóng</button>
       </div>
     </div>
@@ -7787,15 +7791,28 @@
       tbody.innerHTML = logs.map(l => {
         const st = String(l.status || '');
         const badge = st === 'SAVED'
-          ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold">Đã lưu</span>'
+          ? '<span class="inline-block px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10.5px] font-bold">Đã lưu</span>'
           : (st === 'DUPLICATE'
-            ? '<span class="px-2 py-0.5 rounded-full bg-blue-100 text-blue-800 font-bold">Trùng</span>'
-            : '<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-bold">Bỏ qua</span>');
-        return `<tr>
-          <td class="font-mono whitespace-nowrap">${esc(l.time || '')}</td>
-          <td class="whitespace-nowrap"><div class="font-bold">${esc(l.bank || '')}</div><div class="text-[10px] text-[#5B6D63]">${esc(l.device || '')}</div></td>
-          <td class="whitespace-nowrap">${badge}<div class="text-[10px] text-[#5B6D63] mt-0.5">${esc(l.reason || '')}</div></td>
-          <td class="max-w-[260px] break-words text-[#33453B]">${esc(l.rawSnippet || '—')}</td>
+            ? '<span class="inline-block px-2 py-0.5 rounded-full bg-blue-100 text-blue-800 text-[10.5px] font-bold">Trùng</span>'
+            : '<span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10.5px] font-bold">Bỏ qua</span>');
+        const tParts = String(l.time || '').split(' ');
+        const dateStr = tParts[0] ? fmtDateVN(tParts[0]) : '';
+        const timeStr = tParts[1] || '';
+        const formattedReason = String(l.reason || '').replace(/([+-])(\d{4,})/, (_, sgn, num) => sgn + fmtNum(Number(num)) + ' ₫');
+        return `<tr class="hover:bg-[#F8FBF9] align-top">
+          <td class="py-2.5 px-3 font-mono whitespace-nowrap">
+            <div class="font-semibold text-[#16221C]">${esc(timeStr || l.time || '')}</div>
+            ${dateStr ? `<div class="text-[10px] text-[#5B6D63]">${esc(dateStr)}</div>` : ''}
+          </td>
+          <td class="py-2.5 px-3">
+            <div class="font-bold text-[#16221C]">${esc(l.bank || '')}</div>
+            <div class="text-[10.5px] text-[#5B6D63] break-words">${esc(l.device || '')}</div>
+          </td>
+          <td class="py-2.5 px-3">
+            ${badge}
+            <div class="text-[10.5px] text-[#47594F] mt-1 font-mono break-words leading-snug">${esc(formattedReason)}</div>
+          </td>
+          <td class="py-2.5 px-3 text-[#24332B] whitespace-normal break-words leading-relaxed">${esc(l.rawSnippet || '—')}</td>
         </tr>`;
       }).join('');
     }

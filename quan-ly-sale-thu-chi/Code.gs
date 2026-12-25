@@ -4525,9 +4525,9 @@ function parseAndroidBankNotification_(body) {
     soDu = parseVnMoneyNumber_(balMatch[1]);
   }
 
-  // 3. Trích xuất Số tài khoản (hỗ trợ cả dạng che ****1234 hoặc xxx1234)
+  // 3. Trích xuất Số tài khoản (hỗ trợ dạng "TK VCB 1029384756", "Tài khoản ****1234", "STK: ...")
   let soTaiKhoan = "";
-  const stkMatch = cleanText.match(/(?:số\s*tk|so\s*tk|tài\s*khoản|tai\s*khoan|\bSTK\b|\bTK\b|account|acct)\s*(?:thanh\s*toán|tt|số|so)?\s*[:#.\s]*([0-9*xX]{4,20})/i);
+  const stkMatch = cleanText.match(/(?:số\s*tk|so\s*tk|tài\s*khoản|tai\s*khoan|\bSTK\b|\bTK\b|account|acct)\s*(?:(?:thanh\s*toán|tt|số|so|vcb|vietcombank|tcb|techcombank|mb|mbbank|bidv|acb|vpb|vpbank|stb|sacombank|agr|agribank|vtb|vietinbank)\s*)*[:#.\s]*([0-9*xX]{4,20})/i);
   if (stkMatch) {
     soTaiKhoan = String(stkMatch[1] || "").trim();
   }

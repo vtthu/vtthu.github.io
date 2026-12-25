@@ -14,13 +14,13 @@ object BankPackages {
         "com.vietinbank.ipay"            // VietinBank iPay
     )
 
-    fun isTargetPackage(packageName: String, extraCsv: String): Boolean {
+    fun isTargetPackage(packageName: String, selectedPackages: Set<String>, hasCustomSelection: Boolean): Boolean {
         val pkg = packageName.trim().lowercase()
         if (pkg.isEmpty()) return false
-        if (DEFAULT_PACKAGES.contains(pkg)) return true
-        val extras = extraCsv.split(",", ";", "\n")
-            .map { it.trim().lowercase() }
-            .filter { it.isNotEmpty() }
-        return extras.contains(pkg)
+        return if (hasCustomSelection) {
+            selectedPackages.any { it.equals(pkg, ignoreCase = true) }
+        } else {
+            DEFAULT_PACKAGES.contains(pkg)
+        }
     }
 }

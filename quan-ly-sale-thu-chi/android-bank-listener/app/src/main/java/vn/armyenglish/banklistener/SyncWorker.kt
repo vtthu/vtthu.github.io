@@ -38,15 +38,14 @@ class SyncWorker(appContext: Context, params: WorkerParameters) : Worker(appCont
             }
 
             val res = WebhookSender.postJson(url, payload)
-            val pkg = item.optString("packageName", "bank")
             if (res.ok) {
-                store.appendLog("OK [$pkg]: ${res.message}")
+                store.appendLog("✓ ${res.message}")
             } else if (res.retryable) {
                 remaining.put(item)
                 needsRetry = true
-                store.appendLog("RETRY [$pkg]: ${res.message}")
+                store.appendLog("↻ Chờ gửi lại: ${res.message}")
             } else {
-                store.appendLog("ERR [$pkg]: ${res.message}")
+                store.appendLog("✗ ${res.message}")
             }
         }
 

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bank roof -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L27,42 L27,46 L81,46 L81,42 Z" />
+    <!-- Bank columns -->
+    <path
+        android:fillColor="#E2F7EE"
+        android:pathData="M33,50 L39,50 L39,69 L33,69 Z" />
+    <path
+        android:fillColor="#E2F7EE"
+        android:pathData="M51,50 L57,50 L57,69 L51,69 Z" />
+    <path
+        android:fillColor="#E2F7EE"
+        android:pathData="M69,50 L75,50 L75,69 L69,69 Z" />
+    <!-- Bank base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,72 L82,72 L82,77 L26,77 Z" />
+    <!-- Sync / Notification badge dot -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M78,34 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path
+        android:fillColor="#053827"
+        android:pathData="M74.2,34.2 L76.8,36.8 L82.2,31.2 L83.7,32.7 L76.8,39.7 L72.7,35.7 Z" />
+</vector>

@@ -11,14 +11,13 @@ class BankNotificationService : NotificationListenerService() {
         if (sbn == null) return
         val notification = sbn.notification ?: return
 
-        // Bỏ qua thông báo nhóm (group summary) để tránh bắt trùng
         if ((notification.flags and Notification.FLAG_GROUP_SUMMARY) != 0) return
 
         val pkg = sbn.packageName ?: return
         if (pkg == packageName) return
 
         val store = PrefsStore(this)
-        if (!BankPackages.isTargetPackage(pkg, store.extraPackages)) return
+        if (!BankPackages.isTargetPackage(pkg, store.selectedPackages, store.hasCustomSelection)) return
 
         val extras = notification.extras ?: return
         val title = extras.getCharSequence(Notification.EXTRA_TITLE)?.toString()?.trim() ?: ""
