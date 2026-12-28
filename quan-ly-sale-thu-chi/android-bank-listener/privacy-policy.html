@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách quyền riêng tư — ARMY Bank Listener</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #16221C; background: #F3F6F4; margin: 0; padding: 24px 16px; }
+    .card { max-width: 760px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 28px 24px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    h1 { color: #0F6B4E; font-size: 22px; margin-top: 0; }
+    h2 { color: #0F6B4E; font-size: 16px; margin-top: 22px; }
+    ul { padding-left: 20px; }
+    .meta { color: #5B6D63; font-size: 13px; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Chính sách quyền riêng tư — ARMY Bank Listener</h1>
+    <div class="meta">Cập nhật lần cuối: 28/12/2026 · Ứng dụng nội bộ của ARMY English</div>
+
+    <p><strong>ARMY Bank Listener</strong> (mã gói <code>vn.armyenglish.banklistener</code>) là ứng dụng nội bộ phục vụ công tác đối chiếu biến động số dư ngân hàng cho hệ thống kế toán của ARMY English.</p>
+
+    <h2>1. Dữ liệu ứng dụng thu thập</h2>
+    <ul>
+      <li><strong>Nội dung thông báo ngân hàng:</strong> Ứng dụng chỉ đọc tiêu đề, nội dung thông báo và thời gian nhận từ các ứng dụng ngân hàng mà người dùng chủ động chọn trong danh sách theo dõi.</li>
+      <li><strong>Tên thiết bị:</strong> Tên model thiết bị (ví dụ: Samsung Galaxy...) nhằm giúp quản trị viên nhận diện điện thoại đang đồng bộ.</li>
+      <li>Ứng dụng <strong>không</strong> đọc tin nhắn cá nhân, danh bạ, vị trí, ảnh hay thông báo của các ứng dụng ngoài danh sách đã chọn.</li>
+    </ul>
+
+    <h2>2. Mục đích sử dụng &amp; truyền tải dữ liệu</h2>
+    <ul>
+      <li>Dữ liệu thông báo biến động số dư được mã hóa qua giao thức <strong>HTTPS</strong> và gửi trực tiếp đến máy chủ nội bộ của ARMY English (Google Apps Script) đã được xác thực bằng mã bí mật (QR cấu hình).</li>
+      <li>Dữ liệu chỉ dùng để ghi nhận và đối chiếu giao dịch thu/chi nội bộ; <strong>không</strong> bán, không chia sẻ với bất kỳ bên thứ ba nào và không phục vụ quảng cáo.</li>
+    </ul>
+
+    <h2>3. Quyền hệ thống yêu cầu</h2>
+    <ul>
+      <li><strong>Quyền đọc thông báo (Notification Listener):</strong> Bắt buộc để nhận thông báo biến động số dư từ ứng dụng ngân hàng.</li>
+      <li><strong>Dịch vụ chạy nền (Foreground Service - Data Sync):</strong> Duy trì kết nối ổn định để đồng bộ giao dịch kịp thời.</li>
+      <li><strong>Camera:</strong> Chỉ sử dụng khi người dùng chủ động bấm quét mã QR cấu hình kết nối máy chủ.</li>
+    </ul>
+
+    <h2>4. Lưu trữ &amp; xóa dữ liệu</h2>
+    <p>Người dùng có thể ngắt kết nối hoặc gỡ cài đặt ứng dụng bất cứ lúc nào để dừng hoàn toàn việc đồng bộ. Mọi yêu cầu hỗ trợ hoặc xóa dữ liệu trên hệ thống nội bộ vui lòng liên hệ quản trị viên hệ thống ARMY English.</p>
+  </div>
+</body>
+</html>
