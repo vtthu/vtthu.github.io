@@ -1,4 +1,4 @@
-name: Build Android Bank Listener APK
+name: Build Android Bank Listener (AAB & APK)
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
       - '.github/workflows/build-android-apk.yml'
 
 jobs:
-  build-apk:
+  build-release:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout only Android project
@@ -38,11 +38,13 @@ jobs:
         run: |
           KS_FILE="$RUNNER_TEMP/release.jks"
           if [ -n "$KS_B64" ]; then
-            echo "$KS_B64" | base64 --decode > "$KS_FILE"
+            printf '%s' "$KS_B64" | tr -d '\r\n ' | base64 --decode > "$KS_FILE"
             echo "RELEASE_KEYSTORE_PASSWORD=$KS_PASS" >> $GITHUB_ENV
             echo "RELEASE_KEY_ALIAS=${KEY_ALIAS:-armyenglish}" >> $GITHUB_ENV
             echo "RELEASE_KEY_PASSWORD=${KEY_PASS:-$KS_PASS}" >> $GITHUB_ENV
+            echo "Using persistent Release Upload Keystore from GitHub Secrets."
           else
+            echo "::warning::Chưa cấu hình GitHub Secrets ANDROID_KEYSTORE_BASE64! Đang tạo keystore tạm (CHỈ dùng test APK, KHÔNG upload file .aab này lên Google Play Console)."
             keytool -genkeypair -v \
               -keystore "$KS_FILE" \
               -keyalg RSA -keysize 2048 -validity 10000 \
@@ -55,9 +57,16 @@ jobs:
           fi
           echo "RELEASE_KEYSTORE_PATH=$KS_FILE" >> $GITHUB_ENV
 
-      - name: Build Signed Release APK
+      - name: Build Signed Release AAB (Google Play) & APK
         working-directory: quan-ly-sale-thu-chi/android-bank-listener
-        run: gradle assembleRelease --no-daemon
+        run: gradle bundleRelease assembleRelease --no-daemon
+
+      - name: Upload Google Play AAB Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: army-bank-listener-play-aab
+          path: quan-ly-sale-thu-chi/android-bank-listener/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 30
 
       - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
